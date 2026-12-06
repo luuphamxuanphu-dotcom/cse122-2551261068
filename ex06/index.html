@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<!-- ===== PHẦN HEAD: thông tin của trang, không hiện ra màn hình ===== -->
+<head>
+    <!-- Cho phép hiển thị tiếng Việt có dấu -->
+    <meta charset="UTF-8">
+    <!-- Giúp trang hiển thị đẹp trên điện thoại -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Chữ hiện trên tab trình duyệt -->
+    <title>Các món ngon Hà Nội</title>
+    <!-- Gắn file CSS (file trang trí) vào trang -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- ===== PHẦN BODY: nội dung hiện ra màn hình ===== -->
+<body>
+    <!-- Tiêu đề lớn của trang -->
+    <h1>Các món ngon Hà Nội</h1>
+
+    <!-- Khung bố cục chia làm 2 cột: bên trái là ảnh, bên phải là bảng -->
+    <div class="bo-cuc">
+
+        <!-- CỘT 1: hình ảnh -->
+        <div class="cot-anh">
+            <img src="images/Bat.gif" alt="Bát ăn minh họa món ngon Hà Nội">
+        </div>
+
+        <!-- CỘT 2: bảng danh sách món ăn -->
+        <div class="cot-bang">
+            <table>
+                <!-- thead = hàng tiêu đề của bảng -->
+                <thead>
+                    <tr>
+                        <th class="stt">STT</th>
+                        <th>Tên món ăn</th>
+                    </tr>
+                </thead>
+
+                <!-- tbody = phần dữ liệu của bảng -->
+                <!-- tr = 1 hàng, td = 1 ô trong hàng -->
+                <tbody>
+                    <tr>
+                        <td class="stt">1</td>
+                        <td>Bánh cuốn Thanh Trì</td>
+                    </tr>
+                    <tr>
+                        <td class="stt">2</td>
+                        <td>Xôi Hà Nội</td>
+                    </tr>
+                    <tr>
+                        <td class="stt">3</td>
+                        <td>Chả cá Lã Vọng</td>
+                    </tr>
+                    <tr>
+                        <td class="stt">4</td>
+                        <td>Cháo Cóc</td>
+                    </tr>
+                    <tr>
+                        <td class="stt">5</td>
+                        <td>Bánh Gai Ninh Giang</td>
+                    </tr>
+                    <tr>
+                        <td class="stt">6</td>
+                        <td>Bún Thang Hà Nội</td>
+                    </tr>
+                    <tr>
+                        <td class="stt">7</td>
+                        <td>Canh Lắng</td>
+                    </tr>
+                    <tr>
+                        <td class="stt">8</td>
+                        <td>Vịt quay Lạng Sơn</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</body>
+</html>

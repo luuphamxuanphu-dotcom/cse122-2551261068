@@ -1,0 +1,63 @@
+/* ===== 1. TOÀN TRANG ===== */
+body {
+    background-color: #FAF3E0;                  /* màu nền kem nhạt */
+    font-family: Arial, Helvetica, sans-serif;  /* kiểu chữ */
+    font-size: 16px;                            /* cỡ chữ */
+    line-height: 1.6;                           /* khoảng cách giữa các dòng */
+}
+
+/* ===== 2. TIÊU ĐỀ ===== */
+h1 {
+    color: #E65100;       /* màu chữ cam */
+    font-size: 26px;
+    text-align: center;   /* căn giữa */
+}
+
+/* ===== 3. BỐ CỤC 2 CỘT ===== */
+.bo-cuc {
+    display: grid;                     /* dùng lưới (grid) để chia cột */
+    grid-template-columns: 220px 1fr;  /* cột 1 rộng 220px, cột 2 lấy phần còn lại */
+    gap: 24px;                         /* khoảng cách giữa 2 cột */
+    align-items: center;               /* căn 2 cột thẳng hàng theo chiều dọc */
+    margin: 0 22px;                    /* cách lề trái và phải 22px */
+}
+
+/* Ảnh vừa khít với cột chứa nó */
+.cot-anh img {
+    width: 100%;
+    height: auto;   /* giữ đúng tỉ lệ ảnh, không bị méo */
+}
+
+/* ===== 4. BẢNG ===== */
+table {
+    width: 100%;                                  /* bảng rộng hết cột */
+    background-color: #FFFFFF;                   /* nền trắng */
+    border-collapse: collapse;                    /* gộp đường viền cho gọn */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);   /* bóng mờ phía dưới bảng */
+}
+
+/* Ô tiêu đề (hàng đầu tiên) */
+th {
+    background-color: #E65100;   /* nền cam */
+    color: #FFFFFF;              /* chữ trắng */
+    padding: 9px 12px;           /* khoảng cách từ chữ đến viền ô */
+    text-align: left;
+}
+
+/* Ô dữ liệu */
+td {
+    padding: 9px 12px;
+    text-align: left;
+    border-bottom: 1px solid #E0D6C2;   /* đường kẻ dưới mỗi hàng */
+}
+
+/* Cột "STT": hẹp và căn giữa */
+.stt {
+    width: 60px;
+    text-align: center;
+}
+
+/* Hàng chẵn (2, 4, 6...) có nền hơi khác để dễ đọc */
+tbody tr:nth-child(even) {
+    background-color: #FDF8EF;
+}
