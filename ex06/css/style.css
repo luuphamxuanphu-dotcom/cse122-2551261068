@@ -1,15 +1,6 @@
-/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
-:root {
-    --nen-kem: #FAF3E0;        /* nền trang */
-    --cam: #E65100;            /* tiêu đề, ô tiêu đề bảng */
-    --trang: #FFFFFF;          /* nền bảng, chữ trên nền cam */
-    --vien-hang: #E0D6C2;      /* đường kẻ dưới mỗi hàng */
-    --hang-chan: #FDF8EF;      /* nền hàng chẵn */
-}
-
 /* ===== 1. TOÀN TRANG ===== */
 body {
-    background-color: var(--nen-kem);           /* màu nền kem nhạt */
+    background-color: #FAF3E0;                  /* màu nền kem nhạt */
     font-family: Arial, Helvetica, sans-serif;  /* kiểu chữ */
     font-size: 16px;                            /* cỡ chữ */
     line-height: 1.6;                           /* khoảng cách giữa các dòng */
@@ -17,7 +8,7 @@ body {
 
 /* ===== 2. TIÊU ĐỀ ===== */
 h1 {
-    color: var(--cam);    /* màu chữ cam */
+    color: #E65100;       /* màu chữ cam */
     font-size: 26px;
     text-align: center;   /* căn giữa */
 }
@@ -33,7 +24,6 @@ h1 {
 
 /* Ảnh vừa khít với cột chứa nó */
 .cot-anh img {
-    display: block;
     width: 100%;
     height: auto;   /* giữ đúng tỉ lệ ảnh, không bị méo */
 }
@@ -41,15 +31,15 @@ h1 {
 /* ===== 4. BẢNG ===== */
 table {
     width: 100%;                                  /* bảng rộng hết cột */
-    background-color: var(--trang);              /* nền trắng */
+    background-color: #FFFFFF;                   /* nền trắng */
     border-collapse: collapse;                    /* gộp đường viền cho gọn */
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);   /* bóng mờ phía dưới bảng */
 }
 
 /* Ô tiêu đề (hàng đầu tiên) */
 th {
-    background-color: var(--cam); /* nền cam */
-    color: var(--trang);         /* chữ trắng */
+    background-color: #E65100;   /* nền cam */
+    color: #FFFFFF;              /* chữ trắng */
     padding: 9px 12px;           /* khoảng cách từ chữ đến viền ô */
     text-align: left;
 }
@@ -58,7 +48,7 @@ th {
 td {
     padding: 9px 12px;
     text-align: left;
-    border-bottom: 1px solid var(--vien-hang);   /* đường kẻ dưới mỗi hàng */
+    border-bottom: 1px solid #E0D6C2;   /* đường kẻ dưới mỗi hàng */
 }
 
 /* Cột "STT": hẹp và căn giữa */
@@ -69,27 +59,15 @@ td {
 
 /* Hàng chẵn (2, 4, 6...) có nền hơi khác để dễ đọc */
 tbody tr:nth-child(even) {
-    background-color: var(--hang-chan);
+    background-color: #FDF8EF;
 }
 
-/* ===== 5. RESPONSIVE: màn hình nhỏ chuyển về 1 cột ===== */
 @media (max-width: 600px) {
-    h1 {
-        font-size: 22px;
-    }
-
     .bo-cuc {
-        grid-template-columns: 1fr;   /* ảnh nằm trên, bảng nằm dưới */
-        margin: 0 12px;
+        grid-template-columns: 1fr;
     }
 
     .cot-anh img {
         max-width: 220px;
-        margin: 0 auto;               /* căn giữa ảnh */
-    }
-
-    th,
-    td {
-        padding: 8px 10px;
     }
 }
