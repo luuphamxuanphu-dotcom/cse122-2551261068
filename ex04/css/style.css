@@ -1,17 +1,30 @@
+/* ===== Bài 04: Trang giới thiệu thành phố Đà Nẵng ===== */
+
+/* 1. Biến màu dùng chung */
+:root {
+  --xanh: #1565c0;
+  --do: #c62828;
+  --nen: #ffffff;
+  --chu-trang: #ffffff;
+}
+
+/* 2. Toàn trang */
 body {
-  background-color: white;
+  background-color: var(--nen);
   font-family: "Times New Roman", serif;
   margin: 0;
   padding: 20px;
 }
 
+/* 3. Khung bài viết tối đa 660px, căn giữa */
 .bai-viet {
   max-width: 660px;
   margin: 30px auto;
 }
 
+/* 4. Tiêu đề viết hoa, dòng phụ xuống dòng */
 h1 {
-  color: #1565c0;
+  color: var(--xanh);
   font-size: 26px;
   text-align: center;
   text-transform: uppercase;
@@ -23,15 +36,17 @@ h1 span {
   font-size: 0.7em;
 }
 
+/* 5. Ảnh rộng hết khung, cắt vừa khung */
 .anh-da-nang {
+  display: block;
   width: 100%;
   height: 280px;
   object-fit: cover;
   border-radius: 8px;
   margin: 16px 0;
-  display: block;
 }
 
+/* 6. Thân bài + chữ cái đầu đoạn phóng to */
 .than-bai {
   font-size: 16px;
   line-height: 1.7;
@@ -41,18 +56,42 @@ h1 span {
 
 .than-bai::first-letter {
   float: left;
-  color: #c62828;
+  color: var(--do);
   font-size: 3rem;
   font-weight: bold;
   line-height: 0.85;
   padding: 0.1rem 0.35rem 0 0;
 }
 
+/* 7. Tiêu đề phụ nền xanh, căn phải */
 .tieu-de-phu {
-  background-color: #1565c0;
-  color: white;
+  background-color: var(--xanh);
+  color: var(--chu-trang);
   text-align: right;
   font-size: 14px;
   font-weight: normal;
   padding: 6px 10px;
+}
+
+/* 8. Responsive cho điện thoại */
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  .bai-viet {
+    margin: 12px auto;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .anh-da-nang {
+    height: 180px;
+  }
+
+  .than-bai::first-letter {
+    font-size: 2.4rem;
+  }
 }
