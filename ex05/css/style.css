@@ -1,16 +1,29 @@
+/* ===== Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái ===== */
+
+/* 1. Biến màu dùng chung */
+:root {
+    --hong-dam: #C2185B;
+    --hong-nhat: #FFC0CB;
+    --chu-den: #000000;
+    --xanh-lien-ket: #0000EE;
+}
+
+/* 2. Toàn trang */
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
     line-height: 1.6;
 }
 
+/* 3. Tiêu đề trang */
 h1 {
-    color: #C2185B;
+    color: var(--hong-dam);
     font-size: 26px;
     text-align: center;
     margin: 0 22px;
 }
 
+/* 4. Bố cục 2 cột: ảnh 220px bên trái, nội dung bên phải */
 .bo-cuc-2-cot {
     display: grid;
     grid-template-columns: 220px 1fr;
@@ -24,15 +37,17 @@ h1 {
     height: auto;
 }
 
+/* 5. Nhãn mục nền hồng */
 .nhan-muc {
-    background-color: #FFC0CB;
-    color: #000;
+    background-color: var(--hong-nhat);
+    color: var(--chu-den);
     font-weight: bold;
     display: inline-block;
     padding: 4px 10px;
     font-size: 16px;
 }
 
+/* 6. Kiểu đầu dòng danh sách */
 .ds-vuong {
     list-style-type: square;
     line-height: 1.9;
@@ -43,8 +58,27 @@ h1 {
     line-height: 1.9;
 }
 
+/* 7. Dòng bản quyền */
 .ban-quyen {
-    color: #0000EE;
+    color: var(--xanh-lien-ket);
     text-decoration: underline;
     text-align: center;
+}
+
+/* 8. Responsive: màn hình nhỏ chuyển về 1 cột */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 22px;
+        margin: 0 12px;
+    }
+
+    .bo-cuc-2-cot {
+        grid-template-columns: 1fr;
+        margin: 0 12px;
+    }
+
+    .cot-trai img {
+        max-width: 220px;
+        margin: 0 auto;
+    }
 }
