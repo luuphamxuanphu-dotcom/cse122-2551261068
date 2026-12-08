@@ -1,70 +1,40 @@
-/* ===== Bài 02: Quảng cáo tour "Hành trình Trung Hoa" ===== */
-
-/* 1. Biến màu dùng chung */
-:root {
-    --vang-mu-tat: #C9A227;
-    --vang-dam: #A8861B;
-    --chu-trang: #FFFFFF;
-    --bong-do: rgba(0, 0, 0, 0.2);
-}
-
-/* 2. Toàn trang: tối đa 800px, tự co trên màn hình nhỏ */
 body {
     max-width: 800px;
-    width: 100%;
     margin: 30px auto;
-    padding: 0 16px;
-    box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
 
-/* 3. Khung quảng cáo: nền gradient vàng mù tạt, chữ trắng */
 .banner {
-    background: linear-gradient(to right, var(--vang-mu-tat), var(--vang-dam));
-    color: var(--chu-trang);
-    padding: 20px 28px;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px var(--bong-do);
+    background: linear-gradient(to right, #C9A227, #A8861B);
+    color: white;
+    padding: 20px;
     display: flow-root; /* khung ôm trọn ảnh float, không bị tràn */
 }
 
-/* 4. Tiêu đề căn giữa, có bóng đổ */
 .banner h1 {
     text-align: center;
     text-shadow: 2px 2px 3px gray;
 }
 
-/* 5. Ảnh nổi bên phải, viền trắng */
-.anh-noi {
+.banner img {
     width: 250px;
-    height: auto;
     float: right;
     margin-left: 15px;
     margin-bottom: 10px;
-    border: 3px solid var(--chu-trang);
+    border: 3px solid white;
 }
 
-/* 6. Đoạn văn căn đều hai bên */
 .banner p {
     text-align: justify;
     line-height: 1.6;
 }
 
-/* 7. Responsive cho điện thoại */
 @media (max-width: 600px) {
-    body {
-        margin: 16px auto;
-    }
-
-    .banner {
-        padding: 16px;
-    }
-
-    .anh-noi {
+    .banner img {
         float: none;
         display: block;
         width: 100%;
-        margin: 0 0 12px;
+        margin: 0 0 10px;
         box-sizing: border-box;
     }
 }
