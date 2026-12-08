@@ -7,8 +7,6 @@
     <meta charset="UTF-8">
     <!-- Giúp trang hiển thị đẹp trên điện thoại -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Mô tả ngắn cho công cụ tìm kiếm / mạng xã hội -->
-    <meta name="description" content="Bảng danh sách các món ngon Hà Nội - bài tập HTML5 về bảng">
     <!-- Chữ hiện trên tab trình duyệt -->
     <title>Các món ngon Hà Nội</title>
     <!-- Gắn file CSS (file trang trí) vào trang -->
@@ -17,17 +15,15 @@
 
 <!-- ===== PHẦN BODY: nội dung hiện ra màn hình ===== -->
 <body>
-    <!-- Phần đầu trang: tiêu đề lớn -->
-    <header>
-        <h1>Các món ngon Hà Nội</h1>
-    </header>
+    <!-- Tiêu đề lớn của trang -->
+    <h1>Các món ngon Hà Nội</h1>
 
     <!-- Khung bố cục chia làm 2 cột: bên trái là ảnh, bên phải là bảng -->
-    <main class="bo-cuc">
+    <div class="bo-cuc">
 
         <!-- CỘT 1: hình ảnh -->
         <div class="cot-anh">
-            <img src="images/Bat.gif" alt="Bát ăn minh họa món ngon Hà Nội" width="220" height="200">
+            <img src="images/Bat.gif" alt="Bát ăn minh họa món ngon Hà Nội">
         </div>
 
         <!-- CỘT 2: bảng danh sách món ăn -->
@@ -36,8 +32,8 @@
                 <!-- thead = hàng tiêu đề của bảng -->
                 <thead>
                     <tr>
-                        <th class="stt" scope="col">STT</th>
-                        <th scope="col">Tên món ăn</th>
+                        <th class="stt">STT</th>
+                        <th>Tên món ăn</th>
                     </tr>
                 </thead>
 
@@ -80,6 +76,6 @@
             </table>
         </div>
 
-    </main>
+    </div>
 </body>
 </html>
