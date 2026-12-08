@@ -1,43 +1,84 @@
+/* ===== Bài 01: Trang thơ "Bốn mùa" ===== */
 
-        :root {
-             --xanh: #0033CC;
-            --do: #D40000;
-        }
-        body{
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            margin: 0;                            
-        }
-        .khung-tho{
-            width: 640px;
-            background-color:  #FFFDE7;            
-            padding: 24px;
-            text-align:center
-            border 1px solid #9E9E9E;
-        }
-        h1{
-            color: var(--do);
-            text-align: center;
-            background-color: #FFD9E6;
-            font-size: 26px;
-            padding: 6px 0;
-            margin: 0 0 20px;   
-        }
-        .kho{
-            font-style: italic;
-            text-align: center;
-            line-height: 1.7;
-        }
-        .xanh{
-             color: var(--xanh);
-        }
-        .do{
-            color: var(--do);
-        }
-        
-        hr{ 
-            width: 55%;            
-            border: 1px solid var(--xanh);
-        }
-    
+/* 1. Biến màu dùng chung */
+:root {
+    --xanh: #0033CC;
+    --do: #D40000;
+    --nen-khung: #FFFDE7;
+    --nen-tieu-de: #FFD9E6;
+    --vien: #9E9E9E;
+}
+
+/* 2. Toàn trang: căn khung thơ ra giữa màn hình */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 12px;
+    box-sizing: border-box;
+}
+
+main {
+    width: 100%;
+}
+
+/* 3. Khung thơ 640px, nền vàng nhạt, viền xám 1px */
+.khung-tho {
+    width: 640px;
+    max-width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    background-color: var(--nen-khung);
+    padding: 24px;
+    text-align: center;
+    border: 1px solid var(--vien);
+}
+
+/* 4. Tiêu đề đỏ đậm trên nền hồng phấn */
+h1 {
+    color: var(--do);
+    text-align: center;
+    background-color: var(--nen-tieu-de);
+    font-size: 26px;
+    padding: 6px 0;
+    margin: 0 0 20px;
+}
+
+/* 5. Các khổ thơ in nghiêng */
+.kho {
+    font-style: italic;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.xanh {
+    color: var(--xanh);
+}
+
+.do {
+    color: var(--do);
+}
+
+/* 6. Đường kẻ ngang mảnh 1px, rộng 55% */
+hr {
+    width: 55%;
+    border: 0;
+    border-top: 1px solid var(--xanh);
+}
+
+/* 7. Responsive cho điện thoại */
+@media (max-width: 600px) {
+    .khung-tho {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    hr {
+        width: 80%;
+    }
+}
