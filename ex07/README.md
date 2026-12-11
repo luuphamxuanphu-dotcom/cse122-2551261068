@@ -18,6 +18,7 @@ ex07/
 - Thẻ ngữ nghĩa: `article`, `header`, `section`
 - Dải tiêu đề kép: `<header>` (nền `#C8102E`, chữ trắng) + `.dai-phu` (nền `#FBE3E8`, chữ đỏ in đậm)
 - Bố cục 2 cột có vạch dọc bằng CSS Grid: `grid-template-columns: 1fr 1px 1fr`
+- Đặt từng phần vào đúng ô như giao diện mục tiêu bằng `grid-column` / `grid-row`
 - Ảnh nổi góc phải bằng `float: right`, chữ chảy vòng quanh ảnh
 - Đổ bóng khung trang `box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15)`
 - Màn hình nhỏ chuyển về 1 cột bằng `@media`
