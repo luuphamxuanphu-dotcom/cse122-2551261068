@@ -1,32 +1,50 @@
 # Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich
 
-Trang giới thiệu chương trình khuyến mãi dầu gội Double Rich: dải tiêu đề kép (tiêu đề chính + tiêu đề phụ), phần thân chia 2 cột có vạch phân cách dọc ở giữa, ảnh sản phẩm nổi góc phải cột trái.
+## Giới thiệu
+
+Trang giới thiệu chương trình khuyến mãi dầu gội Double Rich, gồm:
+
+- Dải tiêu đề chính "Công nghệ dầu gội dưỡng tóc mới" (nền đỏ, chữ trắng) và dải tiêu đề phụ "TỎA SÁNG CÙNG DOUBLE RICH" (nền hồng nhạt, chữ đỏ in đậm).
+- Phần thân chia cột bằng CSS Grid, ở giữa có vạch phân cách dọc.
+- Mục "Sản phẩm khuyến mãi" và "Đối tượng tham gia" kèm ảnh sản phẩm nổi ở góc phải.
+- Mục "Cách thức nhận giải" với giải khuyến khích và giải đặc biệt, nhất, nhì.
+
+## Ảnh giao diện
+
+![Giao diện bài 07](images/screenshot.jpg)
 
 ## Cấu trúc thư mục
 
 ```
 ex07/
 ├── index.html
+├── README.md
 ├── css/
 │   └── style.css
 └── images/
-    └── DoubleRich.jpg
+    ├── DoubleRich.jpg
+    └── screenshot.jpg
 ```
 
 ## Kiến thức sử dụng
 
-- Thẻ ngữ nghĩa: `article`, `header`, `section`
-- Dải tiêu đề kép: `<header>` (nền `#C8102E`, chữ trắng) + `.dai-phu` (nền `#FBE3E8`, chữ đỏ in đậm)
-- Bố cục 2 cột có vạch dọc bằng CSS Grid: `grid-template-columns: 1fr 1px 1fr`
+- Thẻ ngữ nghĩa: `main`, `article`, `header`, `section`
+- Dải tiêu đề kép: `<header>` + `<div class="dai-phu">`
+- Bố cục có vạch dọc bằng CSS Grid: `grid-template-columns: 1fr 1px 1fr`
 - Đặt từng phần vào đúng ô như giao diện mục tiêu bằng `grid-column` / `grid-row`
-- Ảnh nổi góc phải bằng `float: right`, chữ chảy vòng quanh ảnh
+- Ảnh nổi góc phải bằng `float: right`, có khai báo `width` / `height`
+- Biến CSS (`:root`, `var(--do)`, `var(--hong-nhat)`)
 - Đổ bóng khung trang `box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15)`
-- Màn hình nhỏ chuyển về 1 cột bằng `@media`
+- Responsive: màn hình nhỏ (dưới 600px) chuyển về 1 cột bằng `@media`
 
 ## Cách chạy
 
-Mở file `index.html` bằng trình duyệt.
+1. Tải hoặc clone repository về máy.
+2. Mở file `ex07/index.html` bằng trình duyệt (Chrome, Edge, Firefox...).
+3. Hoặc mở thư mục bằng VS Code, chuột phải vào `index.html` và chọn **Open with Live Server**.
 
 ## Tác giả
 
-Phạm Xuân Phú - MSSV 2551261068
+- Họ tên: Phạm Xuân Phú
+- MSSV: 2551261068
+- Học phần: CSE122 - Phát triển ứng dụng Web cơ bản
