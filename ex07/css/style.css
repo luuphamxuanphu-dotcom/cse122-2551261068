@@ -1,6 +1,15 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG (đổi 1 chỗ, cả trang đổi theo) ===== */
+:root {
+    --do: #C8102E;          /* đỏ chủ đạo: dải tiêu đề chính, chữ tiêu đề mục */
+    --hong-nhat: #FBE3E8;   /* nền dải tiêu đề phụ */
+    --trang: #FFFFFF;       /* nền khung, chữ dải tiêu đề chính */
+    --nen-trang: #ECF0F4;   /* nền ngoài khung */
+    --vach: #E2E2E2;        /* màu vạch dọc phân cách */
+}
+
 /* ===== 1. TOÀN TRANG ===== */
 body {
-    background-color: #ECF0F4;                  /* nền xám xanh rất nhạt để khung trắng nổi lên */
+    background-color: var(--nen-trang);         /* nền xám xanh rất nhạt để khung trắng nổi lên */
     font-family: Arial, Helvetica, sans-serif;  /* kiểu chữ */
     font-size: 14px;                            /* cỡ chữ */
     margin: 0;
@@ -11,16 +20,16 @@ body {
 .khung-km {
     max-width: 860px;                              /* rộng 860px (màn hình nhỏ thì co lại) */
     margin: 0 auto;                                /* căn giữa khung trên trang */
-    background-color: #FFFFFF;                     /* nền trắng */
+    background-color: var(--trang);                /* nền trắng */
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);   /* đổ bóng phía dưới khung */
 }
 
 /* ===== 3. DẢI TIÊU ĐỀ CHÍNH <header> ===== */
 header {
-    background-color: #C8102E;   /* nền đỏ */
-    color: #FFFFFF;              /* chữ trắng */
-    padding: 14px;               /* khoảng cách từ chữ đến mép dải */
-    text-align: center;          /* căn giữa */
+    background-color: var(--do);  /* nền đỏ */
+    color: var(--trang);          /* chữ trắng */
+    padding: 14px;                /* khoảng cách từ chữ đến mép dải */
+    text-align: center;           /* căn giữa */
 }
 
 header h1 {
@@ -30,11 +39,11 @@ header h1 {
 
 /* ===== 4. DẢI TIÊU ĐỀ PHỤ <div class="dai-phu"> ===== */
 .dai-phu {
-    background-color: #FBE3E8;   /* nền hồng nhạt */
-    color: #C8102E;              /* chữ đỏ */
+    background-color: var(--hong-nhat);   /* nền hồng nhạt */
+    color: var(--do);                     /* chữ đỏ */
     font-size: 15px;
-    font-weight: 700;            /* in đậm */
-    letter-spacing: 0.5px;       /* giãn chữ một chút */
+    font-weight: 700;                     /* in đậm */
+    letter-spacing: 0.5px;                /* giãn chữ một chút */
     padding: 7px;
     text-align: center;
 }
@@ -53,7 +62,7 @@ header h1 {
 .vach-doc {
     grid-column: 2;
     grid-row: 1;
-    background-color: #E2E2E2;   /* vạch dọc: cột giữa rộng 1px được tô màu */
+    background-color: var(--vach);   /* vạch dọc: cột giữa rộng 1px được tô màu */
 }
 
 .cot-trai {
@@ -68,7 +77,7 @@ header h1 {
 
 /* Tiêu đề mỗi mục: chữ đỏ, in đậm */
 .cot h2 {
-    color: #C8102E;
+    color: var(--do);
     font-size: 15px;
     margin: 0 0 6px 0;
 }
