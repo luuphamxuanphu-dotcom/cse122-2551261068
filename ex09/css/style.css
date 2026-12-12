@@ -1,0 +1,160 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --xanh: #1565C0;          /* màu chủ đạo: đầu dải nền cột trái, chữ avatar, tiêu đề mục */
+    --xanh-dam: #0D3F7A;      /* cuối dải nền cột trái */
+    --trang: #FFFFFF;
+    --nen-trang: #EEF2FA;     /* nền ngoài thẻ CV */
+    --vien-muc: #E3EBF5;      /* gạch chân tiêu đề mục */
+    --nen-chip: #E3EFFC;      /* nền thẻ kỹ năng */
+    --chu-chip: #0D3F7A;      /* chữ thẻ kỹ năng */
+    --chu: #222222;
+}
+
+/* Tính cả padding và viền vào chiều rộng */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== 1. TOÀN TRANG ===== */
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: var(--nen-trang);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--chu);
+}
+
+/* ===== 2. KHUNG THẺ CV: lưới 2 cột 280px | 1fr ===== */
+.the-cv {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    max-width: 860px;
+    margin: 0 auto;
+    background-color: var(--trang);
+    border-radius: 12px;
+    overflow: hidden;                                 /* bo góc cả nền xanh cột trái */
+    box-shadow: 0 14px 34px rgba(20, 50, 100, 0.14);
+}
+
+/* ===== 3. CỘT TRÁI: nền xanh chuyển sắc, chữ trắng ===== */
+.cot-trai {
+    padding: 28px 22px;
+    background: linear-gradient(180deg, var(--xanh), var(--xanh-dam));
+    color: var(--trang);
+    text-align: center;
+}
+
+/* Avatar chữ tròn: Flexbox căn giữa chữ trong hình tròn */
+.avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    height: 110px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background-color: var(--trang);
+    color: var(--xanh);
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.ho-ten {
+    margin: 16px 0 2px;
+    font-size: 19px;
+}
+
+.chuc-danh {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+/* Danh sách liên hệ: căn trái */
+.lien-he {
+    margin: 17px 0 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.lien-he a {
+    color: var(--trang);
+    text-decoration: none;
+}
+
+.lien-he a:hover {
+    text-decoration: underline;
+}
+
+/* ===== 4. CỘT PHẢI: nội dung chi tiết ===== */
+.cot-phai {
+    padding: 26px 30px 42px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.cot-phai section + section {
+    margin-top: 14px;
+}
+
+/* Tiêu đề mục: chữ xanh, gạch chân mảnh */
+.cot-phai h3 {
+    margin: 0 0 8px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--vien-muc);
+    color: var(--xanh);
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.cot-phai p {
+    margin: 0;
+}
+
+.cot-phai a {
+    color: var(--xanh);
+}
+
+/* Danh sách kỹ năng dạng chip (viên thuốc) */
+.ky-nang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ky-nang li {
+    padding: 2px 16px;
+    border-radius: 999px;
+    background-color: var(--nen-chip);
+    color: var(--chu-chip);
+    font-size: 12px;
+}
+
+/* ===== 5. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
+@media (max-width: 640px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    /* Hai cột xếp chồng thành một cột */
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+
+    .lien-he {
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    .cot-phai {
+        padding: 22px 18px;
+    }
+}
