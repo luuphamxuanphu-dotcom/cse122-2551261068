@@ -61,19 +61,19 @@ body {
     font-weight: bold;
 }
 
-.ho-ten {
+.full-name {
     margin: 16px 0 2px;
     font-size: 19px;
 }
 
-.chuc-danh {
+.job-title {
     margin: 0;
     font-size: 13px;
     opacity: 0.85;
 }
 
 /* Danh sách liên hệ: căn trái */
-.lien-he {
+.contact-list {
     margin: 17px 0 0;
     padding: 0;
     list-style: none;
@@ -82,12 +82,12 @@ body {
     line-height: 1.9;
 }
 
-.lien-he a {
+.contact-list a {
     color: var(--trang);
     text-decoration: none;
 }
 
-.lien-he a:hover {
+.contact-list a:hover {
     text-decoration: underline;
 }
 
@@ -121,7 +121,7 @@ body {
 }
 
 /* Danh sách kỹ năng dạng chip (viên thuốc) */
-.ky-nang {
+.skills {
     display: flex;
     flex-wrap: wrap;
     gap: 8px 10px;
@@ -130,7 +130,7 @@ body {
     list-style: none;
 }
 
-.ky-nang li {
+.skills li {
     padding: 2px 16px;
     border-radius: 999px;
     background-color: var(--nen-chip);
@@ -149,7 +149,7 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .lien-he {
+    .contact-list {
         display: inline-block;
         margin-top: 20px;
     }
