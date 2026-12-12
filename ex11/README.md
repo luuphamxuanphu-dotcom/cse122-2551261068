@@ -45,6 +45,21 @@ ex11/
 - Biến CSS trong `:root` cho bảng màu tối (`#0F172A`, `#1E293B`, `#E2E8F0`, `#94A3B8`)
 - Responsive: dưới 800px còn 2 cột, dưới 520px còn 1 cột
 
+## Đối chiếu yêu cầu đề bài
+
+| Yêu cầu của đề | Cách thực hiện trong bài | Đạt |
+| --- | --- | --- |
+| Nền trang tối, chữ sáng | `body` nền `#0F172A`, chữ `#E2E8F0`; mô tả `#94A3B8` | ✅ |
+| Khung thư viện rộng 1000px, căn giữa | `.thu-vien` `max-width: 1000px; margin: 0 auto` | ✅ |
+| Lưới 3 cột × 2 hàng, khoảng cách 18px | `.luoi-anh` `repeat(3, 1fr)`, `gap: 18px` | ✅ |
+| 6 danh thắng dùng `figure` / `figcaption` | Chú thích "Hình 1. Vịnh Hạ Long" … "Hình 6. Động Phong Nha" | ✅ |
+| Khung ảnh nền `#1E293B`, bo góc 10px, bỏ lề mặc định | `figure { margin: 0; border-radius: 10px; }` | ✅ |
+| Ảnh cao 170px, không méo | `figure img { width: 100%; height: 170px; object-fit: cover; display: block; }` | ✅ |
+| Tên ảnh đúng đề | `1-vinh-ha-long.jpg` … `6-phong-nha.jpg` trong `images/` | ✅ |
+| Quy chuẩn nộp bài | Thư mục `ex11/` gồm `index.html`, `css/style.css`; CSS nạp bằng `<link rel="stylesheet" href="css/style.css">`, không dùng `<style>` hay `style=""` | ✅ |
+| Đặt tên | Thư mục, tệp, class tự đặt bằng tiếng Anh, chữ thường, nối bằng gạch ngang; class đề bắt buộc giữ nguyên | ✅ |
+| Chuẩn trang | `lang="vi"`, `meta charset`, `meta viewport`, `meta description`, biến CSS `:root`, responsive `@media` | ✅ |
+
 ## Cách chạy
 
 1. Tải hoặc clone repository về máy.
