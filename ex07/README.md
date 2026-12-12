@@ -37,6 +37,19 @@ ex07/
 - Đổ bóng khung trang `box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15)`
 - Responsive: màn hình nhỏ (dưới 600px) chuyển về 1 cột bằng `@media`
 
+## Đối chiếu yêu cầu đề bài
+
+| Yêu cầu của đề | Cách thực hiện trong bài | Đạt |
+| --- | --- | --- |
+| Dải tiêu đề chính nền đỏ, chữ trắng | `<header>` trong `.khung-km` | ✅ |
+| Dải tiêu đề phụ "TỎA SÁNG CÙNG DOUBLE RICH" nền hồng nhạt, chữ đỏ đậm | `<div class="dai-phu">` | ✅ |
+| Thân trang chia cột, có vạch dọc ở giữa | `.content` Grid `1fr 1px 1fr`, `.divider` | ✅ |
+| Sản phẩm khuyến mãi, Đối tượng tham gia kèm ảnh nổi phải | `.col-products`, `.product-img` `float: right` | ✅ |
+| Cách thức nhận giải với các giải thưởng | `.col-prizes`, `section` từng mục | ✅ |
+| Quy chuẩn nộp bài | Thư mục `ex07/` gồm `index.html`, `css/style.css`; CSS nạp bằng `<link rel="stylesheet" href="css/style.css">`, không dùng `<style>` hay `style=""` | ✅ |
+| Đặt tên | Thư mục, tệp, class tự đặt bằng tiếng Anh, chữ thường, nối bằng gạch ngang; class đề bắt buộc giữ nguyên | ✅ |
+| Chuẩn trang | `lang="vi"`, `meta charset`, `meta viewport`, `meta description`, biến CSS `:root`, responsive `@media` | ✅ |
+
 ## Cách chạy
 
 1. Tải hoặc clone repository về máy.
