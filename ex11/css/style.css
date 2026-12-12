@@ -1,0 +1,93 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --nen-toi: #0F172A;       /* nền trang tối */
+    --nen-the: #1E293B;       /* nền từng khung ảnh (figure) */
+    --chu-sang: #E2E8F0;      /* chữ tiêu đề và chú thích ảnh */
+    --chu-phu: #94A3B8;       /* chữ mô tả phụ */
+}
+
+/* Tính cả padding và viền vào chiều rộng */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== 1. TOÀN TRANG: nền tối hiện đại ===== */
+body {
+    margin: 0;
+    padding: 33px 16px;
+    background-color: var(--nen-toi);
+    color: var(--chu-sang);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Khung thư viện rộng 1000px, căn giữa */
+.thu-vien {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ===== 2. TIÊU ĐỀ VÀ MÔ TẢ ===== */
+.thu-vien header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.thu-vien h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+}
+
+.mo-ta {
+    margin: 0;
+    color: var(--chu-phu);
+    font-size: 14px;
+}
+
+/* ===== 3. LƯỚI 6 ẢNH: 3 cột bằng nhau × 2 hàng ===== */
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* ===== 4. KHUNG TỪNG ẢNH ===== */
+figure {
+    margin: 0;                     /* quan trọng: xóa lề 40px mặc định của figure */
+    background-color: var(--nen-the);
+    border-radius: 10px;
+    overflow: hidden;              /* ảnh bo góc theo khung */
+}
+
+/* Ảnh có kích thước gốc khác nhau vẫn cao đúng 170px, không bị méo */
+figure img {
+    display: block;                /* xóa khe hở dưới đáy ảnh */
+    width: 100%;
+    height: 170px;
+    object-fit: cover;             /* cắt ảnh cho vừa khung, giữ tỉ lệ */
+}
+
+figure figcaption {
+    padding: 10px 12px;
+    font-size: 13px;
+}
+
+/* ===== 5. MÀN HÌNH NHỎ ===== */
+/* Máy tính bảng: 2 cột */
+@media (max-width: 800px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Điện thoại: 1 cột */
+@media (max-width: 520px) {
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+
+    figure img {
+        height: 200px;
+    }
+}
