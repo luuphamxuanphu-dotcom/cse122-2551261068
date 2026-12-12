@@ -22,6 +22,7 @@ body {
     min-height: 100vh;         /* cao bằng màn hình để căn giữa dọc được */
     margin: 0;
     padding: 16px;
+    font-family: "Times New Roman", Times, serif;
 }
 
 /* ===== 2. KHUNG BAO BÀI THƠ ===== */
