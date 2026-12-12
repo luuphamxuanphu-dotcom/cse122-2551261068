@@ -39,6 +39,22 @@ ex10/
 - Hiệu ứng `:focus` viền xanh khi đang nhập, `accent-color` cho hộp kiểm
 - Biến CSS trong `:root`; responsive dưới 600px mọi trường xếp 1 cột
 
+## Đối chiếu yêu cầu đề bài
+
+| Yêu cầu của đề | Cách thực hiện trong bài | Đạt |
+| --- | --- | --- |
+| Khung thẻ form rộng 660px, bo góc 12px, nền trắng, đổ bóng | `<article class="the-form">` `overflow: hidden` | ✅ |
+| Đầu thẻ nền `#0F766E`, chữ trắng, tiêu đề + mô tả | `<header>` `padding: 20px 26px` | ✅ |
+| Hàng 1: Họ và tên (text), Email (email) | `div.dong-2-cot` Grid `1fr 1fr`, `gap: 16px` | ✅ |
+| Hàng 2: Số điện thoại (tel), Chủ đề (select 3 lựa chọn) | `div.dong-2-cot`, `<select>` gồm Hỏi về khoá học / Hỗ trợ kỹ thuật / Khác | ✅ |
+| Hàng 3: Nội dung toàn chiều rộng | `<textarea rows="4">` | ✅ |
+| Hàng 4: hộp kiểm kèm nhãn | `<input type="checkbox">` + `<label for="agree">` | ✅ |
+| Hàng 5: nút Gửi liên hệ (submit, nền `#0F766E`) và Nhập lại (reset, nền `#E2E8F0`) | `.btn-submit`, `.btn-reset` | ✅ |
+| Nhãn liên kết với ô nhập | Mọi `<label for="...">` khớp `id` của ô nhập | ✅ |
+| Quy chuẩn nộp bài | Thư mục `ex10/` gồm `index.html`, `css/style.css`; CSS nạp bằng `<link rel="stylesheet" href="css/style.css">`, không dùng `<style>` hay `style=""` | ✅ |
+| Đặt tên | Thư mục, tệp, class tự đặt bằng tiếng Anh, chữ thường, nối bằng gạch ngang; class đề bắt buộc giữ nguyên | ✅ |
+| Chuẩn trang | `lang="vi"`, `meta charset`, `meta viewport`, `meta description`, biến CSS `:root`, responsive `@media` | ✅ |
+
 ## Cách chạy
 
 1. Tải hoặc clone repository về máy.
