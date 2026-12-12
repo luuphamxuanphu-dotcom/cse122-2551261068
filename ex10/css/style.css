@@ -1,0 +1,178 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --xanh-vit: #0F766E;      /* nền đầu thẻ và nút Gửi liên hệ */
+    --xanh-vit-dam: #0B5E58;  /* nút Gửi liên hệ khi rê chuột */
+    --xam-nhat: #E2E8F0;      /* nền nút Nhập lại */
+    --vien-o: #D5DFEA;        /* viền ô nhập */
+    --nen-trang: #F1F5FC;     /* nền ngoài thẻ */
+    --chu: #1F2937;
+    --chu-nhan: #334155;      /* chữ nhãn của ô nhập */
+    --trang: #FFFFFF;
+}
+
+/* Tính cả padding và viền vào chiều rộng, ô nhập không bị tràn */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== 1. TOÀN TRANG ===== */
+body {
+    margin: 0;
+    padding: 26px 16px;
+    background-color: var(--nen-trang);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--chu);
+}
+
+/* ===== 2. KHUNG THẺ FORM ===== */
+.the-form {
+    max-width: 660px;
+    margin: 0 auto;
+    background-color: var(--trang);
+    border-radius: 12px;
+    overflow: hidden;                                 /* bo góc cả phần đầu thẻ */
+    box-shadow: 0 10px 28px rgba(15, 40, 80, 0.12);
+}
+
+/* ===== 3. ĐẦU THẺ: nền xanh cổ vịt, chữ trắng ===== */
+.the-form header {
+    padding: 20px 26px;
+    background-color: var(--xanh-vit);
+    color: var(--trang);
+}
+
+.the-form h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+}
+
+.the-form header p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* ===== 4. THÂN FORM ===== */
+form {
+    padding: 26px 26px 22px;
+}
+
+/* Hàng 2 cột ngang nhau */
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Mỗi trường gồm nhãn ở trên, ô nhập ở dưới */
+.truong {
+    margin-bottom: 15px;
+}
+
+.truong label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--chu-nhan);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Ô nhập, ô chọn và ô văn bản dùng chung kiểu */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--vien-o);
+    border-radius: 6px;
+    background-color: var(--trang);
+    color: var(--chu);
+    font-family: inherit;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Viền xanh khi đang nhập */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--xanh-vit);
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+/* ===== 5. HỘP KIỂM ĐỒNG Ý ===== */
+.dong-kiem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0 36px;
+    font-size: 13px;
+}
+
+.dong-kiem input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--xanh-vit);
+}
+
+/* ===== 6. HAI NÚT BẤM ===== */
+.dong-nut {
+    display: flex;
+    gap: 10px;
+}
+
+.dong-nut button {
+    padding: 11px 22px;
+    border: 0;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: var(--xanh-vit);
+    color: var(--trang);
+}
+
+.nut-gui:hover {
+    background-color: var(--xanh-vit-dam);
+}
+
+.nut-lai {
+    background-color: var(--xam-nhat);
+    color: var(--chu);
+}
+
+.nut-lai:hover {
+    filter: brightness(0.95);
+}
+
+/* ===== 7. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 12px 10px;
+    }
+
+    /* Hàng 2 cột chuyển thành 1 cột */
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .the-form header,
+    form {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
