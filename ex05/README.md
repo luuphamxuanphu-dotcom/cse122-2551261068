@@ -1,30 +1,48 @@
-# Bài 05: Công ty Hoa tươi Nhân Ái
+# Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái
 
-Trang giới thiệu công ty hoa tươi, bố cục 2 cột: ảnh hoa hồng bên trái, thông tin giới thiệu và liên hệ bên phải.
+## Giới thiệu
+
+Trang giới thiệu Công ty Hoa tươi Nhân Ái với bố cục 2 cột:
+
+- Tiêu đề công ty màu hồng đậm, căn giữa.
+- Cột trái: ảnh hoa hồng `Rose.gif`.
+- Cột phải: mục "1. Giới thiệu" (danh sách chấm vuông) và "2. Liên hệ" (danh sách chấm tròn rỗng).
+- Dòng bản quyền ở cuối cột phải, chữ xanh gạch chân, căn giữa.
+
+## Ảnh giao diện
+
+![Giao diện bài 05](images/screenshot.jpg)
 
 ## Cấu trúc thư mục
 
 ```
 ex05/
 ├── index.html
+├── README.md
 ├── css/
 │   └── style.css
 └── images/
-    └── Rose.jpg
+    ├── Rose.gif
+    └── screenshot.jpg
 ```
 
 ## Kiến thức sử dụng
 
-- Bố cục 2 cột bằng `display: grid` (`grid-template-columns: 220px 1fr`)
-- Thẻ `section`, `ul`, `li`
-- Kiểu đầu dòng danh sách: vuông (`square`) và tròn rỗng (`circle`)
-- Nhãn mục nền hồng dùng `display: inline-block`
-- Ký hiệu bản quyền `&copy;`
+- Thẻ ngữ nghĩa: `header`, `main`, `section`, `footer`
+- Bố cục 2 cột bằng CSS Grid: `grid-template-columns: 220px 1fr`
+- Nhãn tiêu đề mục `display: inline-block` nền hồng
+- Kiểu chấm đầu dòng `list-style-type: square` và `circle`
+- Biến CSS trong `:root`, `box-sizing: border-box`
+- Responsive: dưới 600px chuyển về 1 cột
 
 ## Cách chạy
 
-Mở file `index.html` bằng trình duyệt.
+1. Tải hoặc clone repository về máy.
+2. Mở file `ex05/index.html` bằng trình duyệt (Chrome, Edge, Firefox...).
+3. Hoặc mở thư mục bằng VS Code, chuột phải vào `index.html` và chọn **Open with Live Server**.
 
 ## Tác giả
 
-Phạm Xuân Phú - MSSV 2551261068
+- Họ tên: Phạm Xuân Phú
+- MSSV: 2551261068
+- Học phần: CSE122 - Phát triển ứng dụng Web cơ bản
