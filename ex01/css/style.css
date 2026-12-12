@@ -1,43 +1,78 @@
-        :root {
-             --xanh: #0033CC;
-            --do: #D40000;
-        }
-        body{
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            margin: 0;
-        }
-        .khung-tho{
-            width: 640px;
-            background-color:  #FFFDE7;
-            padding: 24px;
-            text-align: center;
-            border: 1px solid #9E9E9E;
-        }
-        h1{
-            color: var(--do);
-            text-align: center;
-            background-color: #FFD9E6;
-            font-size: 26px;
-            padding: 6px 0;
-            margin: 0 0 20px;
-        }
-        .kho{
-            font-style: italic;
-            text-align: center;
-            line-height: 1.7;
-        }
-        .xanh{
-             color: var(--xanh);
-        }
-        .do{
-            color: var(--do);
-        }
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --xanh: #0033CC;         /* chữ khổ 1, khổ 3 và đường kẻ hr */
+    --do: #D40000;           /* chữ tiêu đề và khổ 2 */
+    --nen-khung: #FFFDE7;    /* nền vàng nhạt của khung thơ */
+    --vien-khung: #9E9E9E;   /* viền xám mảnh của khung thơ */
+    --nen-tieu-de: #FFD9E6;  /* nền hồng phấn của tiêu đề */
+}
 
-        hr{
-            width: 55%;
-            border: 0;
-            border-top: 1px solid var(--xanh);
-        }
+/* Tính cả padding và viền vào chiều rộng để khung không bị tràn */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== 1. TOÀN TRANG: căn giữa khung thơ bằng Flexbox ===== */
+body {
+    display: flex;
+    justify-content: center;   /* căn giữa theo chiều ngang */
+    align-items: center;       /* căn giữa theo chiều dọc */
+    min-height: 100vh;         /* cao bằng màn hình để căn giữa dọc được */
+    margin: 0;
+    padding: 16px;
+}
+
+/* ===== 2. KHUNG BAO BÀI THƠ ===== */
+.khung-tho {
+    width: 640px;
+    max-width: 100%;                         /* màn hình nhỏ thì co lại */
+    background-color: var(--nen-khung);
+    padding: 24px;
+    text-align: center;
+    border: 1px solid var(--vien-khung);
+}
+
+/* ===== 3. TIÊU ĐỀ BÀI THƠ ===== */
+h1 {
+    color: var(--do);
+    background-color: var(--nen-tieu-de);
+    font-size: 26px;
+    text-align: center;
+    padding: 6px 0;
+    margin: 0 0 20px;
+}
+
+/* ===== 4. CÁC KHỔ THƠ ===== */
+.kho {
+    font-style: italic;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.xanh {
+    color: var(--xanh);
+}
+
+.do {
+    color: var(--do);
+}
+
+/* Đường kẻ ngang giữa các khổ: rộng 55%, chỉ có 1 nét phía trên */
+hr {
+    width: 55%;
+    border: 0;
+    border-top: 1px solid var(--xanh);
+}
+
+/* ===== 5. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
+@media (max-width: 700px) {
+    .khung-tho {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
