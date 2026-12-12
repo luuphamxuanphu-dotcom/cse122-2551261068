@@ -7,6 +7,8 @@
     <meta charset="UTF-8">
     <!-- Giúp trang hiển thị đẹp trên điện thoại -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Mô tả ngắn về trang -->
+    <meta name="description" content="Bảng danh sách 8 món ngon Hà Nội.">
     <!-- Chữ hiện trên tab trình duyệt -->
     <title>Các món ngon Hà Nội</title>
     <!-- Gắn file CSS (file trang trí) vào trang -->
@@ -16,66 +18,70 @@
 <!-- ===== PHẦN BODY: nội dung hiện ra màn hình ===== -->
 <body>
     <!-- Tiêu đề lớn của trang -->
-    <h1>Các món ngon Hà Nội</h1>
+    <header>
+        <h1>Các món ngon Hà Nội</h1>
+    </header>
 
     <!-- Khung bố cục chia làm 2 cột: bên trái là ảnh, bên phải là bảng -->
-    <div class="bo-cuc">
+    <main class="bo-cuc">
 
         <!-- CỘT 1: hình ảnh -->
-        <div class="cot-anh">
-            <img src="images/Bat.gif" alt="Bát ăn minh họa món ngon Hà Nội">
+        <div class="col-image">
+            <img src="images/Bat.gif" alt="Bát ăn minh họa món ngon Hà Nội" width="220" height="200">
         </div>
 
         <!-- CỘT 2: bảng danh sách món ăn -->
-        <div class="cot-bang">
+        <div class="col-table">
             <table>
-                <!-- thead = hàng tiêu đề của bảng -->
+                <!-- caption = tên của bảng (ẩn đi vì đã có tiêu đề h1, nhưng trình đọc màn hình vẫn đọc được) -->
+                <caption class="visually-hidden">Danh sách 8 món ngon Hà Nội</caption>
+
+                <!-- thead = hàng tiêu đề của bảng; scope="col" cho biết ô này là tiêu đề của cả cột -->
                 <thead>
                     <tr>
-                        <th class="stt">STT</th>
-                        <th>Tên món ăn</th>
+                        <th scope="col" class="col-no">STT</th>
+                        <th scope="col">Tên món ăn</th>
                     </tr>
                 </thead>
 
-                <!-- tbody = phần dữ liệu của bảng -->
-                <!-- tr = 1 hàng, td = 1 ô trong hàng -->
+                <!-- tbody = phần dữ liệu của bảng; tr = 1 hàng, td = 1 ô trong hàng -->
                 <tbody>
                     <tr>
-                        <td class="stt">1</td>
+                        <td class="col-no">1</td>
                         <td>Bánh cuốn Thanh Trì</td>
                     </tr>
                     <tr>
-                        <td class="stt">2</td>
+                        <td class="col-no">2</td>
                         <td>Xôi Hà Nội</td>
                     </tr>
                     <tr>
-                        <td class="stt">3</td>
+                        <td class="col-no">3</td>
                         <td>Chả cá Lã Vọng</td>
                     </tr>
                     <tr>
-                        <td class="stt">4</td>
+                        <td class="col-no">4</td>
                         <td>Cháo Cóc</td>
                     </tr>
                     <tr>
-                        <td class="stt">5</td>
+                        <td class="col-no">5</td>
                         <td>Bánh Gai Ninh Giang</td>
                     </tr>
                     <tr>
-                        <td class="stt">6</td>
+                        <td class="col-no">6</td>
                         <td>Bún Thang Hà Nội</td>
                     </tr>
                     <tr>
-                        <td class="stt">7</td>
+                        <td class="col-no">7</td>
                         <td>Canh Lằng</td>
                     </tr>
                     <tr>
-                        <td class="stt">8</td>
+                        <td class="col-no">8</td>
                         <td>Vịt quay Lạng Sơn</td>
                     </tr>
                 </tbody>
             </table>
         </div>
 
-    </div>
+    </main>
 </body>
 </html>
