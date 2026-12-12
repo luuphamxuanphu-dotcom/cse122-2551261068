@@ -1,30 +1,49 @@
-# Bài 02: Du lịch Trung Hoa - Vạn Lý Trường Thành
+# Bài 02: Banner quảng cáo tour "Hành trình Trung Hoa"
 
-Banner giới thiệu tour du lịch Trung Hoa của công ty Hoàn Mỹ, có ảnh Vạn Lý Trường Thành nằm bên phải đoạn văn.
+## Giới thiệu
+
+Banner quảng cáo tour du lịch Trung Hoa của công ty du lịch Hoàn Mỹ, gồm:
+
+- Tiêu đề trích dẫn “Bất đáo Trường Thành phi hảo hán”... chữ trắng có bóng đổ.
+- Nền chuyển sắc vàng mù tạt (`#C9A227` → `#A8861B`, góc 160deg).
+- Ảnh Vạn Lý Trường Thành nổi bên phải, viền trắng bo góc.
+- Ba đoạn giới thiệu hành trình Bắc Kinh – Thượng Hải – Hàng Châu, căn đều hai bên.
+
+## Ảnh giao diện
+
+![Giao diện bài 02](images/screenshot.jpg)
 
 ## Cấu trúc thư mục
 
 ```
 ex02/
 ├── index.html
+├── README.md
 ├── css/
 │   └── style.css
 └── images/
-    └── vanlytruongthanh.jpg
+    ├── greatwall.jpg
+    └── screenshot.jpg
 ```
 
 ## Kiến thức sử dụng
 
-- Nền chuyển màu `linear-gradient`
-- Đổ bóng chữ `text-shadow`
-- Ảnh trôi phải `float: right`
+- Thẻ ngữ nghĩa: `main`, `article`
+- Nền chuyển sắc `linear-gradient(160deg, ...)` và `box-shadow`
+- Bóng đổ chữ `text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5)`
+- Ảnh nổi phải `float: right`, có khai báo `width` / `height`
 - `display: flow-root` để khung ôm trọn ảnh float
-- Căn đều hai bên `text-align: justify`
+- Biến CSS trong `:root`, `box-sizing: border-box`
+- Responsive: dưới 600px ảnh thôi float và rộng 100%
 
 ## Cách chạy
 
-Mở file `index.html` bằng trình duyệt.
+1. Tải hoặc clone repository về máy.
+2. Mở file `ex02/index.html` bằng trình duyệt (Chrome, Edge, Firefox...).
+3. Hoặc mở thư mục bằng VS Code, chuột phải vào `index.html` và chọn **Open with Live Server**.
 
 ## Tác giả
 
-Phạm Xuân Phú - MSSV 2551261068
+- Họ tên: Phạm Xuân Phú
+- MSSV: 2551261068
+- Học phần: CSE122 - Phát triển ứng dụng Web cơ bản
