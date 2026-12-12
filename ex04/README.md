@@ -1,30 +1,48 @@
-# Bài 04: Đà Nẵng - Thành phố đáng sống
+# Bài 04: Trang giới thiệu thành phố Đà Nẵng
 
-Trang giới thiệu thành phố Đà Nẵng: tiêu đề hai dòng, ảnh Cầu Rồng, tiêu đề phụ có nền màu và chữ cái đầu đoạn phóng to.
+## Giới thiệu
+
+Trang giới thiệu "Đà Nẵng – Thành phố đáng sống", gồm:
+
+- Tiêu đề 2 dòng viết hoa màu xanh da trời đậm, dòng 2 nhỏ hơn.
+- Ảnh banner toàn cảnh rộng hết bài, cao tối đa 280px, bo góc.
+- Thanh tiêu đề phụ "Cầu Rồng – biểu tượng sông Hàn" nền xanh, chữ trắng, căn phải.
+- Chữ cái đầu mỗi đoạn là Drop Cap màu đỏ; "Bà Nà Hills" và "bán đảo Sơn Trà" in đậm bằng `<strong>`.
+
+## Ảnh giao diện
+
+![Giao diện bài 04](images/screenshot.jpg)
 
 ## Cấu trúc thư mục
 
 ```
 ex04/
 ├── index.html
+├── README.md
 ├── css/
 │   └── style.css
 └── images/
-    └── da-nang.jpg
+    ├── da-nang.jpg
+    └── screenshot.jpg
 ```
 
 ## Kiến thức sử dụng
 
-- Tiêu đề viết hoa `text-transform: uppercase`, dòng phụ dùng `span` với `display: block`
-- Ảnh rộng hết khung, cắt vừa khung bằng `object-fit: cover`
-- Chữ cái đầu đoạn to (`::first-letter`)
-- Tiêu đề phụ nền xanh, căn phải
-- In đậm bằng thẻ `b`
+- Thẻ ngữ nghĩa: `main`, `article`, `header`, `strong`
+- Tiêu đề 2 dòng: `<h1>` kết hợp `<span>` với `display: block`, `text-transform: uppercase`
+- Ảnh banner `object-fit: cover`, hiệu ứng `transform: scale(1.02)` + `transition` khi rê chuột
+- Phần tử giả `::first-letter` tạo Drop Cap
+- Biến CSS trong `:root`, `box-sizing: border-box`
+- Responsive: dưới 480px giảm cỡ chữ và chiều cao ảnh
 
 ## Cách chạy
 
-Mở file `index.html` bằng trình duyệt.
+1. Tải hoặc clone repository về máy.
+2. Mở file `ex04/index.html` bằng trình duyệt (Chrome, Edge, Firefox...).
+3. Hoặc mở thư mục bằng VS Code, chuột phải vào `index.html` và chọn **Open with Live Server**.
 
 ## Tác giả
 
-Phạm Xuân Phú - MSSV 2551261068
+- Họ tên: Phạm Xuân Phú
+- MSSV: 2551261068
+- Học phần: CSE122 - Phát triển ứng dụng Web cơ bản
