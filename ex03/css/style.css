@@ -20,7 +20,7 @@ body {
     min-height: 100vh;
     padding: 16px;
     background: linear-gradient(180deg, var(--bien-nhat), var(--bien-dam));
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Times New Roman", Times, serif;
     font-size: 18px;
     line-height: 1.6;
     display: flex;
