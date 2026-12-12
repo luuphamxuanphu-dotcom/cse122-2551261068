@@ -25,6 +25,11 @@ body {
     font-family: "Times New Roman", Times, serif;
 }
 
+/* Thẻ main không được rộng hơn màn hình */
+main {
+    max-width: 100%;
+}
+
 /* ===== 2. KHUNG BAO BÀI THƠ ===== */
 .khung-tho {
     width: 640px;
