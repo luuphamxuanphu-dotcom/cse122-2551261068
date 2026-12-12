@@ -13,6 +13,10 @@ Repository bài tập HTML5/CSS3 của học phần CSE122.
 | 05 | Trang giới thiệu Công ty Hoa tươi Nhân Ái | [ex05](ex05/) |
 | 06 | Bảng danh sách "Các món ngon Hà Nội" | [ex06](ex06/) |
 | 07 | Trang khuyến mãi dầu gội Double Rich | [ex07](ex07/) |
+| 08 | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" | [ex08](ex08/) |
+| 09 | Trang Hồ sơ cá nhân trực tuyến (CV Online) | [ex09](ex09/) |
+| 10 | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | [ex10](ex10/) |
+| 11 | Thư viện ảnh danh thắng Việt Nam (figure / figcaption) | [ex11](ex11/) |
 
 ## Cấu trúc mỗi bài
 
