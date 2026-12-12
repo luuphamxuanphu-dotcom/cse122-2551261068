@@ -1,60 +1,87 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --hong-dam: #C2185B;   /* màu tiêu đề công ty */
+    --hong: #FFC0CB;       /* nền nhãn tiêu đề mục */
+    --xanh-link: #0000EE;  /* màu dòng bản quyền */
+    --den: #000000;
+}
+
+/* Tính cả padding và viền vào chiều rộng */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== 1. TOÀN TRANG ===== */
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Times New Roman", Times, serif;
     font-size: 16px;
     line-height: 1.6;
+    margin: 0;
+    padding: 20px 0;
 }
 
+/* ===== 2. TIÊU ĐỀ CÔNG TY ===== */
 h1 {
-    color: #C2185B;
+    color: var(--hong-dam);
     font-size: 26px;
     text-align: center;
-    margin: 0 22px;
+    margin: 0 0 22px;
 }
 
+/* ===== 3. LƯỚI 2 CỘT: ảnh 220px | nội dung ===== */
 .bo-cuc-2-cot {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
+    align-items: center;   /* ảnh và nội dung căn giữa theo chiều dọc */
     margin: 0 22px;
 }
 
-.cot-trai img {
+.col-left img {
     display: block;
     width: 100%;
-    height: auto;
+    height: auto;          /* giữ đúng tỉ lệ ảnh */
 }
 
+/* ===== 4. NHÃN TIÊU ĐỀ MỤC ===== */
 .nhan-muc {
-    background-color: #FFC0CB;
-    color: #000;
-    font-weight: bold;
     display: inline-block;
-    padding: 4px 10px;
+    background-color: var(--hong);
+    color: var(--den);
+    font-weight: bold;
     font-size: 16px;
+    padding: 4px 10px;
+    margin: 0;
 }
 
+/* ===== 5. HAI KIỂU DANH SÁCH ===== */
 .ds-vuong {
-    list-style-type: square;
+    list-style-type: square;   /* chấm đầu dòng hình vuông đặc */
     line-height: 1.9;
 }
 
 .ds-tron {
-    list-style-type: circle;
+    list-style-type: circle;   /* chấm đầu dòng hình tròn rỗng */
     line-height: 1.9;
 }
 
-.ban-quyen {
-    color: #0000EE;
+/* ===== 6. DÒNG BẢN QUYỀN ===== */
+.copyright {
+    color: var(--xanh-link);
     text-decoration: underline;
     text-align: center;
 }
 
+/* ===== 7. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
 @media (max-width: 600px) {
     .bo-cuc-2-cot {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr;   /* chuyển về 1 cột */
     }
 
-    .cot-trai img {
+    .col-left img {
         max-width: 220px;
+        margin: 0 auto;               /* ảnh căn giữa */
     }
 }
