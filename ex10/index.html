@@ -20,11 +20,11 @@
             <form action="#" method="post">
                 <!-- Hàng 1: Họ và tên | Email -->
                 <div class="dong-2-cot">
-                    <div class="truong">
-                        <label for="ho-ten">Họ và tên</label>
-                        <input type="text" id="ho-ten" name="ho-ten" placeholder="Nguyễn Văn An" autocomplete="name" required>
+                    <div class="field">
+                        <label for="full-name">Họ và tên</label>
+                        <input type="text" id="full-name" name="full-name" placeholder="Nguyễn Văn An" autocomplete="name" required>
                     </div>
-                    <div class="truong">
+                    <div class="field">
                         <label for="email">Email</label>
                         <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email" required>
                     </div>
@@ -32,36 +32,36 @@
 
                 <!-- Hàng 2: Số điện thoại | Chủ đề -->
                 <div class="dong-2-cot">
-                    <div class="truong">
-                        <label for="so-dien-thoai">Số điện thoại</label>
-                        <input type="tel" id="so-dien-thoai" name="so-dien-thoai" placeholder="0987 654 321" autocomplete="tel">
+                    <div class="field">
+                        <label for="phone">Số điện thoại</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0987 654 321" autocomplete="tel">
                     </div>
-                    <div class="truong">
-                        <label for="chu-de">Chủ đề</label>
-                        <select id="chu-de" name="chu-de">
-                            <option value="khoa-hoc">Hỏi về khoá học</option>
-                            <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
-                            <option value="khac">Khác</option>
+                    <div class="field">
+                        <label for="topic">Chủ đề</label>
+                        <select id="topic" name="topic">
+                            <option value="course">Hỏi về khoá học</option>
+                            <option value="technical">Hỗ trợ kỹ thuật</option>
+                            <option value="other">Khác</option>
                         </select>
                     </div>
                 </div>
 
                 <!-- Hàng 3: Nội dung (toàn chiều rộng) -->
-                <div class="truong">
-                    <label for="noi-dung">Nội dung</label>
-                    <textarea id="noi-dung" name="noi-dung" rows="4" placeholder="Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ." required></textarea>
+                <div class="field">
+                    <label for="message">Nội dung</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ." required></textarea>
                 </div>
 
                 <!-- Hàng 4: Hộp kiểm đồng ý -->
-                <div class="dong-kiem">
-                    <input type="checkbox" id="dong-y" name="dong-y" checked>
-                    <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
+                <div class="check-row">
+                    <input type="checkbox" id="agree" name="agree" checked>
+                    <label for="agree">Tôi đồng ý nhận email phản hồi.</label>
                 </div>
 
                 <!-- Hàng 5: Hai nút bấm -->
-                <div class="dong-nut">
-                    <button type="submit" class="nut-gui">Gửi liên hệ</button>
-                    <button type="reset" class="nut-lai">Nhập lại</button>
+                <div class="button-row">
+                    <button type="submit" class="btn-submit">Gửi liên hệ</button>
+                    <button type="reset" class="btn-reset">Nhập lại</button>
                 </div>
             </form>
         </article>

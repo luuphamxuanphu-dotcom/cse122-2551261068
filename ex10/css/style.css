@@ -67,11 +67,11 @@ form {
 }
 
 /* Mỗi trường gồm nhãn ở trên, ô nhập ở dưới */
-.truong {
+.field {
     margin-bottom: 15px;
 }
 
-.truong label {
+.field label {
     display: block;
     margin-bottom: 6px;
     color: var(--chu-nhan);
@@ -110,7 +110,7 @@ textarea:focus {
 }
 
 /* ===== 5. HỘP KIỂM ĐỒNG Ý ===== */
-.dong-kiem {
+.check-row {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -118,7 +118,7 @@ textarea:focus {
     font-size: 13px;
 }
 
-.dong-kiem input {
+.check-row input {
     width: 16px;
     height: 16px;
     margin: 0;
@@ -126,12 +126,12 @@ textarea:focus {
 }
 
 /* ===== 6. HAI NÚT BẤM ===== */
-.dong-nut {
+.button-row {
     display: flex;
     gap: 10px;
 }
 
-.dong-nut button {
+.button-row button {
     padding: 11px 22px;
     border: 0;
     border-radius: 6px;
@@ -140,21 +140,21 @@ textarea:focus {
     cursor: pointer;
 }
 
-.nut-gui {
+.btn-submit {
     background-color: var(--xanh-vit);
     color: var(--trang);
 }
 
-.nut-gui:hover {
+.btn-submit:hover {
     background-color: var(--xanh-vit-dam);
 }
 
-.nut-lai {
+.btn-reset {
     background-color: var(--xam-nhat);
     color: var(--chu);
 }
 
-.nut-lai:hover {
+.btn-reset:hover {
     filter: brightness(0.95);
 }
 
