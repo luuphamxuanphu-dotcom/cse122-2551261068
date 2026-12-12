@@ -1,58 +1,107 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --xanh-troi: #1565C0;   /* tiêu đề chính, nền thanh tiêu đề phụ */
+    --do: #C62828;          /* chữ cái đầu đoạn (Drop Cap) */
+    --trang: #FFFFFF;
+}
+
+/* Tính cả padding và viền vào chiều rộng */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== 1. TOÀN TRANG ===== */
 body {
-  background-color: white;
-  font-family: "Times New Roman", serif;
-  margin: 0;
-  padding: 20px;
+    background-color: var(--trang);
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 20px;
 }
 
-.bai-viet {
-  max-width: 660px;
-  margin: 30px auto;
+/* Khung bài viết căn giữa */
+.post {
+    max-width: 660px;
+    margin: 30px auto;
 }
 
+/* ===== 2. TIÊU ĐỀ CHÍNH 2 DÒNG ===== */
 h1 {
-  color: #1565c0;
-  font-size: 26px;
-  text-align: center;
-  text-transform: uppercase;
-  margin: 0;
+    color: var(--xanh-troi);
+    font-size: 26px;
+    text-align: center;
+    text-transform: uppercase;   /* viết hoa toàn bộ */
+    margin: 0;
 }
 
+/* Dòng 2 của tiêu đề: nhỏ hơn và xuống dòng riêng */
 h1 span {
-  display: block;
-  font-size: 0.7em;
+    display: block;
+    font-size: 0.7em;
 }
 
-.anh-da-nang {
-  width: 100%;
-  height: 280px;
-  object-fit: cover;
-  border-radius: 8px;
-  margin: 16px 0;
-  display: block;
+/* ===== 3. ẢNH BANNER TOÀN CẢNH ===== */
+.anh-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 280px;           /* cao tối đa 280px */
+    object-fit: cover;           /* cắt vừa khung, không méo ảnh */
+    border-radius: 8px;
+    margin: 16px 0;
+    transition: transform 0.3s ease;
 }
 
-.than-bai {
-  font-size: 16px;
-  line-height: 1.7;
-  text-align: justify;
-  margin: 16px 0;
+/* Rê chuột vào ảnh thì phóng to nhẹ */
+.anh-banner:hover {
+    transform: scale(1.02);
 }
 
-.than-bai::first-letter {
-  float: left;
-  color: #c62828;
-  font-size: 3rem;
-  font-weight: bold;
-  line-height: 0.85;
-  padding: 0.1rem 0.35rem 0 0;
+/* ===== 4. ĐOẠN VĂN ===== */
+.post p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin: 16px 0;
 }
 
-.tieu-de-phu {
-  background-color: #1565c0;
-  color: white;
-  text-align: right;
-  font-size: 14px;
-  font-weight: normal;
-  padding: 6px 10px;
+/* Chữ cái đầu mỗi đoạn văn to, màu đỏ (Drop Cap) */
+.post p::first-letter {
+    float: left;
+    color: var(--do);
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.85;
+    padding: 0.1rem 0.35rem 0 0;
+}
+
+/* ===== 5. THANH TIÊU ĐỀ PHỤ ===== */
+.sub-title {
+    background-color: var(--xanh-troi);
+    color: var(--trang);
+    text-align: right;           /* căn lề phải */
+    font-size: 14px;
+    font-weight: normal;
+    padding: 6px 10px;
+    margin: 0;
+}
+
+/* ===== 6. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .post {
+        margin: 12px auto;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .anh-banner {
+        max-height: 200px;
+    }
 }
