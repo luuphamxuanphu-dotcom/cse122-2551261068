@@ -1,70 +1,105 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --bien-nhat: #7EC8E3;                    /* xanh biển nhạt (đầu dải nền) */
+    --bien-dam: #0A5C8A;                     /* xanh biển đậm (cuối dải nền) */
+    --xanh-dam: #0B3D5C;                     /* tiêu đề, nền sapo, chữ cái đầu đoạn */
+    --nen-the: rgba(255, 255, 255, 0.95);    /* nền thẻ trắng bài viết */
+    --trang: #FFFFFF;
+}
+
+/* Tính cả padding và viền vào chiều rộng */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== 1. NỀN TOÀN TRANG: dải màu xanh biển, căn giữa bài viết ===== */
 body {
-  margin: 0;
-  min-height: 100vh;
-  padding: 16px;
-  box-sizing: border-box;
-  background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 18px;
-  line-height: 1.6;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
+    margin: 0;
+    min-height: 100vh;
+    padding: 16px;
+    background: linear-gradient(180deg, var(--bien-nhat), var(--bien-dam));
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;   /* căn giữa theo chiều ngang */
+    align-items: center;       /* căn giữa theo chiều dọc */
 }
 
-.bai-viet {
-  width: 820px;
-  max-width: calc(100% - 56px);
-  padding: 28px;
-  background: rgba(255, 255, 255, 0.95);
-  border-radius: 10px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
-}
-
-h1 {
-  color: #0b3d5c;
-  text-align: center;
-  font-size: 28px;
-  line-height: 1.3;
-  margin: 0 0 18px;
-}
-
-.sapo {
-  background-color: #0b3d5c;
-  color: white;
-  font-style: italic;
-  padding: 14px 18px;
-  border-radius: 6px;
-  margin: 0 0 18px;
-}
-
-.anh-ha-long {
-  float: right;
-  width: 280px;
-  border-radius: 8px;
-  margin: 0 0 12px 18px;
-}
-
-.than-bai {
-  text-align: justify;
-  margin: 0 0 16px;
-}
-
-.than-bai::first-letter {
-  float: left;
-  color: #0b3d5c;
-  font-size: 3rem;
-  font-weight: bold;
-  line-height: 0.85;
-  padding: 0.1rem 0.4rem 0 0;
-}
-
-@media (max-width: 700px) {
-  .anh-ha-long {
-    float: none;
-    display: block;
+main {
     width: 100%;
-    height: auto;
-    margin: 0 0 12px;
-  }
+    max-width: 820px;          /* bài viết rộng 820px */
+}
+
+/* ===== 2. KHUNG BÀI VIẾT (thẻ trắng bo góc) ===== */
+.bai-viet {
+    padding: 28px;
+    background: var(--nen-the);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);   /* đổ bóng sâu */
+    display: flow-root;                            /* luôn bao trọn ảnh float */
+}
+
+/* ===== 3. TIÊU ĐỀ ===== */
+h1 {
+    color: var(--xanh-dam);
+    text-align: center;
+    font-size: 28px;
+    line-height: 1.3;
+    margin: 0 0 18px;
+}
+
+/* ===== 4. ĐOẠN MỞ ĐẦU (SAPO) ===== */
+.sapo {
+    background-color: var(--xanh-dam);
+    color: var(--trang);
+    font-style: italic;
+    padding: 14px 18px;
+    border-radius: 6px;
+    margin: 0 0 18px;
+}
+
+/* ===== 5. ẢNH NỔI BÊN PHẢI ===== */
+.anh-ha-long {
+    float: right;
+    width: 280px;
+    height: auto;              /* giữ đúng tỉ lệ ảnh */
+    border-radius: 8px;
+    margin: 0 0 12px 18px;
+}
+
+/* ===== 6. ĐOẠN THÂN BÀI ===== */
+.than-bai {
+    text-align: justify;       /* căn đều hai bên */
+    margin: 0 0 16px;
+}
+
+/* Chữ cái đầu mỗi đoạn thân bài phóng to (Drop Cap) */
+.than-bai::first-letter {
+    float: left;
+    color: var(--xanh-dam);
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.85;
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+/* ===== 7. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
+@media (max-width: 700px) {
+    body {
+        align-items: flex-start;   /* trang dài thì không bị mất phần đầu */
+    }
+
+    .bai-viet {
+        padding: 18px;
+    }
+
+    .anh-ha-long {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 0 0 16px;
+    }
 }
