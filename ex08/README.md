@@ -42,6 +42,23 @@ ex08/
 - Biến CSS trong `:root`, `box-sizing: border-box`
 - Responsive: dưới 700px menu chuyển lên trên thành hàng ngang, nội dung 1 cột
 
+## Đối chiếu yêu cầu đề bài
+
+| Yêu cầu của đề | Cách thực hiện trong bài | Đạt |
+| --- | --- | --- |
+| Tiêu đề "Ai? Cái gì? Ở đâu? …" có gạch chân xanh | `<header class="site-header">` viền dưới 3px `#1668C1` | ✅ |
+| Menu dọc bên trái 5 chuyên mục | `<nav class="sidebar">`, liên kết neo `#tinh-yeu`, `#suc-khoe`, `#du-lich`, `#am-thuc`, `#am-nhac` | ✅ |
+| Bố cục menu trái – nội dung phải | `.layout` Grid `210px 1fr` | ✅ |
+| 4 chuyên mục có thanh tiêu đề xanh | `section.category` + `h2.category-title` nền xanh chữ trắng | ✅ |
+| Mỗi bài viết: tiêu đề, tóm tắt, ảnh bên phải | `article.post` Grid `1fr 140px`, 7 ảnh đặt tên đúng đề | ✅ |
+| Liên kết "Về đầu trang" cuối mỗi chuyên mục | `<a class="back-to-top" href="#top">`, cuộn mượt `scroll-behavior: smooth` | ✅ |
+
+> Ghi chú: đề chỉ cho nội dung 4 chuyên mục nên mục "Du lịch" trên menu chưa có phần nội dung tương ứng.
+
+| Quy chuẩn nộp bài | Thư mục `ex08/` gồm `index.html`, `css/style.css`; CSS nạp bằng `<link rel="stylesheet" href="css/style.css">`, không dùng `<style>` hay `style=""` | ✅ |
+| Đặt tên | Thư mục, tệp, class tự đặt bằng tiếng Anh, chữ thường, nối bằng gạch ngang; class đề bắt buộc giữ nguyên | ✅ |
+| Chuẩn trang | `lang="vi"`, `meta charset`, `meta viewport`, `meta description`, biến CSS `:root`, responsive `@media` | ✅ |
+
 ## Cách chạy
 
 1. Tải hoặc clone repository về máy.
