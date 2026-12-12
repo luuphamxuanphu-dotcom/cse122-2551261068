@@ -1,40 +1,72 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --vang-dau: #C9A227;                      /* màu vàng mù tạt đầu dải chuyển sắc */
+    --vang-cuoi: #A8861B;                     /* màu vàng mù tạt cuối dải chuyển sắc */
+    --trang: #FFFFFF;                         /* màu chữ */
+    --vien-anh: rgba(255, 255, 255, 0.85);    /* viền trắng hơi trong của ảnh */
+}
+
+/* Tính cả padding và viền vào chiều rộng */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== 1. TOÀN TRANG ===== */
 body {
-    max-width: 800px;
-    margin: 30px auto;
-    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px 16px;
+    font-family: "Times New Roman", Times, serif;
 }
 
+/* ===== 2. KHUNG QUẢNG CÁO <article class="banner"> ===== */
 .banner {
-    background: linear-gradient(to right, #C9A227, #A8861B);
-    color: white;
-    padding: 20px;
-    display: flow-root; /* khung ôm trọn ảnh float, không bị tràn */
+    max-width: 820px;                                              /* rộng tối đa 820px */
+    margin: 0 auto;                                                /* căn giữa trang */
+    padding: 28px 36px;
+    background: linear-gradient(160deg, var(--vang-dau), var(--vang-cuoi));
+    color: var(--trang);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    display: flow-root;                                            /* khung ôm trọn ảnh float */
 }
 
+/* ===== 3. TIÊU ĐỀ TRÍCH DẪN ===== */
 .banner h1 {
+    color: var(--trang);
+    font-size: 26px;
     text-align: center;
-    text-shadow: 2px 2px 3px gray;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);   /* bóng đổ nhẹ */
+    margin: 0 0 18px;
 }
 
-.banner img {
-    width: 250px;
+/* ===== 4. ẢNH VẠN LÝ TRƯỜNG THÀNH NỔI BÊN PHẢI ===== */
+.anh-noi {
     float: right;
-    margin-left: 15px;
-    margin-bottom: 10px;
-    border: 3px solid white;
+    width: 260px;
+    height: auto;                                  /* giữ đúng tỉ lệ ảnh */
+    border: 3px solid var(--vien-anh);
+    border-radius: 4px;
+    margin: 0 0 14px 18px;                         /* cách chữ bên trái và bên dưới */
 }
 
+/* ===== 5. CÁC ĐOẠN VĂN ===== */
 .banner p {
-    text-align: justify;
+    text-align: justify;                           /* căn đều hai bên */
     line-height: 1.6;
+    margin: 0 0 12px;
 }
 
+/* ===== 6. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
 @media (max-width: 600px) {
-    .banner img {
+    .banner {
+        padding: 20px;
+    }
+
+    .anh-noi {
         float: none;
         display: block;
         width: 100%;
-        margin: 0 0 10px;
-        box-sizing: border-box;
+        margin: 0 0 14px;
     }
 }
