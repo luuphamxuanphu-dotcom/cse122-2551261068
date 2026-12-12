@@ -49,7 +49,7 @@ header h1 {
 }
 
 /* ===== 5. PHẦN THÂN: 2 CỘT + VẠCH DỌC Ở GIỮA ===== */
-.than {
+.content {
     display: grid;                       /* dùng lưới (grid) để chia cột */
     grid-template-columns: 1fr 1px 1fr;  /* cột trái | vạch 1px | cột phải */
     gap: 24px;                           /* khoảng cách giữa các cột và các hàng */
@@ -59,38 +59,38 @@ header h1 {
 /* Vị trí từng phần trong lưới (đặt đúng như giao diện mục tiêu của đề):
    - Hàng 1: ô 1 để trống | vạch dọc | "Sản phẩm khuyến mãi" + "Đối tượng tham gia" + ảnh
    - Hàng 2: "Cách thức nhận giải" ở ô 1 */
-.vach-doc {
+.divider {
     grid-column: 2;
     grid-row: 1;
     background-color: var(--vach);   /* vạch dọc: cột giữa rộng 1px được tô màu */
 }
 
-.cot-trai {
+.col-products {
     grid-column: 3;
     grid-row: 1;
 }
 
-.cot-phai {
+.col-prizes {
     grid-column: 1;
     grid-row: 2;
 }
 
 /* Tiêu đề mỗi mục: chữ đỏ, in đậm */
-.cot h2 {
+.col h2 {
     color: var(--do);
     font-size: 15px;
     margin: 0 0 6px 0;
 }
 
 /* Danh sách trong mỗi mục */
-.cot ul {
+.col ul {
     margin: 0 0 14px 0;
     padding-left: 18px;   /* thụt vào để thấy dấu chấm đầu dòng */
     line-height: 1.7;     /* khoảng cách giữa các dòng */
 }
 
 /* ===== 6. ẢNH SẢN PHẨM NỔI GÓC PHẢI ===== */
-.anh-sp {
+.product-img {
     float: right;          /* ảnh nổi sang phải, chữ chảy vòng bên trái */
     width: 180px;
     height: auto;          /* giữ đúng tỉ lệ ảnh, không bị méo */
@@ -100,25 +100,25 @@ header h1 {
 /* ===== 7. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
 @media (max-width: 600px) {
     /* Chuyển về 1 cột để không bị tràn ngang */
-    .than {
+    .content {
         grid-template-columns: 1fr;
     }
 
     /* Xếp lại theo thứ tự trong HTML, mỗi phần 1 hàng */
-    .vach-doc,
-    .cot-trai,
-    .cot-phai {
+    .divider,
+    .col-products,
+    .col-prizes {
         grid-column: auto;
         grid-row: auto;
     }
 
     /* Vạch dọc đổi thành vạch ngang giữa 2 phần */
-    .vach-doc {
+    .divider {
         height: 1px;
     }
 
     /* Ảnh nhỏ lại cho vừa màn hình */
-    .anh-sp {
+    .product-img {
         width: 110px;
     }
 }
