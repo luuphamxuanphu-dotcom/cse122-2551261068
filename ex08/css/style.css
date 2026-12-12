@@ -1,0 +1,197 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --xanh: #1668C1;          /* tiêu đề trang, thanh chuyên mục, tiêu đề bài */
+    --nen-trang: #EEF3FA;     /* nền ngoài khung trang */
+    --nen-menu: #F6FAFF;      /* nền menu dọc */
+    --vien-menu: #E6EEF8;     /* đường viền phải của menu */
+    --chu: #222222;           /* chữ đoạn tóm tắt */
+    --chu-nhat: #8A8F98;      /* chữ "CHUYÊN MỤC" */
+    --ke-ngang: #E3E7EE;      /* đường kẻ đứt giữa các bài */
+    --trang: #FFFFFF;
+}
+
+/* Tính cả padding và viền vào chiều rộng */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Bấm liên kết neo thì trang cuộn mượt tới chuyên mục */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== 1. TOÀN TRANG ===== */
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background-color: var(--nen-trang);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--chu);
+}
+
+/* Khung trắng bao toàn bộ cổng thông tin */
+.page {
+    background-color: var(--trang);
+    box-shadow: 0 2px 14px rgba(20, 60, 120, 0.08);
+}
+
+/* ===== 2. TIÊU ĐỀ CỔNG THÔNG TIN ===== */
+.site-header {
+    padding: 16px 26px;
+    border-bottom: 3px solid var(--xanh);
+}
+
+.site-header h1 {
+    margin: 0;
+    color: var(--xanh);
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+/* ===== 3. BỐ CỤC 2 VÙNG: menu 210px | nội dung 1fr ===== */
+.layout {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+/* ===== 4. MENU DỌC BÊN TRÁI ===== */
+.sidebar {
+    padding: 18px 18px 24px;
+    background-color: var(--nen-menu);
+    border-right: 2px solid var(--vien-menu);
+}
+
+.sidebar-title {
+    margin: 0 0 16px;
+    color: var(--chu-nhat);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.sidebar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sidebar li a {
+    display: block;
+    padding: 6px 0;
+    color: var(--xanh);
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.sidebar li a:hover {
+    text-decoration: underline;
+}
+
+/* ===== 5. VÙNG NỘI DUNG CHÍNH ===== */
+.content {
+    padding: 24px 20px 18px;
+}
+
+.category {
+    margin-bottom: 8px;
+}
+
+/* Thanh tiêu đề chuyên mục: nền xanh, chữ trắng */
+.category-title {
+    margin: 0 0 10px;
+    padding: 8px 12px;
+    background-color: var(--xanh);
+    color: var(--trang);
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* ===== 6. MỖI BÀI VIẾT: chữ bên trái, ảnh 140px bên phải ===== */
+.post {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--ke-ngang);
+}
+
+.post-text {
+    align-self: start;
+}
+
+.post h3 {
+    margin: 4px 0 6px;
+    font-size: 14px;
+}
+
+.post h3 a {
+    color: var(--xanh);
+    text-decoration: none;
+}
+
+.post h3 a:hover {
+    text-decoration: underline;
+}
+
+.post p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* Cột ảnh luôn rộng 140px, ảnh nhỏ hơn thì căn giữa */
+.post img {
+    justify-self: center;
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Liên kết quay về đầu trang ở cuối mỗi chuyên mục */
+.back-to-top {
+    display: block;
+    margin-top: 4px;
+    color: var(--xanh);
+    font-size: 12px;
+    text-align: right;
+    text-decoration: none;
+}
+
+.back-to-top:hover {
+    text-decoration: underline;
+}
+
+/* ===== 7. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
+@media (max-width: 700px) {
+    body {
+        padding: 0;
+    }
+
+    /* Menu chuyển lên trên, nội dung xuống dưới */
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        border-right: 0;
+        border-bottom: 2px solid var(--vien-menu);
+    }
+
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 16px;
+    }
+
+    .content {
+        padding: 16px 12px;
+    }
+
+    .post {
+        grid-template-columns: 1fr 96px;
+    }
+}
