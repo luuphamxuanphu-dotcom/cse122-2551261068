@@ -36,6 +36,19 @@ ex02/
 - Biến CSS trong `:root`, `box-sizing: border-box`
 - Responsive: dưới 600px ảnh thôi float và rộng 100%
 
+## Đối chiếu yêu cầu đề bài
+
+| Yêu cầu của đề | Cách thực hiện trong bài | Đạt |
+| --- | --- | --- |
+| Tiêu đề trích dẫn chữ trắng có bóng đổ | `text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5)` | ✅ |
+| Nền vàng mù tạt chuyển sắc | `.banner` dùng `linear-gradient(160deg, #C9A227, #A8861B)` | ✅ |
+| Ảnh Vạn Lý Trường Thành nổi bên phải | `.anh-noi` `float: right`, viền trắng bo góc, có `width`/`height` | ✅ |
+| Ba đoạn giới thiệu hành trình | 3 thẻ `<p>` căn đều hai bên (`text-align: justify`) | ✅ |
+| Khung ôm trọn ảnh float | `display: flow-root` | ✅ |
+| Quy chuẩn nộp bài | Thư mục `ex02/` gồm `index.html`, `css/style.css`; CSS nạp bằng `<link rel="stylesheet" href="css/style.css">`, không dùng `<style>` hay `style=""` | ✅ |
+| Đặt tên | Thư mục, tệp, class tự đặt bằng tiếng Anh, chữ thường, nối bằng gạch ngang; class đề bắt buộc giữ nguyên | ✅ |
+| Chuẩn trang | `lang="vi"`, `meta charset`, `meta viewport`, `meta description`, biến CSS `:root`, responsive `@media` | ✅ |
+
 ## Cách chạy
 
 1. Tải hoặc clone repository về máy.
