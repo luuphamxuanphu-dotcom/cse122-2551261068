@@ -37,6 +37,21 @@ ex09/
 - Biến CSS trong `:root`, `box-sizing: border-box`
 - Responsive: dưới 640px hai cột xếp chồng thành một cột
 
+## Đối chiếu yêu cầu đề bài
+
+| Yêu cầu của đề | Cách thực hiện trong bài | Đạt |
+| --- | --- | --- |
+| Khung thẻ CV rộng 860px, bo góc 12px, 2 cột | `<article class="the-cv">` Grid `280px 1fr`, `overflow: hidden` | ✅ |
+| Cột trái chuyển sắc xanh, chữ trắng, căn giữa | `<aside class="cot-trai">` `linear-gradient(180deg, #1565C0, #0D3F7A)` | ✅ |
+| Avatar chữ tròn "NA" 110 × 110px, nền trắng chữ `#1565C0` | `<div class="avatar">NA</div>`, `border-radius: 50%`, Flexbox căn giữa | ✅ |
+| Họ tên, chức danh, danh sách liên hệ | `h1.full-name`, `p.job-title`, `ul.contact-list` (mailto, tel, liên kết) | ✅ |
+| Cột phải: Giới thiệu, Kỹ năng, Học vấn, Liên kết | `div.cot-phai` với 4 thẻ `h3` | ✅ |
+| Tiêu đề mục chữ `#1565C0`, gạch dưới `2px solid #E3EBF5` | `.cot-phai h3` | ✅ |
+| 5 chip kỹ năng bo tròn | `ul.skills` `border-radius: 999px` | ✅ |
+| Quy chuẩn nộp bài | Thư mục `ex09/` gồm `index.html`, `css/style.css`; CSS nạp bằng `<link rel="stylesheet" href="css/style.css">`, không dùng `<style>` hay `style=""` | ✅ |
+| Đặt tên | Thư mục, tệp, class tự đặt bằng tiếng Anh, chữ thường, nối bằng gạch ngang; class đề bắt buộc giữ nguyên | ✅ |
+| Chuẩn trang | `lang="vi"`, `meta charset`, `meta viewport`, `meta description`, biến CSS `:root`, responsive `@media` | ✅ |
+
 ## Cách chạy
 
 1. Tải hoặc clone repository về máy.
