@@ -1,14 +1,31 @@
+/* ===== 0. BIẾN MÀU DÙNG CHUNG ===== */
+:root {
+    --nen-kem: #FAF3E0;      /* màu nền trang */
+    --cam: #E65100;          /* tiêu đề và hàng tiêu đề bảng */
+    --trang: #FFFFFF;        /* nền bảng, chữ hàng tiêu đề */
+    --kem-nhat: #FDF8EF;     /* nền dòng chẵn */
+    --duong-ke: #E0D6C2;     /* đường kẻ ngang giữa các dòng */
+    --hover: #F5E9D7;        /* nền dòng khi rê chuột */
+}
+
+/* Tính cả padding và viền vào chiều rộng */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 /* ===== 1. TOÀN TRANG ===== */
 body {
-    background-color: #FAF3E0;                  /* màu nền kem nhạt */
-    font-family: Arial, Helvetica, sans-serif;  /* kiểu chữ */
-    font-size: 16px;                            /* cỡ chữ */
-    line-height: 1.6;                           /* khoảng cách giữa các dòng */
+    background-color: var(--nen-kem);              /* màu nền kem nhạt */
+    font-family: "Times New Roman", Times, serif;  /* kiểu chữ */
+    font-size: 16px;                               /* cỡ chữ */
+    line-height: 1.6;                              /* khoảng cách giữa các dòng */
 }
 
 /* ===== 2. TIÊU ĐỀ ===== */
 h1 {
-    color: #E65100;       /* màu chữ cam */
+    color: var(--cam);    /* màu chữ cam */
     font-size: 26px;
     text-align: center;   /* căn giữa */
 }
@@ -23,7 +40,8 @@ h1 {
 }
 
 /* Ảnh vừa khít với cột chứa nó */
-.cot-anh img {
+.col-image img {
+    display: block;
     width: 100%;
     height: auto;   /* giữ đúng tỉ lệ ảnh, không bị méo */
 }
@@ -31,16 +49,17 @@ h1 {
 /* ===== 4. BẢNG ===== */
 table {
     width: 100%;                                  /* bảng rộng hết cột */
-    background-color: #FFFFFF;                   /* nền trắng */
+    background-color: var(--trang);               /* nền trắng */
     border-collapse: collapse;                    /* gộp đường viền cho gọn */
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);   /* bóng mờ phía dưới bảng */
 }
 
 /* Ô tiêu đề (hàng đầu tiên) */
-th {
-    background-color: #E65100;   /* nền cam */
-    color: #FFFFFF;              /* chữ trắng */
-    padding: 9px 12px;           /* khoảng cách từ chữ đến viền ô */
+thead th {
+    background-color: var(--cam);   /* nền cam */
+    color: var(--trang);            /* chữ trắng */
+    font-weight: bold;              /* in đậm */
+    padding: 9px 12px;              /* khoảng cách từ chữ đến viền ô */
     text-align: left;
 }
 
@@ -48,26 +67,47 @@ th {
 td {
     padding: 9px 12px;
     text-align: left;
-    border-bottom: 1px solid #E0D6C2;   /* đường kẻ dưới mỗi hàng */
+    border-bottom: 1px solid var(--duong-ke);   /* đường kẻ dưới mỗi hàng */
 }
 
-/* Cột "STT": hẹp và căn giữa */
-.stt {
+/* Cột "STT": rộng 60px và căn giữa */
+.col-no,
+thead th.col-no {
     width: 60px;
     text-align: center;
 }
 
 /* Hàng chẵn (2, 4, 6...) có nền hơi khác để dễ đọc */
 tbody tr:nth-child(even) {
-    background-color: #FDF8EF;
+    background-color: var(--kem-nhat);
 }
 
+/* Rê chuột vào dòng nào thì dòng đó đổi màu nền */
+tbody tr:hover {
+    background-color: var(--hover);
+}
+
+/* Ẩn chữ khỏi màn hình nhưng trình đọc màn hình vẫn đọc được */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ===== 5. MÀN HÌNH NHỎ (ĐIỆN THOẠI) ===== */
 @media (max-width: 600px) {
     .bo-cuc {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr;   /* chuyển về 1 cột */
     }
 
-    .cot-anh img {
+    .col-image img {
         max-width: 220px;
+        margin: 0 auto;               /* ảnh căn giữa */
     }
 }
