@@ -93,7 +93,66 @@
         </article>
     </main>
 
+    <footer class="container text-center fg-3 fs-sm pb-7">
+        © 2026 CSE.TLU - Bảng kết quả học tập
+    </footer>
+
     <!-- Bootstrap 6 chỉ có JS dạng module -->
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Phân trang: bấm trang 1, 2, 3 (hoặc Trước / Sau) thì lớp .active chuyển sang trang tương ứng -->
+    <script type="module">
+        const items = [...document.querySelectorAll('.pagination .page-item')];
+        const prevItem = items[0];
+        const nextItem = items[items.length - 1];
+        const pageItems = items.slice(1, -1);          // các mục trang 1, 2, 3
+        let current = 0;                                // chỉ số trang đang chọn
+
+        function showPage(index) {
+            current = index;
+            pageItems.forEach((item, i) => {
+                const link = item.querySelector('.page-link');
+                const isActive = i === index;
+                item.classList.toggle('active', isActive);
+                if (isActive) {
+                    link.setAttribute('aria-current', 'page');
+                } else {
+                    link.removeAttribute('aria-current');
+                }
+            });
+
+            // Trang đầu thì khóa "Trước", trang cuối thì khóa "Sau"
+            setDisabled(prevItem, index === 0);
+            setDisabled(nextItem, index === pageItems.length - 1);
+        }
+
+        function setDisabled(item, disabled) {
+            const link = item.querySelector('.page-link');
+            item.classList.toggle('disabled', disabled);
+            if (disabled) {
+                link.removeAttribute('href');
+                link.setAttribute('aria-disabled', 'true');
+            } else {
+                link.setAttribute('href', '#ketqua');
+                link.removeAttribute('aria-disabled');
+            }
+        }
+
+        pageItems.forEach((item, i) => {
+            item.querySelector('.page-link').addEventListener('click', (event) => {
+                event.preventDefault();
+                showPage(i);
+            });
+        });
+
+        prevItem.querySelector('.page-link').addEventListener('click', (event) => {
+            event.preventDefault();
+            if (current > 0) showPage(current - 1);
+        });
+
+        nextItem.querySelector('.page-link').addEventListener('click', (event) => {
+            event.preventDefault();
+            if (current < pageItems.length - 1) showPage(current + 1);
+        });
+    </script>
 </body>
 </html>
