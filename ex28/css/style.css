@@ -1,0 +1,7 @@
+/* ===== CSS riêng của bài 28 (nạp sau Bootstrap 6) ===== */
+
+/* Biến dùng chung */
+:root {
+    --page-max-width: 900px;      /* khung nội dung tối đa theo đề */
+    --slide-img-height: 360px;    /* chiều cao ảnh trình chiếu theo đề */
+}
