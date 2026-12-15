@@ -4,3 +4,8 @@
 :root {
     --sidebar-width: 230px;   /* độ rộng thanh bên theo đề */
 }
+
+/* Thanh bên rộng 230px theo đề */
+.sidebar {
+    width: 230px;
+}
