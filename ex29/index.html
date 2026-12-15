@@ -89,6 +89,8 @@
                         <li class="page-item"><a class="page-link" href="#ketqua">Sau</a></li>
                     </ul>
                 </nav>
+                <!-- Vùng thông báo ẩn: trình đọc màn hình đọc trang vừa chọn -->
+                <p class="visually-hidden" id="trangHienTai" aria-live="polite"></p>
             </div>
         </article>
     </main>
@@ -107,7 +109,7 @@
         const pageItems = items.slice(1, -1);          // các mục trang 1, 2, 3
         let current = 0;                                // chỉ số trang đang chọn
 
-        function showPage(index) {
+        function showPage(index, announce = true) {
             current = index;
             pageItems.forEach((item, i) => {
                 const link = item.querySelector('.page-link');
@@ -119,6 +121,11 @@
                     link.removeAttribute('aria-current');
                 }
             });
+
+            // Báo cho trình đọc màn hình biết trang vừa chọn
+            if (announce) {
+                document.getElementById('trangHienTai').textContent = 'Đang xem trang ' + (index + 1) + ' trên ' + pageItems.length;
+            }
 
             // Trang đầu thì khóa "Trước", trang cuối thì khóa "Sau"
             setDisabled(prevItem, index === 0);
