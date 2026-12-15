@@ -10,3 +10,29 @@
     height: 175px;
     object-fit: cover;
 }
+
+/* Hiệu ứng khi rê chuột: thẻ nhích lên nhẹ để báo có thể tương tác */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.12);
+}
+
+/* Người dùng tắt hiệu ứng chuyển động thì không nhích thẻ */
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .card:hover {
+        transition: none;
+        transform: none;
+    }
+}
+
+/* Chế độ tối: Bootstrap 6 tự đổi màu; thêm viền mảnh để thẻ tách khỏi nền tối */
+@media (prefers-color-scheme: dark) {
+    .card {
+        outline: 1px solid rgba(255, 255, 255, 0.08);
+    }
+}
