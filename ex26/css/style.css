@@ -1,6 +1,32 @@
 /* ===== CSS riêng của bài 26 (nạp sau Bootstrap 6) ===== */
 
+/* Biến dùng chung */
+:root {
+    --tap-target-min: 44px;   /* vùng chạm tối thiểu cho nút trên điện thoại */
+}
+
 /* Thẻ biểu mẫu: rộng tối đa 720px theo đề, mx-auto căn giữa */
 .club-card {
     max-width: 720px;
+}
+
+/* Điện thoại (dưới 576px): hai nút chia đều chiều ngang, cao tối thiểu 44px cho dễ chạm.
+   Không đổi lớp/khoảng cách đề quy định (me-3 vẫn tạo khoảng cách giữa hai nút). */
+@media (max-width: 575.98px) {
+    .club-card .text-end {
+        display: flex;
+    }
+
+    .club-card .text-end > button {
+        flex: 1;
+        min-height: var(--tap-target-min);
+    }
+}
+
+/* Chế độ tối: Bootstrap 6 tự đổi màu theo hệ điều hành; bóng đổ nhạt khó thấy trên nền tối
+   nên thêm viền sáng mảnh để thẻ vẫn tách khỏi nền. */
+@media (prefers-color-scheme: dark) {
+    .club-card {
+        outline: 1px solid rgba(255, 255, 255, 0.08);
+    }
 }
