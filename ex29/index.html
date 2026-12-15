@@ -82,7 +82,7 @@
                 <!-- Thanh phân trang -->
                 <nav aria-label="Phân trang bảng kết quả">
                     <ul class="pagination justify-content-center mb-0">
-                        <li class="page-item disabled"><a class="page-link" aria-disabled="true">Trước</a></li>
+                        <li class="page-item disabled"><a class="page-link" aria-disabled="true" tabindex="-1">Trước</a></li>
                         <li class="page-item active"><a class="page-link" href="#ketqua" aria-current="page">1</a></li>
                         <li class="page-item"><a class="page-link" href="#ketqua">2</a></li>
                         <li class="page-item"><a class="page-link" href="#ketqua">3</a></li>
@@ -131,9 +131,11 @@
             if (disabled) {
                 link.removeAttribute('href');
                 link.setAttribute('aria-disabled', 'true');
+                link.setAttribute('tabindex', '-1');         // không cho phím Tab dừng ở nút bị khóa
             } else {
                 link.setAttribute('href', '#ketqua');
                 link.removeAttribute('aria-disabled');
+                link.removeAttribute('tabindex');
             }
         }
 
