@@ -4,3 +4,9 @@
 :root {
     --card-img-height: 175px;   /* chiều cao ảnh thẻ theo đề */
 }
+
+/* Ảnh thẻ cao đều 175px, cắt vừa khung không méo */
+.card-img-top {
+    height: 175px;
+    object-fit: cover;
+}
