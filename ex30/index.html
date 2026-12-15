@@ -33,6 +33,54 @@
                     <h3 class="fw-bold mb-0">Bảng điều khiển học phần Web</h3>
                     <button type="button" class="btn-solid theme-primary btn-sm">+ Thêm bài tập</button>
                 </div>
+
+                <!-- Hàng 4 thẻ chỉ số: 4 cột từ 768px, nhỏ hơn mỗi thẻ một hàng -->
+                <section class="row g-5 mb-7" aria-label="Chỉ số thống kê">
+                    <div class="md:col-3" id="sinh-vien">
+                        <div class="card shadow-sm border-0 h-100">
+                            <div class="card-body">
+                                <div class="fg-3 text-sm">Sinh viên</div>
+                                <h3 class="fw-bold fg-primary mb-0">128</h3>
+                                <div class="progress" role="progressbar" aria-label="Tỉ lệ sinh viên" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar theme-primary" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:col-3" id="bai-tap">
+                        <div class="card shadow-sm border-0 h-100">
+                            <div class="card-body">
+                                <div class="fg-3 text-sm">Đã nộp</div>
+                                <h3 class="fw-bold fg-success mb-0">96</h3>
+                                <div class="progress" role="progressbar" aria-label="Tỉ lệ đã nộp" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar theme-success" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:col-3">
+                        <div class="card shadow-sm border-0 h-100">
+                            <div class="card-body">
+                                <div class="fg-3 text-sm">Chưa nộp</div>
+                                <h3 class="fw-bold fg-warning mb-0">32</h3>
+                                <div class="progress" role="progressbar" aria-label="Tỉ lệ chưa nộp" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar theme-warning" style="width: 25%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:col-3">
+                        <div class="card shadow-sm border-0 h-100">
+                            <div class="card-body">
+                                <div class="fg-3 text-sm">Điểm TB</div>
+                                <h3 class="fw-bold fg-danger mb-0">7.8</h3>
+                                <div class="progress" role="progressbar" aria-label="Điểm trung bình trên thang 10" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar theme-danger" style="width: 78%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
             </main>
         </div>
     </div>

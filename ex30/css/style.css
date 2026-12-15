@@ -9,3 +9,8 @@
 .sidebar {
     width: 230px;
 }
+
+/* Thanh tiến độ trong thẻ chỉ số cao 6px theo đề */
+.progress {
+    --bs-progress-height: 6px;
+}
