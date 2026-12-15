@@ -14,3 +14,34 @@
 .progress {
     --bs-progress-height: 6px;
 }
+
+/* Mục menu trỏ tới các khối trong trang: chừa khoảng trên khi cuộn tới */
+#sinh-vien,
+#bai-tap,
+#bao-cao {
+    scroll-margin-top: 1.5rem;
+}
+
+/* Mục menu chưa chọn sáng lên khi rê chuột */
+.sidebar .nav-link:not(.active):hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: var(--bs-border-radius);
+}
+
+/* Điện thoại và máy tính bảng dọc (dưới 768px): thanh bên 230px chiếm gần hết màn hình,
+   nên xếp thanh bên lên trên, nội dung xuống dưới; từ 768px trở lên vẫn là 230px như đề. */
+@media (max-width: 767.98px) {
+    .container-fluid > .row.min-vh-100 {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    /* Tiêu đề trang và nút xếp chồng cho khỏi chật */
+    main .d-flex.justify-content-between.mb-7 {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+}
