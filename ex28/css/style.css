@@ -2,6 +2,16 @@
 
 /* Biến dùng chung */
 :root {
-    --page-max-width: 900px;      /* khung nội dung tối đa theo đề */
-    --slide-img-height: 360px;    /* chiều cao ảnh trình chiếu theo đề */
+    --slide-caption-max: 90%;   /* hộp chú thích không tràn ra ngoài ảnh trên màn hình hẹp */
+}
+
+/* Khung nội dung tối đa 900px theo đề */
+.container {
+    max-width: 900px;
+}
+
+/* Ảnh trình chiếu cao 360px, cắt vừa khung không méo */
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
 }
