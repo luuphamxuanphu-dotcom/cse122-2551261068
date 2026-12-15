@@ -78,6 +78,22 @@
         </section>
     </main>
 
+    <footer class="container text-center fg-3 fs-sm pb-7">
+        © 2026 CSE.TLU - Danh lam thắng cảnh
+    </footer>
+
+    <!-- Hộp thoại chi tiết: thẻ <dialog> gốc, nội dung thay theo địa danh vừa bấm -->
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+        <div class="dialog-header">
+            <h5 class="dialog-title" id="mdTitle">Chi tiết địa danh</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng"></button>
+        </div>
+        <div class="dialog-body" id="mdBody"></div>
+        <div class="dialog-footer">
+            <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Đóng</button>
+        </div>
+    </dialog>
+
     <!-- Bootstrap 6 chỉ có JS dạng module -->
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
