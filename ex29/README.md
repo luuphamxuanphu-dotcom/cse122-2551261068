@@ -60,6 +60,8 @@ ex29/
   - `th scope="col"` cho đầu cột.
   - `<caption class="visually-hidden">` mô tả bảng.
   - Một `h1` ẩn làm tiêu đề trang.
+  - Vùng `aria-live="polite"` ẩn: trình đọc màn hình đọc "Đang xem trang X trên 3" khi chuyển trang.
+  - Nút phân trang bị khóa có `tabindex="-1"`, nên phím Tab bỏ qua nó.
 - CSS riêng:
   - Bảng rộng tối thiểu 640px (`min-width`), nhờ đó điện thoại cuộn ngang thay vì bóp méo cột.
   - Chữ số đều nhau (`tabular-nums`) cho cột Mã SV và Điểm TB.
