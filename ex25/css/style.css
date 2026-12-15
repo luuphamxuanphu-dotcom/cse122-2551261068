@@ -1,0 +1,19 @@
+/* ===== CSS riêng của bài 25 (nạp sau Bootstrap 6) ===== */
+
+/* Biến dùng chung */
+:root {
+    --card-img-height-mobile: 200px;   /* ảnh thẻ khi xếp 1 cột trên điện thoại */
+}
+
+/* Ảnh đầu thẻ: kích thước gốc khác nhau vẫn cao bằng nhau, không méo (theo đề) */
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Màn hình nhỏ (dưới 768px): thẻ xếp chồng 1 cột, ảnh rộng hơn nên cho cao thêm */
+@media (max-width: 767.98px) {
+    .card-img-top {
+        height: var(--card-img-height-mobile);
+    }
+}
