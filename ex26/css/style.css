@@ -1,6 +1,6 @@
 /* ===== CSS riêng của bài 26 (nạp sau Bootstrap 6) ===== */
 
-/* Biến dùng chung */
-:root {
-    --club-card-max-width: 720px;   /* độ rộng tối đa của thẻ biểu mẫu theo đề */
+/* Thẻ biểu mẫu: rộng tối đa 720px theo đề, mx-auto căn giữa */
+.club-card {
+    max-width: 720px;
 }
