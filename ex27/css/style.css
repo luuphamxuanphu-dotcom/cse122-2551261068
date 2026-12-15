@@ -1,0 +1,6 @@
+/* ===== CSS riêng của bài 27 (nạp sau Bootstrap 6) ===== */
+
+/* Biến dùng chung */
+:root {
+    --card-img-height: 175px;   /* chiều cao ảnh thẻ theo đề */
+}
