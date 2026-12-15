@@ -1,0 +1,6 @@
+/* ===== CSS riêng của bài 29 (nạp sau Bootstrap 6) ===== */
+
+/* Biến dùng chung */
+:root {
+    --table-min-width: 640px;   /* bảng giữ đủ 6 cột; màn hẹp hơn thì .table-responsive cuộn ngang */
+}
