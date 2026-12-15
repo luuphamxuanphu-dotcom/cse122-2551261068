@@ -18,6 +18,11 @@ Repository bài tập HTML5/CSS3 của học phần CSE122.
 | 10 | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | [ex10](ex10/) |
 | 11 | Thư viện ảnh danh thắng Việt Nam (figure / figcaption) | [ex11](ex11/) |
 | 25 | Trang du lịch với Navbar & Grid (Bootstrap 6) | [ex25](ex25/) |
+| 26 | Form đăng ký CLB Lập trình Web với Bootstrap | [ex26](ex26/) |
+| 27 | Trang sản phẩm du lịch với Card, Modal & Accordion | [ex27](ex27/) |
+| 28 | Trình chiếu ảnh Carousel & Tabs | [ex28](ex28/) |
+| 29 | Bảng dữ liệu sinh viên & Phân trang | [ex29](ex29/) |
+| 30 | Bảng điều khiển quản trị Admin Dashboard | [ex30](ex30/) |
 
 ## Cấu trúc mỗi bài
 
