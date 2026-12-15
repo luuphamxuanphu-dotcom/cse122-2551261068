@@ -15,3 +15,26 @@
     height: 360px;
     object-fit: cover;
 }
+
+/* Hộp chú thích không rộng quá ảnh trên màn hình hẹp (giữ nguyên ảnh cao 360px) */
+.carousel-item .position-absolute {
+    max-width: var(--slide-caption-max);
+}
+
+/* Điện thoại: chữ chú thích nhỏ lại một chút để không che hết ảnh */
+@media (max-width: 575.98px) {
+    .carousel-item .position-absolute h5 {
+        font-size: 1rem;
+    }
+
+    .carousel-item .position-absolute p {
+        font-size: 0.875rem;
+    }
+}
+
+/* Chế độ tối: Bootstrap 6 tự đổi màu; viền mảnh giúp khung trình chiếu tách khỏi nền tối */
+@media (prefers-color-scheme: dark) {
+    #trinh {
+        outline: 1px solid rgba(255, 255, 255, 0.08);
+    }
+}
