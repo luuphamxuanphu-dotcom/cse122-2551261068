@@ -17,6 +17,7 @@ Repository bài tập HTML5/CSS3 của học phần CSE122.
 | 09 | Trang Hồ sơ cá nhân trực tuyến (CV Online) | [ex09](ex09/) |
 | 10 | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | [ex10](ex10/) |
 | 11 | Thư viện ảnh danh thắng Việt Nam (figure / figcaption) | [ex11](ex11/) |
+| 25 | Trang du lịch với Navbar & Grid (Bootstrap 6) | [ex25](ex25/) |
 
 ## Cấu trúc mỗi bài
 
