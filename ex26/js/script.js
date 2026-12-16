@@ -4,9 +4,20 @@
 
 const form = document.getElementById('frmClb');
 const ketQua = document.getElementById('ketQua');
+const hoTenInput = document.getElementById('hoTen');
+
+// "required" coi chuỗi toàn khoảng trắng là đã nhập: tự báo lỗi cho trường hợp này
+function kiemTraHoTen() {
+    const chiCoKhoangTrang = hoTenInput.value.length > 0 && hoTenInput.value.trim() === '';
+    hoTenInput.setCustomValidity(chiCoKhoangTrang ? 'Họ và tên không được chỉ gồm khoảng trắng.' : '');
+}
+
+hoTenInput.addEventListener('input', kiemTraHoTen);
 
 form.addEventListener('submit', function (e) {
     e.preventDefault();                       // chặn tải lại trang
+
+    kiemTraHoTen();
 
     // Kiểm tra các trường bắt buộc; không hợp lệ thì để trình duyệt chỉ ra ô sai
     if (!form.checkValidity()) {
@@ -14,7 +25,7 @@ form.addEventListener('submit', function (e) {
         return;
     }
 
-    const hoTen = document.getElementById('hoTen').value.trim();
+    const hoTen = hoTenInput.value.trim();
     const maSv = document.getElementById('maSv').value.trim();
     const lop = document.getElementById('lop').value;
     const kyNang = form.querySelector('input[name="kn"]:checked').value;
@@ -26,4 +37,5 @@ form.addEventListener('submit', function (e) {
 form.addEventListener('reset', function () {
     ketQua.classList.add('d-none');
     ketQua.textContent = '';
+    hoTenInput.setCustomValidity('');
 });
