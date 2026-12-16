@@ -32,6 +32,9 @@ form.addEventListener('submit', function (e) {
 
     ketQua.textContent = 'Đăng ký thành công: ' + hoTen + ' (' + maSv + ' - ' + lop + ') | Kỹ năng: ' + kyNang;
     ketQua.classList.remove('d-none');
+
+    // Trên điện thoại hộp thông báo nằm dưới màn hình: cuộn tới cho người dùng thấy
+    ketQua.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 });
 
 form.addEventListener('reset', function () {
