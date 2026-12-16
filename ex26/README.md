@@ -48,7 +48,9 @@ ex26/
   - `addEventListener('submit')` và `e.preventDefault()`.
   - `form.checkValidity()` / `reportValidity()` kiểm tra ô bắt buộc.
   - `classList.remove/add('d-none')` để hiện hoặc ẩn thông báo.
-  - Sự kiện `reset` cho nút Nhập lại.
+  - Sự kiện `reset` cho nút Nhập lại; sau đó `focus()` đưa con trỏ về ô Họ và tên.
+  - `setCustomValidity()` báo lỗi khi Họ và tên chỉ gồm khoảng trắng (`required` không bắt được trường hợp này).
+  - `scrollIntoView({ block: "nearest" })` cuộn tới hộp thông báo khi nó đang khuất trên điện thoại.
 - Trợ năng:
   - Nhóm radio đặt trong `<fieldset>` + `<legend>`.
   - Ô bắt buộc có `aria-required="true"`.
@@ -72,6 +74,7 @@ ex26/
 | Hộp kết quả | `<div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert">` ngay dưới form | ✅ |
 | JavaScript gửi biểu mẫu | `e.preventDefault()`; `checkValidity()`; hợp lệ thì ghi "Đăng ký thành công: Họ tên (Mã SV - Lớp) \| Kỹ năng: …" và bỏ `d-none` (đã thử: bỏ trống thì hộp vẫn ẩn; điền đủ thì hiện đúng dòng) | ✅ |
 | JavaScript nút Nhập lại | Sự kiện `reset` thêm lại `d-none` (đã thử: hộp ẩn, radio quay về HTML5 / CSS3) | ✅ |
+| Kiểm tra thêm (ngoài đề) | Mã SV `pattern="[0-9]{10}"` `maxlength="10"` `inputmode="numeric"`; họ tên toàn khoảng trắng bị từ chối (đã thử: "123", "22511720AB", "   " đều không đăng ký được; hộp vẫn ẩn) | ✅ |
 | Quy chuẩn nộp bài | `ex26/index.html`, `ex26/css/style.css`, `ex26/js/script.js` nạp trước `</body>` bằng `<script src="js/script.js"></script>`; không `<style>`, không `style=""` | ✅ |
 | Responsive | Dưới 768px mỗi ô một hàng (đo ở 375px: các cột rộng 302px, không tràn ngang) | ✅ |
 
@@ -86,8 +89,9 @@ ex26/
 1. Điền Họ và tên, Mã sinh viên, Email; chọn Lớp và Kỹ năng yêu thích.
 2. Bấm **Đăng ký ngay**:
    - Nếu còn ô bắt buộc trống, trình duyệt chỉ ra ô đó và viền ô chuyển đỏ.
+   - Mã sinh viên phải gồm đúng 10 chữ số; Họ và tên không được chỉ có dấu cách.
    - Nếu đã đủ, hộp xanh bên dưới hiện thông tin vừa đăng ký.
-3. Bấm **Nhập lại** để xóa biểu mẫu và ẩn hộp thông báo.
+3. Bấm **Nhập lại** để xóa biểu mẫu và ẩn hộp thông báo; con trỏ tự về ô Họ và tên để nhập lại ngay.
 
 ## Cách chạy
 
