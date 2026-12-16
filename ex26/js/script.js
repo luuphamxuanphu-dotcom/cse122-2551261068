@@ -41,4 +41,9 @@ form.addEventListener('reset', function () {
     ketQua.classList.add('d-none');
     ketQua.textContent = '';
     hoTenInput.setCustomValidity('');
+
+    // Đưa con trỏ về ô đầu tiên để nhập lại ngay; chờ trình duyệt xóa xong giá trị
+    setTimeout(function () {
+        hoTenInput.focus();
+    }, 0);
 });
