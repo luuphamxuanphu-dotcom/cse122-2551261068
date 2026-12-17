@@ -110,8 +110,9 @@
             const button = event.relatedTarget;
             if (!button) return;
 
-            mdTitle.textContent = button.dataset.title;
-            mdBody.textContent = button.dataset.info;
+            // Nút thiếu data-* thì vẫn hiện chữ hợp lý thay vì "undefined"
+            mdTitle.textContent = button.dataset.title || 'Chi tiết địa danh';
+            mdBody.textContent = button.dataset.info || 'Thông tin đang được cập nhật.';
         });
     </script>
 </body>
