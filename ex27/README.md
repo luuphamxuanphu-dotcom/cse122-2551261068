@@ -51,6 +51,9 @@ ex27/
 - Thêm:
   - Hiệu ứng rê chuột cho thẻ, có tôn trọng `prefers-reduced-motion`.
   - Viền tách thẻ trong `prefers-color-scheme: dark`.
+  - Mỗi nút "Chi tiết" có `aria-label` riêng ("Xem chi tiết Hang Sơn Đoòng"…), hộp thoại có `aria-describedby="mdBody"` để trình đọc màn hình đọc luôn lịch trình.
+  - Ảnh thẻ 2 và 3 có `loading="lazy"`, cả 3 ảnh có `decoding="async"`.
+  - Nút thiếu `data-title` / `data-info` thì hộp thoại hiện chữ mặc định thay vì "undefined".
 
 ## Đối chiếu yêu cầu đề bài
 
@@ -68,6 +71,7 @@ ex27/
 | Mục 1 mở sẵn, mục 2 đóng | Mục "Kinh nghiệm du lịch" có `open`; "Chi phí dự kiến" đóng (đã thử: mở mục 2 thì mục 1 tự đóng) | ✅ |
 | Hộp thoại chi tiết | `<dialog class="dialog" id="md">`: `.dialog-header` (`h5.dialog-title#mdTitle` + `.btn-close`), `.dialog-body#mdBody`, `.dialog-footer` với `button.btn-solid.theme-secondary` "Đóng" `data-bs-dismiss="dialog"` | ✅ |
 | Nội dung hộp thoại theo địa danh | `<script type="module">` lắng nghe `show.bs.dialog` trên `#md`, đọc `event.relatedTarget.dataset` (đã thử: bấm thẻ Cửu Long hiện đúng tiêu đề và lịch trình; Esc đóng hộp thoại) | ✅ |
+| Cải tiến thêm (ngoài đề) | `aria-label` riêng cho 3 nút, `aria-describedby` cho `#md`, `loading="lazy"` cho ảnh 2 và 3, chữ mặc định khi thiếu `data-*` (đã thử ở 375px: hộp thoại hiện đúng; nút không có `data-*` hiện "Chi tiết địa danh" / "Thông tin đang được cập nhật."; ảnh vẫn cao 175px) | ✅ |
 | Quy chuẩn nộp bài | `ex27/index.html`, `ex27/css/style.css`, `ex27/images/`; CSS nạp bằng `<link>`, không `<style>`, không `style=""` | ✅ |
 | Đặt tên | Thư mục, tệp bằng tiếng Anh, chữ thường, nối gạch ngang | ✅ |
 
