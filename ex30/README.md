@@ -75,6 +75,7 @@ ex30/
 | Khối tiến độ theo chương | `.card.shadow-sm.border-0` với `.card-header.bg-white.fw-bold` "Tiến độ theo chương" và `ul.list-group.list-group-flush` 4 `li.list-group-item.d-flex.justify-content-between.align-items-center` | ✅ |
 | Huy hiệu 4 chương | `theme-success` "Hoàn thành 100%", `theme-primary` "Đang học 85%", `theme-info` "Đang học 70%", `theme-warning` "Mới mở 50%" | ✅ |
 | Quy chuẩn nộp bài | `ex30/index.html`, `ex30/css/style.css`; CSS nạp bằng `<link>`, không có `<style>` | ✅ |
+| Cải tiến thêm (ngoài đề) | Mục menu sáng lên cả khi `:focus-visible`; `scroll-behavior: smooth` (chỉ khi không chọn giảm chuyển động); nghe `hashchange` để tô sáng đúng mục khi bấm Quay lại; `@media print` ẩn thanh bên và nút, thẻ không bị cắt đôi (đã thử: bấm Báo cáo rồi Quay lại thì "Tổng quan" sáng lại; không tràn ngang ở 375px) | ✅ |
 
 > Ghi chú:
 > - Thanh tiến độ dùng `style="width: …%"` vì đề ghi rõ như vậy. Độ rộng thanh là dữ liệu của từng thẻ, không phải kiểu trình bày chung. Đây là chỗ duy nhất trong bài có thuộc tính `style`.
