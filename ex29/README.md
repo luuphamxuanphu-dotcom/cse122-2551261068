@@ -80,6 +80,7 @@ ex29/
 | (Khuyến khích) Chuyển `.active` khi bấm trang | `<script type="module">` trong trang (đã thử: bấm 3 thì trang 3 active và "Sau" bị khóa; bấm Trước về trang 2; bấm 1 thì "Trước" bị khóa) | ✅ |
 | Cuộn ngang ở 375px | Đo được: khung bảng rộng 302px, nội dung bảng 640px, nên cuộn ngang; trang không tràn (`scrollWidth` = 375) | ✅ |
 | Quy chuẩn nộp bài | `ex29/index.html`, `ex29/css/style.css`; CSS nạp bằng `<link>`, không `<style>`, không `style=""` | ✅ |
+| Cải tiến thêm (ngoài đề) | Khung `.table-responsive` có `tabindex="0"` `role="region"` `aria-label` để cuộn ngang bằng bàn phím; nút Trước / Sau có `aria-label` "Trang trước" / "Trang sau"; script bỏ tham số `announce` thừa (đã thử ở 375px: khung nhận tiêu điểm và cuộn được; bấm 3 → "Đang xem trang 3 trên 3", "Sau" bị khóa; bấm Trước → trang 2) | ✅ |
 
 > Ghi chú:
 > - Liên kết trang 1, 2, 3, Sau trỏ tới `#ketqua` (id của thẻ bảng) để không có liên kết chết. JavaScript chặn nhảy trang và chỉ chuyển trạng thái `.active`. Dữ liệu chỉ có 5 sinh viên nên nội dung bảng không đổi theo trang.
