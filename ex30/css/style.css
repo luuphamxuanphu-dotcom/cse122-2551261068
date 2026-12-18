@@ -64,3 +64,10 @@
         outline: 1px solid rgba(255, 255, 255, 0.08);
     }
 }
+
+/* Bấm mục menu thì cuộn mượt tới khối; người chọn giảm chuyển động thì nhảy thẳng */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
