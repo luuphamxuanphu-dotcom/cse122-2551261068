@@ -78,6 +78,7 @@ ex28/
 | Nội dung 3 tab | Đúng từng câu của đề cho Giới thiệu, Lịch trình, Chi phí (đã thử: bấm "Lịch trình" hiện đúng nội dung, `aria-selected` chuyển theo) | ✅ |
 | Quy chuẩn nộp bài | `ex28/index.html`, `ex28/css/style.css`, `ex28/images/`; CSS nạp bằng `<link>`, không `<style>`, không `style=""` | ✅ |
 | Responsive | Ở 375px không tràn ngang (`scrollWidth` = 375); chú thích rộng tối đa 90% ảnh | ✅ |
+| Cải tiến thêm (ngoài đề) | `alt` ảnh slide 1 tả đúng ảnh thật (bãi biển, hàng dừa); `role="region"` + `aria-roledescription="carousel"` cho `#trinh`, mỗi slide `role="group"` `aria-roledescription="slide"` `aria-label="1 / 3"`…; `js/main.js` bọc `sessionStorage` trong `try / catch`; ảnh slide 1 `fetchpriority="high"` (đã thử: chọn tab Chi phí rồi tải lại vẫn mở Chi phí; nút Tiếp và chấm chỉ mục chuyển đúng ảnh; không tràn ngang ở 375px) | ✅ |
 
 > Ghi chú:
 > - Ảnh nguồn rộng 411px (cắt từ đề), nên khi phóng lên khung 876 × 360px ảnh hơi mờ.
