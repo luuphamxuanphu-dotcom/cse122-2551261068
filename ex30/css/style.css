@@ -23,7 +23,8 @@
 }
 
 /* Mục menu chưa chọn sáng lên khi rê chuột */
-.sidebar .nav-link:not(.active):hover {
+.sidebar .nav-link:not(.active):hover,
+.sidebar .nav-link:not(.active):focus-visible {
     background-color: rgba(255, 255, 255, 0.08);
     border-radius: var(--bs-border-radius);
 }
