@@ -27,3 +27,11 @@ const linkFromHash = document.querySelector('.sidebar .nav-link[href="' + locati
 if (location.hash && linkFromHash) {
     setActive(linkFromHash);
 }
+
+// Bấm Back / Forward của trình duyệt (đổi # mà không bấm menu) thì tô sáng lại đúng mục
+window.addEventListener('hashchange', () => {
+    const link = document.querySelector('.sidebar .nav-link[href="' + (location.hash || '#tong-quan') + '"]');
+    if (link) {
+        setActive(link);
+    }
+});
