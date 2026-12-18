@@ -108,8 +108,9 @@
         const nextItem = items[items.length - 1];
         const pageItems = items.slice(1, -1);          // các mục trang 1, 2, 3
         let current = 0;                                // chỉ số trang đang chọn
+        const announcer = document.getElementById('trangHienTai');   // vùng aria-live
 
-        function showPage(index, announce = true) {
+        function showPage(index) {
             current = index;
             pageItems.forEach((item, i) => {
                 const link = item.querySelector('.page-link');
@@ -123,9 +124,7 @@
             });
 
             // Báo cho trình đọc màn hình biết trang vừa chọn
-            if (announce) {
-                document.getElementById('trangHienTai').textContent = 'Đang xem trang ' + (index + 1) + ' trên ' + pageItems.length;
-            }
+            announcer.textContent = 'Đang xem trang ' + (index + 1) + ' trên ' + pageItems.length;
 
             // Trang đầu thì khóa "Trước", trang cuối thì khóa "Sau"
             setDisabled(prevItem, index === 0);
