@@ -71,3 +71,22 @@
         scroll-behavior: smooth;
     }
 }
+
+/* Bản in (Ctrl+P): bỏ thanh bên và nút, nội dung trải hết trang giấy, thẻ không bị cắt đôi */
+@media print {
+    .sidebar,
+    main .btn-solid {
+        display: none;
+    }
+
+    main.col {
+        padding: 0;
+    }
+
+    .card {
+        box-shadow: none;
+        outline: none;
+        border: 1px solid #dee2e6;
+        break-inside: avoid;
+    }
+}
