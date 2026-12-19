@@ -49,7 +49,7 @@ ex12/
 - `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })` trả về "Thứ Hai" … "Chủ Nhật".
 - Sự kiện `submit` của form và `event.preventDefault()` để không tải lại trang.
 - `new Date().getHours()` để chọn lời chào: dưới 12 → sáng, 12–17 → chiều, từ 18 → tối.
-- Flexbox: `#form-lich { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; }`; mỗi ô `.o-nhap` là flex dọc (nhãn trên, ô nhập dưới).
+- Flexbox: `#form-lich { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; }`; mỗi ô `.field` là flex dọc (nhãn trên, ô nhập dưới).
 - Ảnh nền lặp `background: url("../images/Nen.gif") repeat` (qua biến `--nen-trang`).
 - Biến CSS trong `:root`, `box-sizing: border-box`, `@media (max-width: 480px)`, `@media (prefers-color-scheme: dark)`.
 - Trợ năng: `aria-live="polite"` trên tờ lịch và `role="status"` cho thông báo, nên trình đọc màn hình đọc kết quả mới; ô lỗi có `aria-invalid="true"` và được đưa focus; viền focus giữ nguyên bằng `:focus-visible`.
@@ -69,7 +69,7 @@ ex12/
 | 3 ô nhập số và nút "In lịch" | 3 `input type="number"` có `label for` khớp `id`; `button type="submit"` "In lịch" | ✅ |
 | Bấm nút cập nhật ngay, không tải lại trang | `formLich.addEventListener('submit', …)` gọi `event.preventDefault()` rồi `inLich(d)` (đã thử: địa chỉ trang không đổi sau khi gửi) | ✅ |
 | Quy chuẩn nộp bài | `ex12/index.html`, `ex12/css/style.css` nạp bằng `<link rel="stylesheet" href="css/style.css">`, `ex12/js/script.js` nạp trước `</body>` bằng `<script src="js/script.js"></script>`; không có `<style>` hay `style=""` | ✅ |
-| Đặt tên | Thư mục, tệp bằng tiếng Anh, chữ thường. Class/id do đề quy định (`khung-bai`, `to-lich`, `ket-qua`, `nam`, `thang`, `ngay`, `thu`, `chao`, `loi-chao`, `form-lich`) giữ nguyên theo đề; class tự thêm bằng tiếng Anh (`page-header`, `page-footer`, `visually-hidden`), riêng `o-nhap`, `nut-in`, `thong-bao` đặt theo cùng kiểu tên của đề | ✅ |
+| Đặt tên | Thư mục, tệp bằng tiếng Anh, chữ thường. Class/id do đề quy định (`khung-bai`, `to-lich`, `ket-qua`, `nam`, `thang`, `ngay`, `thu`, `chao`, `loi-chao`, `form-lich`) giữ nguyên theo đề; class, id và biến CSS tự đặt bằng tiếng Anh (`field`, `print-button`, `form-message`, `day`, `month`, `year`, `page-header`, `page-footer`, `visually-hidden`, `--red`, `--blue`…) | ✅ |
 | Chuẩn trang | `lang="vi"`, `meta charset`, `meta viewport`, `meta description`; không tràn ngang ở 375px (đo được `scrollWidth` = 375) | ✅ |
 
 > Ghi chú:
