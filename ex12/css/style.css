@@ -57,7 +57,7 @@ body {
 
 /* Tờ lịch bloc */
 .to-lich {
-    padding: 18px 12px 20px;
+    padding: 10px 12px 12px;
     background: var(--nen-to-lich);
     border: 1px solid var(--vien-to-lich);
     border-radius: 8px;
@@ -77,7 +77,7 @@ body {
 }
 
 .ngay {
-    margin: 8px 0 2px;
+    margin: 4px 0 0;
     color: var(--mau-do);
     font-size: 52px;
     font-weight: bold;
