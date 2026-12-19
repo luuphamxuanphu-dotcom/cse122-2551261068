@@ -1,14 +1,14 @@
 /* Bài 13 - Đồng hồ số điện tử thời gian thực (setInterval) */
 
 :root {
-    --nen-dong-ho: #000000;
-    --mau-chao: #C62828;
-    --nen-trang: #FFFFFF;
-    --nen-vung-chao: #F2F3F5;
-    --nen-the-chao: #FFFFFF;
-    --mau-chu-phu: #666666;
-    --be-rong: 600px;
-    --font-chao: Georgia, "Times New Roman", serif;
+    --nen-clock: #000000;
+    --greeting-color: #C62828;
+    --page-bg: #FFFFFF;
+    --nen-greeting-area: #F2F3F5;
+    --greeting-card-bg: #FFFFFF;
+    --muted-color: #666666;
+    --page-width: 600px;
+    --greeting-font: Georgia, "Times New Roman", serif;
 }
 
 *,
@@ -20,7 +20,7 @@
 body {
     margin: 0;
     padding: 32px 16px;
-    background: var(--nen-trang);
+    background: var(--page-bg);
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -36,20 +36,20 @@ body {
     border: 0;
 }
 
-.trang {
-    width: var(--be-rong);
+.page {
+    width: var(--page-width);
     max-width: 100%;
     margin: 0 auto;
 }
 
 /* Khung đồng hồ nền đen */
-.dong-ho {
+.clock {
     padding: 28px 24px;
-    background: var(--nen-dong-ho);
+    background: var(--nen-clock);
     border-radius: 12px;
 }
 
-.mat-so {
+.clock-face {
     display: flex;
     flex-wrap: nowrap;
     gap: 6px;
@@ -57,35 +57,35 @@ body {
     justify-content: center;
 }
 
-.mat-so img {
+.clock-face img {
     display: block;
     width: 40px;
     height: 70px;
 }
 
-.mat-so .hai-cham {
+.clock-face .colon {
     width: 16px;
     margin: 0 4px;
 }
 
-/* Nhấp nháy dấu hai chấm: JS bật/tắt lớp .tat mỗi giây */
-.mat-so.tat .hai-cham {
+/* Nhấp nháy dấu hai chấm: JS bật/tắt lớp .is-off mỗi giây */
+.clock-face.is-off .colon {
     visibility: hidden;
 }
 
 /* Vùng lời chào */
-.vung-chao {
+.greeting-area {
     padding: 40px 36px;
-    background: var(--nen-vung-chao);
+    background: var(--nen-greeting-area);
 }
 
-.loi-chao {
+.greeting {
     margin: 0;
     padding: 14px 16px 18px;
-    background: var(--nen-the-chao);
+    background: var(--greeting-card-bg);
     border-radius: 14px;
-    color: var(--mau-chao);
-    font-family: var(--font-chao);
+    color: var(--greeting-color);
+    font-family: var(--greeting-font);
     font-size: 56px;
     line-height: 1.15;
     text-align: center;
@@ -94,7 +94,7 @@ body {
 /* Chân trang */
 .page-footer {
     margin-top: 16px;
-    color: var(--mau-chu-phu);
+    color: var(--muted-color);
     font-size: 12px;
     text-align: center;
 }
@@ -109,29 +109,29 @@ body {
         padding: 16px 10px;
     }
 
-    .dong-ho {
+    .clock {
         padding: 20px 12px;
     }
 
-    .mat-so {
+    .clock-face {
         gap: 3px;
     }
 
-    .mat-so img {
+    .clock-face img {
         width: 32px;
         height: 56px;
     }
 
-    .mat-so .hai-cham {
+    .clock-face .colon {
         width: 13px;
         margin: 0 2px;
     }
 
-    .vung-chao {
+    .greeting-area {
         padding: 24px 16px;
     }
 
-    .loi-chao {
+    .greeting {
         font-size: 40px;
     }
 }
@@ -139,17 +139,17 @@ body {
 /* Chế độ tối theo hệ điều hành (mặc định vẫn sáng như ảnh mục tiêu) */
 @media (prefers-color-scheme: dark) {
     :root {
-        --mau-chao: #EF5350;
-        --nen-trang: #121316;
-        --nen-vung-chao: #1E2024;
-        --nen-the-chao: #2A2D32;
-        --mau-chu-phu: #A0A4AA;
+        --greeting-color: #EF5350;
+        --page-bg: #121316;
+        --nen-greeting-area: #1E2024;
+        --greeting-card-bg: #2A2D32;
+        --muted-color: #A0A4AA;
     }
 }
 
 /* Người dùng chọn giảm chuyển động: dấu hai chấm đứng yên, không nhấp nháy */
 @media (prefers-reduced-motion: reduce) {
-    .mat-so.tat .hai-cham {
+    .clock-face.is-off .colon {
         visibility: visible;
     }
 }
