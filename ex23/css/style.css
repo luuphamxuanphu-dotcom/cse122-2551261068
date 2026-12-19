@@ -124,3 +124,14 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== Hệ điều hành đang dùng giao diện tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen: #0f172a;
+        --chu: #e2e8f0;
+        --chu-phu: #94a3b8;
+        --nen-o: #1e293b;
+        --bong: 0 6px 16px rgba(0, 0, 0, 0.5);
+    }
+}
