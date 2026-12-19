@@ -85,3 +85,8 @@ body {
     line-height: 1.3;
     pointer-events: none;
 }
+
+/* ===== Hiệu ứng phóng to khi rê chuột ===== */
+.o-anh:hover img {
+    transform: scale(1.12);
+}
