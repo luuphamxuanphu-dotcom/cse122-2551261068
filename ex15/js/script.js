@@ -117,7 +117,7 @@ function dangHienThi(chuoi) {
 
 function capNhatManHinh(ketQuaHien) {
     oPhepTinh.textContent = dangHienThi(bieuThuc) + (daTinh ? ' =' : '');
-    oKetQua.textContent = ketQuaHien;
+    oKetQua.textContent = ketQuaHien.replace(/^-/, '−'); // dấu âm giống dòng trên
 }
 
 // Xem trước kết quả khi đang nhập (nếu biểu thức đã hợp lệ)
