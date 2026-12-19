@@ -6,10 +6,44 @@
     --xanh-nhat: #f4fbf4;    /* nền hộp phụ (đề) */
     --nen-trang: #fefdfa;    /* nền trang kem rất nhạt (đo từ ảnh mục tiêu) */
     --chu: #1f1f1f;          /* màu chữ nội dung */
+    --khung-toi-da: 900px;   /* bề rộng tối đa của khung nội dung */
 }
 
 *,
 *::before,
 *::after {
     box-sizing: border-box;
+}
+
+/* ===== Toàn trang ===== */
+body {
+    margin: 0;
+    padding: 16px;
+    background-color: var(--nen-trang);
+    color: var(--chu);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Khung nội dung: giới hạn bề rộng để dòng chữ không quá dài trên màn hình lớn */
+.trang {
+    max-width: var(--khung-toi-da);
+    margin: 0 auto;
+}
+
+/* ===== Tiêu đề chính 2 dòng ===== */
+h1 {
+    margin: 0.5em 0 16px;
+    color: var(--cam-dam);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+/* Dòng dưới "Món ngon mùa nước nổi": xuống dòng, nhỏ hơn, nét thường */
+h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
 }
