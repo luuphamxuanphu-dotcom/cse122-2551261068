@@ -2,10 +2,73 @@
 
 :root {
     --purple: #6d28d9;
+    --purple-dark: #5b21b6;
+    --white: #FFFFFF;
+    --page-bg: #F3F2F8;
+    --app-bg: #FFFFFF;
+    --app-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+    --text: #1F2937;
+    --muted: #6B7280;
+    --done-text: #9ca3af;
+    --line: #ede9fe;
+    --input-border: #DDD6FE;
+    --checkbox-border: #8B5CF6;
+    --delete-bg: #fde2e2;
+    --delete-text: #b91c1c;
+    --error: #b91c1c;
 }
 
 *,
 *::before,
 *::after {
     box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--page-bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Khung ứng dụng */
+.ung-dung {
+    width: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--app-bg);
+    border-radius: 12px;
+    box-shadow: var(--app-shadow);
+}
+
+/* Thanh tiêu đề */
+.app-header {
+    padding: 18px 24px;
+    background: var(--purple);
+    color: var(--white);
+}
+
+.app-header h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+}
+
+.app-header p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.9;
 }
