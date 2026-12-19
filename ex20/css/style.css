@@ -1,0 +1,16 @@
+/* Bài 20 - Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter */
+
+:root {
+    --nen-trang: #0d1117;    /* nền trang tối (đo từ ảnh mục tiêu) */
+    --nen-khung: #1c2226;    /* nền khung trưng bày ảnh (đề) */
+    --nen-nut: #242d33;      /* nền nút chưa chọn (đo từ ảnh mục tiêu) */
+    --vien-nut: #353f46;     /* viền nút */
+    --xanh-chon: #0d6efd;    /* nút đang chọn (đề) */
+    --chu: #e6edf3;          /* chữ sáng trên nền tối */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
