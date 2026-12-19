@@ -164,3 +164,40 @@ input.ok {
 .site-footer p {
     margin: 0;
 }
+
+/* Điện thoại: thu đệm khung, giữ nguyên màu và trạng thái theo đề */
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .the-dk {
+        padding: 18px 16px 20px;
+    }
+
+    .form-header h1 {
+        font-size: 21px;
+    }
+}
+
+/* Chế độ tối theo hệ điều hành (mặc định vẫn sáng như ảnh mục tiêu) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --error: #F87171;
+        --error-bg: #3A1618;
+        --ok: #4ADE80;
+        --ok-bg: #14211A;
+        --page-bg: #17110D;
+        --card-bg: #221A15;
+        --card-border: #5A3A24;
+        --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        --accent: #EA580C;
+        --accent-dark: #C2410C;
+        --text: #F3EDE8;
+        --label: #E2D6CC;
+        --muted: #B5A89E;
+        --input-bg: #2A211B;
+        --input-border: #5A4A3E;
+        --focus-ring: rgba(234, 88, 12, 0.45);
+    }
+}
