@@ -1,0 +1,12 @@
+{
+  "name": "cse122-2551261068",
+  "version": "1.0.0",
+  "description": "Bài tập học phần CSE122 - Phát triển ứng dụng Web cơ bản (HTML5, CSS3, JavaScript, Bootstrap 6)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "serve:ex": "npx serve"
+  },
+  "author": "Phạm Xuân Phú - 2551261068",
+  "license": "UNLICENSED"
+}
