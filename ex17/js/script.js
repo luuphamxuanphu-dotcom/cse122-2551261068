@@ -63,3 +63,36 @@ function hienTrangThai(ten, loi) {
 function kiemTra(ten) {
     return hienTrangThai(ten, luat[ten](o[ten].value));
 }
+
+// Đã chạm vào ô nào thì kiểm tra lại ngay khi người dùng gõ sửa (input event)
+const daCham = new Set();
+
+Object.keys(o).forEach((ten) => {
+    o[ten].addEventListener('input', () => {
+        daCham.add(ten);
+        kiemTra(ten);
+        ketQuaGui.textContent = '';
+        // Đổi mật khẩu thì ô xác nhận cũng phải xét lại
+        if (ten === 'password' && daCham.has('confirm')) kiemTra('confirm');
+    });
+});
+
+// Kiểm tra toàn bộ khi bấm Đăng ký
+form.addEventListener('submit', (event) => {
+    event.preventDefault(); // chưa có máy chủ: không gửi thật, chỉ kiểm tra
+    const cacTen = Object.keys(o);
+    cacTen.forEach((ten) => daCham.add(ten));
+    const ketQua = cacTen.map(kiemTra);
+
+    if (ketQua.every(Boolean)) {
+        ketQuaGui.className = 'form-result ok';
+        ketQuaGui.textContent = 'Đăng ký thành công cho ' + o.fullname.value.trim() + '!';
+    } else {
+        ketQuaGui.className = 'form-result loi';
+        ketQuaGui.textContent = 'Vui lòng sửa các ô báo lỗi trước khi gửi.';
+        o[cacTen[ketQua.indexOf(false)]].focus(); // đưa con trỏ tới ô lỗi đầu tiên
+    }
+});
+
+// Năm hiện tại ở chân trang
+document.getElementById('current-year').textContent = new Date().getFullYear();
