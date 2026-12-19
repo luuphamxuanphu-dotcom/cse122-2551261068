@@ -56,3 +56,57 @@ body {
     color: var(--muted);
     font-size: 14px;
 }
+
+/* Từng trường nhập */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.field label {
+    color: var(--label);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.field input {
+    width: 100%;
+    padding: 11px 13px;
+    background: var(--input-bg);
+    color: var(--text);
+    border: 2px solid var(--input-border);
+    border-radius: 8px;
+    font: inherit;
+    font-size: 15px;
+}
+
+.field input:focus-visible {
+    outline: 3px solid rgba(194, 65, 12, 0.25);
+    outline-offset: 1px;
+}
+
+/* Trạng thái lỗi / đúng */
+input.loi {
+    border: 2px solid var(--error);
+    background: var(--error-bg);
+}
+
+input.ok {
+    border: 2px solid var(--ok);
+    background: var(--ok-bg);
+}
+
+.tb {
+    min-height: 1.2em;
+    font-size: 13px;
+}
+
+.tb.loi {
+    color: var(--error);
+}
+
+.tb.ok {
+    color: var(--ok);
+}
