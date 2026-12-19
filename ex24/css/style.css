@@ -85,3 +85,45 @@ body {
     padding: 0;
     list-style: none;
 }
+
+/* ===== Nội dung trong thẻ ===== */
+.nhan {
+    margin: 0 0 8px;
+    padding: 2px 12px;
+    border-radius: 999px;
+    background-color: var(--nhan-nen);
+    color: var(--nhan-chu);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 16px;
+}
+
+.plan h2 {
+    margin: 0;
+    color: var(--chu-ten);
+    font-size: 17px;
+    line-height: 1.3;
+}
+
+.gia {
+    margin: 0 0 16px;
+    color: var(--chu-dam);
+    line-height: 1.2;
+}
+
+.so-tien {
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.don-vi {
+    color: var(--chu-phu);
+    font-size: 12px;
+}
+
+.quyen-loi li {
+    padding: 3px 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
