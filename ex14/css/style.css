@@ -10,6 +10,7 @@
     --text: #222222;
     --muted: #555555;
     --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    --title-color: var(--green);
     --page-width: 1000px;
 }
 
@@ -86,7 +87,7 @@ body {
 
 .card-title {
     margin: 0 0 6px;
-    color: var(--green);
+    color: var(--title-color);
     font-size: 16px;
 }
 
@@ -142,9 +143,6 @@ body {
         --text: #E6E9E7;
         --muted: #B0B8B3;
         --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
-    }
-
-    .card-title {
-        color: #81C784;
+        --title-color: #81C784;
     }
 }
