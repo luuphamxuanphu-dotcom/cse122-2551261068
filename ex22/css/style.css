@@ -148,3 +148,19 @@ body.toi .cham-tron {
         transition: none;
     }
 }
+
+/* ===== Màn hình nhỏ: lề gọn hơn để chữ trong thẻ có thêm chỗ ===== */
+@media (max-width: 480px) {
+    body {
+        padding: 0 12px 12px;
+    }
+
+    .thanh-dau {
+        padding-top: 20px;
+        margin-bottom: 16px;
+    }
+
+    .the {
+        padding: 14px 16px;
+    }
+}
