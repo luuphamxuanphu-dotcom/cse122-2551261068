@@ -7,37 +7,37 @@ const kyQuan = [
         ten: 'Vịnh Hạ Long',
         moTa: 'Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.',
         anh: '1-vinh-ha-long.jpg',
-        alt: 'Bãi biển cát trắng với hàng dừa ven vịnh',
+        alt: 'Bãi biển có hàng dừa ở Vịnh Hạ Long',
     },
     {
         ten: 'Hang Sơn Đoòng',
         moTa: 'Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.',
         anh: '2-son-doong.jpg',
-        alt: 'Khối đá và cây xanh trong lòng hang lớn, ánh sáng rọi từ trên xuống',
+        alt: 'Rừng cây xanh nhìn từ trong hang Sơn Đoòng',
     },
     {
         ten: 'Thác Bản Giốc',
         moTa: 'Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.',
         anh: '3-thac-ban-gioc.jpg',
-        alt: 'Thác nước trắng xóa nhiều tầng giữa núi rừng xanh',
+        alt: 'Thác Bản Giốc đổ nhiều tầng giữa núi rừng',
     },
     {
         ten: 'Fansipan',
         moTa: '“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai.',
         anh: '4-fansipan.jpg',
-        alt: 'Biển mây phủ trắng các dãy núi nhìn từ trên cao',
+        alt: 'Biển mây nhìn từ đỉnh Fansipan',
     },
     {
         ten: 'Đồng bằng sông Cửu Long',
         moTa: 'Vựa lúa, miệt vườn sông nước trù phú miền Nam.',
         anh: '5-mekong.jpg',
-        alt: 'Thuyền chở người và hàng hóa trên dòng sông nước nâu',
+        alt: 'Thuyền buôn trên chợ nổi đồng bằng sông Cửu Long',
     },
     {
         ten: 'Động Phong Nha',
         moTa: 'Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.',
         anh: '6-phong-nha.jpg',
-        alt: 'Nhũ đá trong hang động được chiếu sáng',
+        alt: 'Thạch nhũ bên trong Động Phong Nha',
     },
 ];
 
