@@ -1,13 +1,13 @@
 // Bài 13 - Đồng hồ số điện tử thời gian thực (setInterval)
 'use strict';
 
-const matSo = document.getElementById('mat-so');
+const matSo = document.getElementById('clock-face');
 
 // Mỗi cặp ảnh: [ảnh hàng chục, ảnh hàng đơn vị]
 const cacCap = {
-    gio: [document.getElementById('gio-chuc'), document.getElementById('gio-dv')],
-    phut: [document.getElementById('phut-chuc'), document.getElementById('phut-dv')],
-    giay: [document.getElementById('giay-chuc'), document.getElementById('giay-dv')],
+    gio: [document.getElementById('hour-tens'), document.getElementById('hour-ones')],
+    phut: [document.getElementById('minute-tens'), document.getElementById('minute-ones')],
+    giay: [document.getElementById('second-tens'), document.getElementById('second-ones')],
 };
 
 // Đổi một chữ số (0–9) thành tên tệp ảnh 00.gif … 09.gif
@@ -48,14 +48,14 @@ function capNhat() {
     matSo.setAttribute('aria-label', 'Bây giờ là ' + chuoi);
 
     // Dấu hai chấm nhấp nháy: giây chẵn hiện, giây lẻ ẩn
-    matSo.classList.toggle('tat', giay % 2 === 1);
+    matSo.classList.toggle('is-off', giay % 2 === 1);
 }
 
 capNhat();
 setInterval(capNhat, 1000);
 
 // Lời chào theo giờ hệ thống: trước 12h sáng, 12h–17h chiều, từ 18h tối
-const loiChao = document.getElementById('loi-chao');
+const loiChao = document.getElementById('greeting');
 
 function capNhatLoiChao() {
     const gio = new Date().getHours();
@@ -69,4 +69,4 @@ capNhatLoiChao();
 setInterval(capNhatLoiChao, 60 * 1000); // trang để mở qua trưa/chiều vẫn đổi lời chào
 
 // Năm hiện tại ở chân trang
-document.getElementById('nam-hien-tai').textContent = new Date().getFullYear();
+document.getElementById('current-year').textContent = new Date().getFullYear();
