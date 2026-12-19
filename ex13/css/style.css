@@ -1,0 +1,12 @@
+/* Bài 13 - Đồng hồ số điện tử thời gian thực (setInterval) */
+
+:root {
+    --nen-dong-ho: #000000;
+    --mau-chao: #C62828;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
