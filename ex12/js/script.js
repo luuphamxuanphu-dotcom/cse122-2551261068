@@ -56,3 +56,15 @@ formLich.addEventListener('submit', (event) => {
 // In lịch ngay khi mở trang theo giá trị sẵn có trong ô nhập
 const ngayBanDau = taoNgay(Number(oNgay.value), Number(oThang.value), Number(oNam.value));
 if (ngayBanDau) inLich(ngayBanDau);
+
+// Lời chào theo giờ thực tế của máy: trước 12h sáng, 12h–17h chiều, từ 18h tối
+function loiChaoTheoGio(gio) {
+    if (gio < 12) return 'Chào buổi sáng!';
+    if (gio < 18) return 'Chào buổi chiều!';
+    return 'Chào buổi tối!';
+}
+
+document.getElementById('loi-chao').textContent = loiChaoTheoGio(new Date().getHours());
+
+// Năm hiện tại ở chân trang
+document.getElementById('nam-hien-tai').textContent = new Date().getFullYear();
