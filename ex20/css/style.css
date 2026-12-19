@@ -7,6 +7,9 @@
     --vien-nut: #353f46;     /* viền nút */
     --xanh-chon: #0d6efd;    /* nút đang chọn (đề) */
     --chu: #e6edf3;          /* chữ sáng trên nền tối */
+    --vang-dam: #d4af37;     /* 3 điểm màu của chữ ánh kim (đo từ ảnh mục tiêu) */
+    --vang-sang: #f7e7a1;
+    --vang-toi: #b8860b;
 }
 
 *,
@@ -49,4 +52,34 @@ body {
 .phong-thi-nghiem {
     max-width: 840px;
     margin: 0 auto;
+}
+
+/* ===== 1. Khung trưng bày ảnh ở giữa ===== */
+.khung-anh {
+    max-width: 466px;
+    margin: 0 auto 24px;
+    padding: 20px;
+    background-color: var(--nen-khung);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.anh {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Chữ nghệ thuật vàng ánh kim: nền chuyển sắc cắt theo hình chữ */
+.chu-nghe-thuat {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 28px;
+    font-style: italic;
+    line-height: 1.2;
+    color: var(--vang-dam);
+    background-image: linear-gradient(90deg, var(--vang-dam), var(--vang-sang) 50%, var(--vang-toi));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
