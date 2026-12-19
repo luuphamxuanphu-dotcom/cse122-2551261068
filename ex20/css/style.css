@@ -131,3 +131,30 @@ body {
     outline: 3px solid var(--chu);
     outline-offset: 2px;
 }
+
+/* ===== 3. Hiệu ứng ảnh: radio đang chọn quyết định filter / transform ===== */
+.anh {
+    transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+/* Nhóm đổi màu */
+.phong-thi-nghiem:has(#hu-gray:checked) .anh {
+    filter: grayscale(1);
+}
+
+.phong-thi-nghiem:has(#hu-xray:checked) .anh {
+    filter: grayscale(1) invert(1);
+}
+
+.phong-thi-nghiem:has(#hu-invert:checked) .anh {
+    filter: invert(1);
+}
+
+/* Nhóm lật ảnh */
+.phong-thi-nghiem:has(#hu-fliph:checked) .anh {
+    transform: scaleX(-1);
+}
+
+.phong-thi-nghiem:has(#hu-flipv:checked) .anh {
+    transform: scaleY(-1);
+}
