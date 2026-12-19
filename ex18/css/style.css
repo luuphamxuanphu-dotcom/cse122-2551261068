@@ -1,0 +1,15 @@
+/* Bài 18 - Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột */
+
+:root {
+    --cam-dam: #E65100;      /* tiêu đề và chữ cái đầu (đề) */
+    --xanh-la: #2E7D32;      /* viền và tiêu đề hộp phụ (đề) */
+    --xanh-nhat: #f4fbf4;    /* nền hộp phụ (đề) */
+    --nen-trang: #fefdfa;    /* nền trang kem rất nhạt (đo từ ảnh mục tiêu) */
+    --chu: #1f1f1f;          /* màu chữ nội dung */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
