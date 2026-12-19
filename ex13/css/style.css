@@ -102,3 +102,54 @@ body {
 .page-footer p {
     margin: 0;
 }
+
+/* Màn hình nhỏ: thu nhỏ chữ số theo đúng tỉ lệ 40:70 để không tràn ngang */
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .dong-ho {
+        padding: 20px 12px;
+    }
+
+    .mat-so {
+        gap: 3px;
+    }
+
+    .mat-so img {
+        width: 32px;
+        height: 56px;
+    }
+
+    .mat-so .hai-cham {
+        width: 13px;
+        margin: 0 2px;
+    }
+
+    .vung-chao {
+        padding: 24px 16px;
+    }
+
+    .loi-chao {
+        font-size: 40px;
+    }
+}
+
+/* Chế độ tối theo hệ điều hành (mặc định vẫn sáng như ảnh mục tiêu) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --mau-chao: #EF5350;
+        --nen-trang: #121316;
+        --nen-vung-chao: #1E2024;
+        --nen-the-chao: #2A2D32;
+        --mau-chu-phu: #A0A4AA;
+    }
+}
+
+/* Người dùng chọn giảm chuyển động: dấu hai chấm đứng yên, không nhấp nháy */
+@media (prefers-reduced-motion: reduce) {
+    .mat-so.tat .hai-cham {
+        visibility: visible;
+    }
+}
