@@ -15,6 +15,7 @@
     --bong-khung: 0 4px 18px rgba(0, 0, 0, 0.12);
     --font-lich: "Times New Roman", Times, serif;
     --font-form: Arial, Helvetica, sans-serif;
+    --nen-trang: #F2F3F6 url("../images/Nen.gif") repeat;
 }
 
 *,
@@ -27,7 +28,7 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 32px 16px;
-    background: url("../images/Nen.gif") repeat;
+    background: var(--nen-trang);
     color: var(--mau-chu);
     font-family: var(--font-form);
 }
@@ -186,4 +187,39 @@ body {
 
 .page-footer p {
     margin: 0;
+}
+
+/* Màn hình nhỏ: giữ khung 420px khi đủ chỗ, chỉ thu khoảng cách */
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .khung-bai {
+        padding: 14px;
+    }
+
+    #form-lich {
+        gap: 8px;
+        padding: 10px 8px;
+    }
+}
+
+/* Chế độ tối theo hệ điều hành (mặc định vẫn sáng như ảnh mục tiêu) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --mau-do: #EF5350;
+        --mau-xanh: #64B5F6;
+        --mau-nut: #607D8B;
+        --mau-nut-dam: #78909C;
+        --mau-chu: #E8EAED;
+        --mau-chu-phu: #A0A4AA;
+        --nen-khung: rgba(32, 34, 38, 0.94);
+        --nen-to-lich: #1B1D21;
+        --vien-to-lich: #444A52;
+        --nen-o-nhap: #2A2D32;
+        --vien-o-nhap: #5A6068;
+        --bong-khung: 0 4px 18px rgba(0, 0, 0, 0.5);
+        --nen-trang: #121316;
+    }
 }
