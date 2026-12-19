@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="BÃ i 17 CSE122: biá»u máº«u ÄÄng kÃ½ tÃ i khoáº£n kiá»m tra dá»¯ liá»u báº±ng JavaScript, bÃ¡o há»£p lá» hoáº·c lá»i ngay dÆ°á»i tá»«ng Ã´.">
-    <title>BÃ i 17: Kiá»m tra dá»¯ liá»u biá»u máº«u báº±ng JavaScript (Form Validation)</title>
+    <meta name="description" content="Bài 17 CSE122: biểu mẫu đăng ký tài khoản kiểm tra dữ liệu bằng JavaScript, báo hợp lệ hoặc lỗi ngay dưới từng ô.">
+    <title>Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <main class="page">
         <form class="the-dk" id="signup-form" novalidate aria-labelledby="form-title" aria-describedby="form-desc">
             <header class="form-header">
-                <h1 id="form-title">ÄÄng kÃ½ tÃ i khoáº£n</h1>
-                <p id="form-desc">Dá»¯ liá»u ÄÆ°á»£c kiá»m tra báº±ng JavaScript trÆ°á»c khi gá»­i.</p>
+                <h1 id="form-title">Đăng ký tài khoản</h1>
+                <p id="form-desc">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
             </header>
 
             <div class="field">
@@ -38,7 +38,8 @@
                 <input type="password" id="confirm" name="confirm" autocomplete="new-password" required aria-required="true" aria-describedby="confirm-msg">
                 <div class="tb" id="confirm-msg" aria-live="polite"></div>
             </div>
-            <button type="submit" class="submit-button">ÄÄng kÃ½</button>
+
+            <button type="submit" class="submit-button">Đăng ký</button>
             <p class="form-result" id="form-result" role="status"></p>
         </form>
     </main>
