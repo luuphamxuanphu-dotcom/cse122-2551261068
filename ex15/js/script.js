@@ -115,10 +115,6 @@ function dangHienThi(chuoi) {
         .trim();
 }
 
-function dinhDangSo(n) {
-    return String(n).replace('.', ',') === String(n) ? String(n) : String(n);
-}
-
 function capNhatManHinh(ketQuaHien) {
     oPhepTinh.textContent = dangHienThi(bieuThuc) + (daTinh ? ' =' : '');
     oKetQua.textContent = ketQuaHien;
@@ -229,3 +225,31 @@ banPhim.addEventListener('click', (event) => {
     const nut = event.target.closest('.key');
     if (nut) xuLyPhim(nut.dataset.key);
 });
+
+/* ------------------------------------------------------------------
+ * 4. Bàn phím thật: số, + - * / % ( ) . , Enter/=, Backspace, Escape/Delete
+ * ------------------------------------------------------------------ */
+
+const PHIM_THAT = {
+    Enter: '=', '=': '=', Escape: 'C', Delete: 'C', ',': '.',
+    '(': '()', ')': '()', x: '*', X: '*',
+};
+
+document.addEventListener('keydown', (event) => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const phim = PHIM_THAT[event.key] || event.key;
+    if (!/^([0-9.+\-*/%=C]|\(\)|Backspace)$/.test(phim)) return;
+    event.preventDefault(); // Enter không "bấm" lại nút đang có focus
+
+    xuLyPhim(phim);
+
+    // Hiệu ứng nút đang bấm cho người dùng bàn phím
+    const nut = banPhim.querySelector('[data-key="' + (phim === 'Backspace' ? 'C' : phim) + '"]');
+    if (nut && phim !== 'Backspace') {
+        nut.classList.add('is-pressed');
+        setTimeout(() => nut.classList.remove('is-pressed'), 120);
+    }
+});
+
+// Năm hiện tại ở chân trang
+document.getElementById('current-year').textContent = new Date().getFullYear();
