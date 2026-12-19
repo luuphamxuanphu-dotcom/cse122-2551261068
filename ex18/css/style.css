@@ -80,3 +80,33 @@ h1 span {
     font-weight: 700;
     line-height: 0.8;
 }
+
+/* ===== Hộp phụ "Hương vị miền Nam" ===== */
+.hop-phu {
+    margin-top: var(--khoang-cot);
+    padding: 16px 20px;
+    border: 2px solid var(--xanh-la);
+    border-radius: 8px;
+    background-color: var(--xanh-nhat);
+}
+
+.hop-phu h2 {
+    margin: 0 0 8px;
+    color: var(--xanh-la);
+    font-size: 1.15rem;
+    font-style: italic;
+    font-weight: 700;
+}
+
+/* Danh sách 7 đặc sản chia 2 cột */
+.hop-phu ul {
+    columns: 2;
+    column-gap: 32px;
+    margin: 0;
+    padding-left: 20px;
+}
+
+.hop-phu li {
+    margin-bottom: 3px;
+    break-inside: avoid;
+}
