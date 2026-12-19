@@ -230,3 +230,20 @@ body {
         padding: 0 16px;
     }
 }
+
+/* ===== Hệ điều hành đang dùng giao diện tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-tren: #111827;
+        --nen-duoi: #0f172a;
+        --the: #1e293b;
+        --vien: #334155;
+        --chu-dam: #f1f5f9;
+        --chu-ten: #e2e8f0;
+        --chu-phu: #94a3b8;
+        --chu-than: #cbd5e1;
+        --nhan-nen: #312e81;
+        --nhan-chu: #c7d2fe;
+        --nut-nen: #334155;
+    }
+}
