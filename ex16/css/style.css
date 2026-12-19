@@ -1,0 +1,11 @@
+/* Bài 16 - Ứng dụng Quản lý danh sách việc cần làm (To-do List) */
+
+:root {
+    --purple: #6d28d9;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
