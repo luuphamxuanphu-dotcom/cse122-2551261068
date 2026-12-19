@@ -181,6 +181,7 @@ body {
     .cong-thong-tin {
         grid-template-columns: 1fr;
         grid-template-rows: auto;
+        min-height: 0;
         grid-template-areas:
             "banner"
             "menu"
@@ -196,6 +197,7 @@ body {
         flex-direction: row;
         flex-wrap: wrap;
         justify-content: center;
+        align-items: flex-start;
     }
 
     .qc img {
