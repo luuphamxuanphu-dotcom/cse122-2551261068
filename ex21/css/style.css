@@ -59,7 +59,7 @@ body {
 .banner {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 22px;
     min-height: 74px;
     padding: 0 20px;
     background: var(--do) url("../images/Nen_banner.jpg") center / cover no-repeat;
@@ -135,7 +135,7 @@ body {
 
 /* Khung đề bài mẫu */
 .khung-bai {
-    padding: 0 18px;
+    padding: 16px 18px;
     border: 1px solid var(--vien-nhat);
     border-radius: 6px;
 }
