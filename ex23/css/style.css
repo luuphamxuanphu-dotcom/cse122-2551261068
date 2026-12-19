@@ -5,3 +5,44 @@
 *::after {
     box-sizing: border-box;
 }
+
+:root {
+    --nen: #f7faff;
+    --chu: #0f172a;
+    --chu-phu: #64748b;
+    --nen-o: #e2e8f0;
+    --bong: 0 6px 16px rgba(15, 23, 42, 0.18);
+}
+
+body {
+    margin: 0;
+    background-color: var(--nen);
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.4;
+}
+
+.trang {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ===== Đầu trang ===== */
+.dau-trang {
+    padding-top: 32px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.dau-trang h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    line-height: 1.2;
+}
+
+.mo-ta {
+    margin: 0;
+    color: var(--chu-phu);
+    font-size: 13px;
+}
