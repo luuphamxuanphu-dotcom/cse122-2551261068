@@ -50,7 +50,7 @@ ex12/
 - Sự kiện `submit` của form và `event.preventDefault()` để không tải lại trang.
 - `new Date().getHours()` để chọn lời chào: dưới 12 → sáng, 12–17 → chiều, từ 18 → tối.
 - Flexbox: `#form-lich { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; }`; mỗi ô `.field` là flex dọc (nhãn trên, ô nhập dưới).
-- Ảnh nền lặp `background: url("../images/Nen.gif") repeat` (qua biến `--nen-trang`).
+- Ảnh nền lặp `background: url("../images/Nen.gif") repeat` (qua biến `--page-bg`).
 - Biến CSS trong `:root`, `box-sizing: border-box`, `@media (max-width: 480px)`, `@media (prefers-color-scheme: dark)`.
 - Trợ năng: `aria-live="polite"` trên tờ lịch và `role="status"` cho thông báo, nên trình đọc màn hình đọc kết quả mới; ô lỗi có `aria-invalid="true"` và được đưa focus; viền focus giữ nguyên bằng `:focus-visible`.
 
@@ -58,12 +58,12 @@ ex12/
 
 | Yêu cầu của đề | Cách thực hiện trong bài | Đạt |
 | --- | --- | --- |
-| Nền trang ảnh `Nen.gif` lặp | `body { background: var(--nen-trang); }` với `--nen-trang: #F2F3F6 url("../images/Nen.gif") repeat` | ✅ |
-| Khung chính `.khung-bai` rộng 420px, nền `rgba(255,255,255,0.94)`, bo góc 10px, đổ bóng | `.khung-bai { width: 420px; max-width: 100%; background: var(--nen-khung); border-radius: 10px; box-shadow: … }` (đo được: rộng 420px) | ✅ |
-| Tờ lịch `<div class="to-lich" id="ket-qua">`, viền `1px solid #ccc`, nền `#FFFFFF` | `.to-lich { border: 1px solid var(--vien-to-lich); background: var(--nen-to-lich); }` | ✅ |
+| Nền trang ảnh `Nen.gif` lặp | `body { background: var(--page-bg); }` với `--page-bg: #F2F3F6 url("../images/Nen.gif") repeat` | ✅ |
+| Khung chính `.khung-bai` rộng 420px, nền `rgba(255,255,255,0.94)`, bo góc 10px, đổ bóng | `.khung-bai { width: 420px; max-width: 100%; background: var(--frame-bg); border-radius: 10px; box-shadow: … }` (đo được: rộng 420px) | ✅ |
+| Tờ lịch `<div class="to-lich" id="ket-qua">`, viền `1px solid #ccc`, nền `#FFFFFF` | `.to-lich { border: 1px solid var(--sheet-border); background: var(--sheet-bg); }` | ✅ |
 | 4 thẻ con `.nam`, `.thang`, `.ngay`, `.thu` | `.nam` 14px `#C62828`; `.thang` 18px `#1565C0`; `.ngay` 52px đậm `#C62828`; `.thu` 18px `#1565C0` | ✅ |
 | Thứ tự động tính đúng từ Ngày/Tháng/Năm | `Intl.DateTimeFormat('vi-VN', { weekday: 'long' }).format(new Date(nam, thang - 1, ngay))` (đã thử: 24/12/2026 → Thứ Năm, 1/1/2026 → Thứ Năm, 29/2/2024 → Thứ Năm, 2/9/1945 → Chủ Nhật) | ✅ |
-| Dòng lời chào `<p class="chao" id="loi-chao">`, chữ `#C62828` 17px, in nghiêng, `margin: 16px 0` | `.chao { color: var(--mau-do); font-size: 17px; font-style: italic; margin: 16px 0; }` | ✅ |
+| Dòng lời chào `<p class="chao" id="loi-chao">`, chữ `#C62828` 17px, in nghiêng, `margin: 16px 0` | `.chao { color: var(--red); font-size: 17px; font-style: italic; margin: 16px 0; }` | ✅ |
 | Lời chào theo giờ thực tế | `loiChaoTheoGio(new Date().getHours())`: `< 12` sáng, `< 18` chiều, còn lại tối | ✅ |
 | Biểu mẫu `<form id="form-lich">`, viền `2px solid #1565C0`, bo góc 8px, `display: flex; gap: 10px; align-items: center; justify-content: center` | Khai báo đủ trong `#form-lich` ở `css/style.css` | ✅ |
 | 3 ô nhập số và nút "In lịch" | 3 `input type="number"` có `label for` khớp `id`; `button type="submit"` "In lịch" | ✅ |
