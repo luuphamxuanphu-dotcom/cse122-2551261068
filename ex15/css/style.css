@@ -55,3 +55,33 @@ body {
     border-radius: 16px;
     box-shadow: var(--case-shadow);
 }
+
+/* Màn hình hiển thị 2 dòng */
+.man-hinh {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 4px;
+    min-height: 96px;
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    background: var(--screen-bg);
+    border-radius: 8px;
+    color: var(--screen-text);
+    font-family: var(--mono);
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.phep-tinh {
+    min-height: 1.2em;
+    font-size: 16px;
+    opacity: 0.85;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.1;
+}
