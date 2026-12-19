@@ -175,3 +175,21 @@ body {
 .phong-thi-nghiem:has(#hu-drop-shadow:checked) .anh {
     filter: drop-shadow(12px 12px 6px rgba(0, 0, 0, 0.85));
 }
+
+/* Nhóm làm mờ, gợn sóng, mặt nạ, trong suốt */
+.phong-thi-nghiem:has(#hu-blur:checked) .anh {
+    filter: blur(3px);
+}
+
+.phong-thi-nghiem:has(#hu-wave:checked) .anh {
+    filter: url(#song);
+}
+
+.phong-thi-nghiem:has(#hu-mask:checked) .anh {
+    -webkit-mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%);
+    mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%);
+}
+
+.phong-thi-nghiem:has(#hu-alpha:checked) .anh {
+    filter: opacity(0.4);
+}
