@@ -2,11 +2,11 @@
 'use strict';
 
 const formLich = document.getElementById('form-lich');
-const oNgay = document.getElementById('ngay');
-const oThang = document.getElementById('thang');
-const oNam = document.getElementById('nam');
+const oNgay = document.getElementById('day');
+const oThang = document.getElementById('month');
+const oNam = document.getElementById('year');
 const toLich = document.getElementById('ket-qua');
-const thongBao = document.getElementById('thong-bao');
+const thongBao = document.getElementById('form-message');
 
 // Bộ định dạng bản địa: trả về "Thứ Hai", "Thứ Ba"…, "Chủ Nhật"
 const dinhDangThu = new Intl.DateTimeFormat('vi-VN', { weekday: 'long' });
@@ -67,4 +67,4 @@ function loiChaoTheoGio(gio) {
 document.getElementById('loi-chao').textContent = loiChaoTheoGio(new Date().getHours());
 
 // Năm hiện tại ở chân trang
-document.getElementById('nam-hien-tai').textContent = new Date().getFullYear();
+document.getElementById('current-year').textContent = new Date().getFullYear();

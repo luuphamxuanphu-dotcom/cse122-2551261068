@@ -1,21 +1,21 @@
 /* Bài 12 - Ứng dụng In lịch tờ theo Ngày – Tháng – Năm */
 
 :root {
-    --mau-do: #C62828;
-    --mau-xanh: #1565C0;
-    --mau-nut: #546E7A;
-    --mau-nut-dam: #37474F;
-    --mau-chu: #222222;
-    --mau-chu-phu: #666666;
-    --nen-khung: rgba(255, 255, 255, 0.94);
-    --nen-to-lich: #FFFFFF;
-    --vien-to-lich: #CCCCCC;
-    --nen-o-nhap: #FFFFFF;
-    --vien-o-nhap: #BDBDBD;
-    --bong-khung: 0 4px 18px rgba(0, 0, 0, 0.12);
-    --font-lich: "Times New Roman", Times, serif;
-    --font-form: Arial, Helvetica, sans-serif;
-    --nen-trang: #F2F3F6 url("../images/Nen.gif") repeat;
+    --red: #C62828;
+    --blue: #1565C0;
+    --button-bg: #546E7A;
+    --button-hover-bg: #37474F;
+    --text-color: #222222;
+    --muted-color: #666666;
+    --frame-bg: rgba(255, 255, 255, 0.94);
+    --sheet-bg: #FFFFFF;
+    --sheet-border: #CCCCCC;
+    --nen-field: #FFFFFF;
+    --vien-field: #BDBDBD;
+    --frame-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+    --calendar-font: "Times New Roman", Times, serif;
+    --form-font: Arial, Helvetica, sans-serif;
+    --page-bg: #F2F3F6 url("../images/Nen.gif") repeat;
 }
 
 *,
@@ -28,9 +28,9 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 32px 16px;
-    background: var(--nen-trang);
-    color: var(--mau-chu);
-    font-family: var(--font-form);
+    background: var(--page-bg);
+    color: var(--text-color);
+    font-family: var(--form-font);
 }
 
 .visually-hidden {
@@ -50,50 +50,50 @@ body {
     max-width: 100%;
     margin: 0 auto;
     padding: 20px;
-    background: var(--nen-khung);
+    background: var(--frame-bg);
     border-radius: 10px;
-    box-shadow: var(--bong-khung);
+    box-shadow: var(--frame-shadow);
 }
 
 /* Tờ lịch bloc */
 .to-lich {
     padding: 10px 12px 12px;
-    background: var(--nen-to-lich);
-    border: 1px solid var(--vien-to-lich);
+    background: var(--sheet-bg);
+    border: 1px solid var(--sheet-border);
     border-radius: 8px;
-    font-family: var(--font-lich);
+    font-family: var(--calendar-font);
     text-align: center;
     line-height: 1.2;
 }
 
 .nam {
-    color: var(--mau-do);
+    color: var(--red);
     font-size: 14px;
 }
 
 .thang {
-    color: var(--mau-xanh);
+    color: var(--blue);
     font-size: 18px;
 }
 
 .ngay {
     margin: 4px 0 0;
-    color: var(--mau-do);
+    color: var(--red);
     font-size: 52px;
     font-weight: bold;
     line-height: 1;
 }
 
 .thu {
-    color: var(--mau-xanh);
+    color: var(--blue);
     font-size: 18px;
 }
 
 /* Dòng lời chào */
 .chao {
     margin: 16px 0;
-    color: var(--mau-do);
-    font-family: var(--font-lich);
+    color: var(--red);
+    font-family: var(--calendar-font);
     font-size: 17px;
     font-style: italic;
     text-align: center;
@@ -107,46 +107,46 @@ body {
     align-items: center;
     justify-content: center;
     padding: 10px 12px;
-    border: 2px solid var(--mau-xanh);
+    border: 2px solid var(--blue);
     border-radius: 8px;
 }
 
-.o-nhap {
+.field {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 2px;
 }
 
-.o-nhap label {
+.field label {
     font-size: 14px;
 }
 
-.o-nhap input {
+.field input {
     width: 62px;
     padding: 4px 2px;
-    background: var(--nen-o-nhap);
-    color: var(--mau-chu);
-    border: 1px solid var(--vien-o-nhap);
+    background: var(--nen-field);
+    color: var(--text-color);
+    border: 1px solid var(--vien-field);
     border-radius: 3px;
     font: inherit;
     font-size: 14px;
     text-align: center;
 }
 
-.o-nhap input:focus-visible {
-    outline: 2px solid var(--mau-xanh);
+.field input:focus-visible {
+    outline: 2px solid var(--blue);
     outline-offset: 1px;
 }
 
-.o-nhap input[aria-invalid="true"] {
-    border-color: var(--mau-do);
+.field input[aria-invalid="true"] {
+    border-color: var(--red);
 }
 
-.nut-in {
+.print-button {
     width: 46px;
     padding: 4px 8px;
-    background: var(--mau-nut);
+    background: var(--button-bg);
     color: #FFFFFF;
     border: 0;
     border-radius: 4px;
@@ -156,30 +156,30 @@ body {
     cursor: pointer;
 }
 
-.nut-in:hover {
-    background: var(--mau-nut-dam);
+.print-button:hover {
+    background: var(--button-hover-bg);
 }
 
-.nut-in:focus-visible {
-    outline: 2px solid var(--mau-xanh);
+.print-button:focus-visible {
+    outline: 2px solid var(--blue);
     outline-offset: 2px;
 }
 
-.thong-bao {
+.form-message {
     margin: 8px 0 0;
-    color: var(--mau-do);
+    color: var(--red);
     font-size: 13px;
     text-align: center;
 }
 
-.thong-bao:empty {
+.form-message:empty {
     margin: 0;
 }
 
 /* Chân trang */
 .page-footer {
     margin-top: 16px;
-    color: var(--mau-chu-phu);
+    color: var(--muted-color);
     font-size: 12px;
     text-align: center;
 }
@@ -207,18 +207,18 @@ body {
 /* Chế độ tối theo hệ điều hành (mặc định vẫn sáng như ảnh mục tiêu) */
 @media (prefers-color-scheme: dark) {
     :root {
-        --mau-do: #EF5350;
-        --mau-xanh: #64B5F6;
-        --mau-nut: #607D8B;
-        --mau-nut-dam: #78909C;
-        --mau-chu: #E8EAED;
-        --mau-chu-phu: #A0A4AA;
-        --nen-khung: rgba(32, 34, 38, 0.94);
-        --nen-to-lich: #1B1D21;
-        --vien-to-lich: #444A52;
-        --nen-o-nhap: #2A2D32;
-        --vien-o-nhap: #5A6068;
-        --bong-khung: 0 4px 18px rgba(0, 0, 0, 0.5);
-        --nen-trang: #121316;
+        --red: #EF5350;
+        --blue: #64B5F6;
+        --button-bg: #607D8B;
+        --button-hover-bg: #78909C;
+        --text-color: #E8EAED;
+        --muted-color: #A0A4AA;
+        --frame-bg: rgba(32, 34, 38, 0.94);
+        --sheet-bg: #1B1D21;
+        --sheet-border: #444A52;
+        --nen-field: #2A2D32;
+        --vien-field: #5A6068;
+        --frame-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+        --page-bg: #121316;
     }
 }
