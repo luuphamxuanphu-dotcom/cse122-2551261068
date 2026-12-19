@@ -53,3 +53,20 @@ function capNhat() {
 
 capNhat();
 setInterval(capNhat, 1000);
+
+// Lời chào theo giờ hệ thống: trước 12h sáng, 12h–17h chiều, từ 18h tối
+const loiChao = document.getElementById('loi-chao');
+
+function capNhatLoiChao() {
+    const gio = new Date().getHours();
+    let chao = 'Chào buổi tối';
+    if (gio < 12) chao = 'Chào buổi sáng';
+    else if (gio < 18) chao = 'Chào buổi chiều';
+    if (loiChao.textContent !== chao) loiChao.textContent = chao;
+}
+
+capNhatLoiChao();
+setInterval(capNhatLoiChao, 60 * 1000); // trang để mở qua trưa/chiều vẫn đổi lời chào
+
+// Năm hiện tại ở chân trang
+document.getElementById('nam-hien-tai').textContent = new Date().getFullYear();
