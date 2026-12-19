@@ -97,3 +97,93 @@ body {
     font-style: italic;
     text-align: center;
 }
+
+/* Biểu mẫu tra cứu */
+#form-lich {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 12px;
+    border: 2px solid var(--mau-xanh);
+    border-radius: 8px;
+}
+
+.o-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.o-nhap label {
+    font-size: 14px;
+}
+
+.o-nhap input {
+    width: 62px;
+    padding: 4px 2px;
+    background: var(--nen-o-nhap);
+    color: var(--mau-chu);
+    border: 1px solid var(--vien-o-nhap);
+    border-radius: 3px;
+    font: inherit;
+    font-size: 14px;
+    text-align: center;
+}
+
+.o-nhap input:focus-visible {
+    outline: 2px solid var(--mau-xanh);
+    outline-offset: 1px;
+}
+
+.o-nhap input[aria-invalid="true"] {
+    border-color: var(--mau-do);
+}
+
+.nut-in {
+    width: 54px;
+    padding: 4px 6px;
+    background: var(--mau-nut);
+    color: #FFFFFF;
+    border: 0;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.25;
+    cursor: pointer;
+}
+
+.nut-in:hover {
+    background: var(--mau-nut-dam);
+}
+
+.nut-in:focus-visible {
+    outline: 2px solid var(--mau-xanh);
+    outline-offset: 2px;
+}
+
+.thong-bao {
+    min-height: 1em;
+    margin: 8px 0 0;
+    color: var(--mau-do);
+    font-size: 13px;
+    text-align: center;
+}
+
+.thong-bao:empty {
+    margin: 0;
+}
+
+/* Chân trang */
+.page-footer {
+    margin-top: 16px;
+    color: var(--mau-chu-phu);
+    font-size: 12px;
+    text-align: center;
+}
+
+.page-footer p {
+    margin: 0;
+}
