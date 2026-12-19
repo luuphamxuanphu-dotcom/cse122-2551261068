@@ -40,7 +40,7 @@ body {
 .dia-danh {
     display: grid;
     grid-template-columns: var(--cot-anh) 1fr;
-    gap: 24px;
+    gap: 16px;
     align-items: start;
 }
 
@@ -55,7 +55,7 @@ body {
 
 /* ===== Tiêu đề vàng đồng có bóng đổ kép (nổi khối) ===== */
 .cot-chu h1 {
-    margin: 0 0 12px;
+    margin: 0 0 10px;
     color: var(--vang-dong);
     font-size: 28px;
     font-weight: 700;
@@ -68,7 +68,7 @@ body {
 
 /* ===== Khung nội dung viền nét đứt màu cam ===== */
 .khung-noi-dung {
-    padding: 14px 20px;
+    padding: 14px 20px 24px;
     border: 2px dashed var(--cam);
     border-radius: var(--bo-goc);
 }
