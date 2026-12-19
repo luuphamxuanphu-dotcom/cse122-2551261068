@@ -63,6 +63,27 @@ function veDanhSach() {
     capNhatDem();
 }
 
+// Thêm việc mới khi gửi form (bấm nút Thêm hoặc nhấn Enter)
+form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const ten = oNhap.value.trim();
+    if (ten === '') {
+        thongBao.textContent = 'Vui lòng nhập tên công việc.';
+        oNhap.setAttribute('aria-invalid', 'true');
+        oNhap.focus();
+        return;
+    }
+    thongBao.textContent = '';
+    oNhap.removeAttribute('aria-invalid');
+
+    const idMoi = congViec.reduce((lon, v) => Math.max(lon, v.id), 0) + 1;
+    congViec.push({ id: idMoi, ten, xong: false });
+    veDanhSach();
+
+    oNhap.value = ''; // xóa trắng ô nhập
+    oNhap.focus();
+});
+
 veDanhSach();
 
 // Năm hiện tại ở chân trang
