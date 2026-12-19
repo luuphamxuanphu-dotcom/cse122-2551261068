@@ -87,3 +87,36 @@ body {
     color: var(--do-dia-danh);
     font-weight: 700;
 }
+
+/* ===== Chân trang ===== */
+.chan-trang {
+    max-width: var(--khung-toi-da);
+    margin: 24px auto 0;
+    color: var(--chu-mo);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.chan-trang p {
+    margin: 0;
+}
+
+/* ===== Màn hình nhỏ: ảnh lên trên, chữ xuống dưới (1 cột) ===== */
+@media (max-width: 600px) {
+    .dia-danh {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== Chế độ tối: chỉ ghi đè biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen: #1a1a1a;
+        --chu: #e8e6e3;
+        --chu-mo: #a8a29a;
+        --vang-dong: #e0b93d;
+        --vang-bong: #5a4508;
+        --cam: #ff9a2e;
+        --do-dia-danh: #ff6b6b;
+    }
+}
