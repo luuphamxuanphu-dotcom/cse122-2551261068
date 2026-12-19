@@ -41,3 +41,34 @@ body {
     max-width: 100%;
     margin: 0 auto;
 }
+
+/* Khung đồng hồ nền đen */
+.dong-ho {
+    padding: 28px 24px;
+    background: var(--nen-dong-ho);
+    border-radius: 12px;
+}
+
+.mat-so {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    align-items: center;
+    justify-content: center;
+}
+
+.mat-so img {
+    display: block;
+    width: 40px;
+    height: 70px;
+}
+
+.mat-so .hai-cham {
+    width: 16px;
+    margin: 0 4px;
+}
+
+/* Nhấp nháy dấu hai chấm: JS bật/tắt lớp .tat mỗi giây */
+.mat-so.tat .hai-cham {
+    visibility: hidden;
+}
