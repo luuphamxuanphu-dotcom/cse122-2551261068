@@ -1,2 +1,55 @@
 // Bài 13 - Đồng hồ số điện tử thời gian thực (setInterval)
 'use strict';
+
+const matSo = document.getElementById('mat-so');
+
+// Mỗi cặp ảnh: [ảnh hàng chục, ảnh hàng đơn vị]
+const cacCap = {
+    gio: [document.getElementById('gio-chuc'), document.getElementById('gio-dv')],
+    phut: [document.getElementById('phut-chuc'), document.getElementById('phut-dv')],
+    giay: [document.getElementById('giay-chuc'), document.getElementById('giay-dv')],
+};
+
+// Đổi một chữ số (0–9) thành tên tệp ảnh 00.gif … 09.gif
+function tenAnh(chuSo) {
+    return 'images/0' + chuSo + '.gif';
+}
+
+// Gán ảnh cho một chữ số; chỉ đổi src khi chữ số thật sự thay đổi
+function datChuSo(img, chuSo) {
+    if (img.dataset.so === String(chuSo)) return;
+    img.dataset.so = chuSo;
+    img.src = tenAnh(chuSo);
+    img.alt = String(chuSo);
+}
+
+// Tách số có 2 chữ số thành hàng chục và hàng đơn vị
+function hienThiSo(cap, n) {
+    datChuSo(cap[0], Math.floor(n / 10));
+    datChuSo(cap[1], n % 10);
+}
+
+function hai(n) {
+    return String(n).padStart(2, '0');
+}
+
+function capNhat() {
+    const bayGio = new Date();
+    const gio = bayGio.getHours();
+    const phut = bayGio.getMinutes();
+    const giay = bayGio.getSeconds();
+
+    hienThiSo(cacCap.gio, gio);
+    hienThiSo(cacCap.phut, phut);
+    hienThiSo(cacCap.giay, giay);
+
+    const chuoi = hai(gio) + ':' + hai(phut) + ':' + hai(giay);
+    matSo.setAttribute('datetime', chuoi);
+    matSo.setAttribute('aria-label', 'Bây giờ là ' + chuoi);
+
+    // Dấu hai chấm nhấp nháy: giây chẵn hiện, giây lẻ ẩn
+    matSo.classList.toggle('tat', giay % 2 === 1);
+}
+
+capNhat();
+setInterval(capNhat, 1000);
