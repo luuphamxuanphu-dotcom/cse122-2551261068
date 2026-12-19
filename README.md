@@ -23,6 +23,13 @@ Repository bài tập HTML5/CSS3 của học phần CSE122.
 | 15 | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | [ex15](ex15/) |
 | 16 | Ứng dụng Quản lý danh sách việc cần làm (To-do List) | [ex16](ex16/) |
 | 17 | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | [ex17](ex17/) |
+| 18 | Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột | [ex18](ex18/) |
+| 19 | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" | [ex19](ex19/) |
+| 20 | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | [ex20](ex20/) |
+| 21 | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | [ex21](ex21/) |
+| 22 | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [ex22](ex22/) |
+| 23 | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [ex23](ex23/) |
+| 24 | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [ex24](ex24/) |
 | 25 | Trang du lịch với Navbar & Grid (Bootstrap 6) | [ex25](ex25/) |
 | 26 | Form đăng ký CLB Lập trình Web với Bootstrap | [ex26](ex26/) |
 | 27 | Trang sản phẩm du lịch với Card, Modal & Accordion | [ex27](ex27/) |
