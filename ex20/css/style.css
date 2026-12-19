@@ -83,3 +83,38 @@ body {
     background-clip: text;
     -webkit-text-fill-color: transparent;
 }
+
+/* ===== 2. Thanh điều khiển 13 nút ===== */
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.nut {
+    padding: 8px 16px;
+    border: 1px solid var(--vien-nut);
+    border-radius: 6px;
+    background-color: var(--nen-nut);
+    color: var(--chu);
+    font-size: 16px;
+    line-height: 1.25;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.nut:hover {
+    border-color: var(--xanh-chon);
+}
+
+/* Radio thật được ẩn đi; cả nhãn là vùng bấm */
+.nut input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
