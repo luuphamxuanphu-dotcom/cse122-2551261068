@@ -243,3 +243,42 @@ li.done .ten-viec {
 .site-footer p {
     margin: 0;
 }
+
+/* Điện thoại: thu khoảng cách, nút Thêm vẫn cùng hàng với ô nhập */
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .app-header,
+    .thanh-nhap,
+    .chan-trang {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .todo-list {
+        padding: 4px 16px;
+    }
+
+    .add-button {
+        padding: 11px 14px;
+    }
+}
+
+/* Chế độ tối theo hệ điều hành (mặc định vẫn sáng như ảnh mục tiêu) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0F0D17;
+        --app-bg: #1B1826;
+        --app-shadow: 0 14px 34px rgba(0, 0, 0, 0.6);
+        --text: #ECEAF4;
+        --muted: #A7A3B8;
+        --done-text: #6E6A80;
+        --line: #2E2840;
+        --input-border: #43395F;
+        --delete-bg: #3B1E24;
+        --delete-text: #FCA5A5;
+        --error: #FCA5A5;
+    }
+}
