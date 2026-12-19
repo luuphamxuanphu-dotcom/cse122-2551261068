@@ -6,10 +6,29 @@
     --do-dia-danh: #C62828;  /* tô nổi bật từ khóa địa danh (đo từ ảnh mục tiêu) */
     --nen: #ffffff;          /* nền trang */
     --chu: #222222;          /* màu chữ nội dung */
+    --chu-mo: #6b6b6b;       /* chữ chân trang */
+    --khung-toi-da: 900px;   /* bề rộng tối đa của trang */
 }
 
 *,
 *::before,
 *::after {
     box-sizing: border-box;
+}
+
+/* ===== Toàn trang ===== */
+body {
+    margin: 0;
+    padding: 30px 16px 16px;
+    background-color: var(--nen);
+    color: var(--chu);
+    /* Georgia trên Windows thiếu chữ tiếng Việt dựng sẵn nên đặt sau cùng */
+    font-family: "Noto Serif", Cambria, "Times New Roman", Georgia, serif;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.trang {
+    max-width: var(--khung-toi-da);
+    margin: 0 auto;
 }
