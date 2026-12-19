@@ -11,12 +11,38 @@
     <main class="page">
         <h1 class="visually-hidden">Máy tính bỏ túi đơn giản</h1>
 
-        <div class="may-tinh" role="application" aria-label="Máy tính bỏ túi">
+        <section class="may-tinh" aria-label="Máy tính bỏ túi">
             <output class="man-hinh" id="display" aria-live="polite">
                 <span class="phep-tinh" id="expression"></span>
                 <span class="ket-qua" id="result">0</span>
             </output>
-        </div>
+
+            <div class="keypad" id="keypad">
+                <button type="button" class="key key-clear" data-key="C" aria-label="Xóa tất cả">C</button>
+                <button type="button" class="key key-operator" data-key="()" aria-label="Mở hoặc đóng ngoặc">( )</button>
+                <button type="button" class="key key-operator" data-key="%" aria-label="Phần trăm">%</button>
+                <button type="button" class="key key-operator" data-key="/" aria-label="Chia">÷</button>
+
+                <button type="button" class="key key-number" data-key="7">7</button>
+                <button type="button" class="key key-number" data-key="8">8</button>
+                <button type="button" class="key key-number" data-key="9">9</button>
+                <button type="button" class="key key-operator" data-key="*" aria-label="Nhân">×</button>
+
+                <button type="button" class="key key-number" data-key="4">4</button>
+                <button type="button" class="key key-number" data-key="5">5</button>
+                <button type="button" class="key key-number" data-key="6">6</button>
+                <button type="button" class="key key-operator" data-key="-" aria-label="Trừ">—</button>
+
+                <button type="button" class="key key-number" data-key="1">1</button>
+                <button type="button" class="key key-number" data-key="2">2</button>
+                <button type="button" class="key key-number" data-key="3">3</button>
+                <button type="button" class="key key-operator" data-key="+" aria-label="Cộng">+</button>
+
+                <button type="button" class="key key-number key-zero" data-key="0">0</button>
+                <button type="button" class="key key-number" data-key="." aria-label="Dấu thập phân">.</button>
+                <button type="button" class="key key-equals" data-key="=" aria-label="Bằng">=</button>
+            </div>
+        </section>
     </main>
     <script src="js/script.js"></script>
 </body>
