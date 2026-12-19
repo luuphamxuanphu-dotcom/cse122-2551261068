@@ -1,0 +1,7 @@
+/* Bài 24 - Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
