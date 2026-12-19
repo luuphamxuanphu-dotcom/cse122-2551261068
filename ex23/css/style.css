@@ -91,6 +91,28 @@ body {
     transform: scale(1.12);
 }
 
+/* Dùng phím Tab tới ô cũng thấy ảnh phóng to như khi rê chuột */
+.o-anh:focus-visible img {
+    transform: scale(1.12);
+}
+
+.o-anh:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+/* Người dùng bật "giảm chuyển động": ảnh không phóng to */
+@media (prefers-reduced-motion: reduce) {
+    .o-anh img {
+        transition: none;
+    }
+
+    .o-anh:hover img,
+    .o-anh:focus-visible img {
+        transform: none;
+    }
+}
+
 /* ===== Chân trang ===== */
 .chan-trang {
     padding: 24px 16px;
