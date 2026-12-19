@@ -17,6 +17,7 @@
     --input-bg: #FFFFFF;
     --input-border: #D1D5DB;
     --white: #FFFFFF;
+    --focus-ring: rgba(194, 65, 12, 0.25);
 }
 
 *,
@@ -83,7 +84,7 @@ body {
 }
 
 .field input:focus-visible {
-    outline: 3px solid rgba(194, 65, 12, 0.25);
+    outline: 3px solid var(--focus-ring);
     outline-offset: 1px;
 }
 
@@ -116,7 +117,7 @@ input.ok {
     width: 100%;
     margin-top: 6px;
     padding: 12px;
-    background: #c2410c;
+    background: var(--accent);
     color: var(--white);
     border: 0;
     border-radius: 8px;
