@@ -1,2 +1,69 @@
 // Bài 16 - Ứng dụng Quản lý danh sách việc cần làm (To-do List)
 'use strict';
+
+const form = document.getElementById('todo-form');
+const oNhap = document.getElementById('todo-input');
+const thongBao = document.getElementById('form-message');
+const danhSach = document.getElementById('todo-list');
+const oDem = document.getElementById('todo-count');
+
+// Dữ liệu: mảng đối tượng { id, ten, xong }
+let congViec = [
+    { id: 1, ten: 'Đọc chương HTML5 cơ bản', xong: true },
+    { id: 2, ten: 'Làm bài tập CSS Grid', xong: false },
+    { id: 3, ten: 'Quay video OBS nộp bài', xong: false },
+];
+
+// Tạo một dòng <li> cho một công việc
+function taoDong(viec) {
+    const li = document.createElement('li');
+    li.dataset.id = viec.id;
+    li.classList.toggle('done', viec.xong);
+
+    // <label> bao cả ô kiểm và tên việc: bấm vào chữ cũng đổi trạng thái
+    const nhan = document.createElement('label');
+    nhan.className = 'todo-item';
+
+    const oKiem = document.createElement('input');
+    oKiem.type = 'checkbox';
+    oKiem.className = 'o-kiem';
+    oKiem.checked = viec.xong;
+
+    const ten = document.createElement('span');
+    ten.className = 'ten-viec';
+    ten.textContent = viec.ten;
+
+    const nutXoa = document.createElement('button');
+    nutXoa.type = 'button';
+    nutXoa.className = 'nut-xoa';
+    nutXoa.textContent = 'Xoá';
+    nutXoa.setAttribute('aria-label', 'Xoá việc: ' + viec.ten);
+
+    nhan.append(oKiem, ten);
+    li.append(nhan, nutXoa);
+    return li;
+}
+
+// Đếm số việc chưa hoàn thành bằng filter()
+function capNhatDem() {
+    const conLai = congViec.filter((v) => !v.xong).length;
+    oDem.textContent = 'Còn ' + conLai + ' việc chưa hoàn thành';
+}
+
+// Vẽ lại toàn bộ danh sách từ mảng dữ liệu
+function veDanhSach() {
+    if (congViec.length === 0) {
+        const trong = document.createElement('li');
+        trong.className = 'empty-message';
+        trong.textContent = 'Chưa có việc nào. Hãy thêm việc mới ở trên.';
+        danhSach.replaceChildren(trong);
+    } else {
+        danhSach.replaceChildren(...congViec.map(taoDong));
+    }
+    capNhatDem();
+}
+
+veDanhSach();
+
+// Năm hiện tại ở chân trang
+document.getElementById('current-year').textContent = new Date().getFullYear();
