@@ -1,0 +1,14 @@
+/* Bài 14 - Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam" */
+
+:root {
+    --green: #2E7D32;
+    --yellow: #FFEB3B;
+    --dark-green: #1b5e20;
+    --line: #e0e6df;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
