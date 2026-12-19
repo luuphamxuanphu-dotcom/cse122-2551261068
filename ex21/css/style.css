@@ -53,3 +53,25 @@ body {
 .qc {
     grid-area: qc;
 }
+
+/* ===== Vùng 1: banner nền đỏ + ảnh nền ===== */
+.banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 74px;
+    padding: 0 20px;
+    background: var(--do) url("../images/Nen_banner.jpg") center / cover no-repeat;
+    color: #ffffff;
+}
+
+.logo {
+    height: 50px;
+}
+
+.ten-he-thong {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.35);
+}
