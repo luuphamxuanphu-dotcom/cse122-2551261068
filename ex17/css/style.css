@@ -1,0 +1,12 @@
+/* Bài 17 - Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) */
+
+:root {
+    --error: #dc2626;
+    --ok: #16a34a;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
