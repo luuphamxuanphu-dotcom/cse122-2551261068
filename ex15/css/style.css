@@ -1,0 +1,11 @@
+/* Bài 15 - Ứng dụng Máy tính bỏ túi đơn giản (Calculator) */
+
+:root {
+    --body-bg: #111827;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
