@@ -23,3 +23,36 @@ body.toi {
     --vien: #334155;
     --nhan: #60a5fa;
 }
+
+/* ===== Toàn trang: nền, chữ chuyển màu mượt ===== */
+body {
+    margin: 0;
+    padding: 0 16px 16px;
+    background-color: var(--nen);
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 1.05em;
+}
+
+/* ===== Thanh đầu trang: tiêu đề trái, nút gạt phải ===== */
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-top: 28px;
+    margin-bottom: 21px;
+}
+
+.thanh-dau h1 {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.2;
+}
