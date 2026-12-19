@@ -72,3 +72,33 @@ body {
 .mat-so.tat .hai-cham {
     visibility: hidden;
 }
+
+/* Vùng lời chào */
+.vung-chao {
+    padding: 40px 36px;
+    background: var(--nen-vung-chao);
+}
+
+.loi-chao {
+    margin: 0;
+    padding: 14px 16px 18px;
+    background: var(--nen-the-chao);
+    border-radius: 14px;
+    color: var(--mau-chao);
+    font-family: var(--font-chao);
+    font-size: 56px;
+    line-height: 1.15;
+    text-align: center;
+}
+
+/* Chân trang */
+.page-footer {
+    margin-top: 16px;
+    color: var(--mau-chu-phu);
+    font-size: 12px;
+    text-align: center;
+}
+
+.page-footer p {
+    margin: 0;
+}
