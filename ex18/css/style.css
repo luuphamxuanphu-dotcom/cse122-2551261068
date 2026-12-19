@@ -70,3 +70,13 @@ h1 span {
     height: auto;
     border-radius: var(--bo-goc-anh);
 }
+
+/* ===== Chữ cái đầu rơi (drop cap): chỉ đoạn văn đầu tiên ===== */
+.cot-bai p:first-of-type::first-letter {
+    float: left;
+    margin: 6px 8px 0 0;
+    color: var(--cam-dam);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 0.8;
+}
