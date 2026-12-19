@@ -158,3 +158,20 @@ body {
 .phong-thi-nghiem:has(#hu-flipv:checked) .anh {
     transform: scaleY(-1);
 }
+
+/* Nhóm phát sáng và đổ bóng (drop-shadow bám theo đường viền ảnh) */
+.phong-thi-nghiem:has(#hu-glow:checked) .anh {
+    filter: drop-shadow(0 0 6px #ffd54f) drop-shadow(0 0 14px #ffb300);
+}
+
+.phong-thi-nghiem:has(#hu-shadow:checked) .anh {
+    filter: drop-shadow(4px 4px 4px rgba(0, 0, 0, 0.7));
+}
+
+.phong-thi-nghiem:has(#hu-bold-shadow:checked) .anh {
+    filter: drop-shadow(6px 6px 0 #000000);
+}
+
+.phong-thi-nghiem:has(#hu-drop-shadow:checked) .anh {
+    filter: drop-shadow(12px 12px 6px rgba(0, 0, 0, 0.85));
+}
