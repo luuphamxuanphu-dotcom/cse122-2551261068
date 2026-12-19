@@ -113,3 +113,38 @@ body {
 .site-footer p {
     margin: 0;
 }
+
+/* Máy tính bảng: 2 cột; điện thoại: 1 cột (ảnh vẫn cao 150px như đề) */
+@media (max-width: 768px) {
+    .luoi-ky-quan {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .luoi-ky-quan {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    .dan-nhap {
+        padding: 12px 16px;
+    }
+}
+
+/* Chế độ tối theo hệ điều hành (mặc định vẫn sáng như ảnh mục tiêu) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --dark-green: #A5D6A7;
+        --line: #33403A;
+        --page-bg: #121513;
+        --card-bg: #1C211E;
+        --text: #E6E9E7;
+        --muted: #B0B8B3;
+        --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    }
+
+    .card-title {
+        color: #81C784;
+    }
+}
