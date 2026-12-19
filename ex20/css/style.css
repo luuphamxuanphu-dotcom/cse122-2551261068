@@ -69,12 +69,14 @@ body {
     display: block;
     max-width: 100%;
     height: auto;
+    margin: 0 auto;
+    text-align: left;
 }
 
 /* Chữ nghệ thuật vàng ánh kim: nền chuyển sắc cắt theo hình chữ */
 .chu-nghe-thuat {
     display: inline-block;
-    margin-top: 12px;
+    margin-top: 16px;
     font-size: 28px;
     font-style: italic;
     line-height: 1.2;
