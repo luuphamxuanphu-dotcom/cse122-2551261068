@@ -101,7 +101,7 @@ body.toi .cham-tron {
 /* ===== 3 thẻ giải thích ===== */
 .the {
     margin-bottom: 14px;
-    padding: 16px 20px;
+    padding: 18px 20px;
     border: 1px solid var(--vien);
     border-radius: 8px;
     background-color: var(--the);
@@ -122,7 +122,7 @@ body.toi .cham-tron {
 
 /* ===== Ghi chú chế độ hiện tại và chân trang ===== */
 .ghi-chu {
-    margin: 18px 0 0;
+    margin: 14px 0 0;
     font-size: 12px;
     opacity: 0.8;
 }
