@@ -19,6 +19,7 @@ Repository bài tập HTML5/CSS3 của học phần CSE122.
 | 11 | Thư viện ảnh danh thắng Việt Nam (figure / figcaption) | [ex11](ex11/) |
 | 12 | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm (JavaScript Date) | [ex12](ex12/) |
 | 13 | Đồng hồ số điện tử thời gian thực (setInterval) | [ex13](ex13/) |
+| 14 | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” (kết xuất từ mảng JS) | [ex14](ex14/) |
 | 25 | Trang du lịch với Navbar & Grid (Bootstrap 6) | [ex25](ex25/) |
 | 26 | Form đăng ký CLB Lập trình Web với Bootstrap | [ex26](ex26/) |
 | 27 | Trang sản phẩm du lịch với Card, Modal & Accordion | [ex27](ex27/) |
