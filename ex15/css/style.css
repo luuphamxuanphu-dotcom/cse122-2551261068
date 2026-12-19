@@ -150,3 +150,34 @@ body {
 .site-footer p {
     margin: 0;
 }
+
+/* Màn hình rất hẹp: giữ vỏ 320px khi đủ chỗ, chỉ thu khoảng cách */
+@media (max-width: 360px) {
+    .may-tinh {
+        padding: 14px;
+    }
+
+    .keypad {
+        grid-auto-rows: 50px;
+        gap: 8px;
+    }
+}
+
+/* Chế độ tối theo hệ điều hành: chỉ đổi nền trang, máy tính vốn đã tối */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #030712;
+        --muted: #9CA3AF;
+        --case-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+    }
+
+    .may-tinh {
+        outline: 1px solid #1F2937;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .key {
+        transition: none;
+    }
+}
