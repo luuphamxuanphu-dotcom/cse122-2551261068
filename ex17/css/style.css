@@ -2,11 +2,57 @@
 
 :root {
     --error: #dc2626;
+    --error-bg: #fef2f2;
     --ok: #16a34a;
+    --ok-bg: #ffffff;
+    --page-bg: #fff7ed;
+    --card-bg: #FFFFFF;
+    --card-border: #fed7aa;
+    --card-shadow: 0 10px 30px rgba(194, 65, 12, 0.08);
+    --accent: #c2410c;
+    --accent-dark: #9a3412;
+    --text: #1F2937;
+    --label: #374151;
+    --muted: #6B7280;
+    --input-bg: #FFFFFF;
+    --input-border: #D1D5DB;
+    --white: #FFFFFF;
 }
 
 *,
 *::before,
 *::after {
     box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--page-bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Khung biểu mẫu */
+.the-dk {
+    width: 560px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 24px 26px 26px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.form-header h1 {
+    margin: 0 0 4px;
+    color: var(--accent);
+    font-size: 24px;
+}
+
+.form-header p {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 14px;
 }
