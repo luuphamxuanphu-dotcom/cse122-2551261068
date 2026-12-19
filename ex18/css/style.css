@@ -124,3 +124,26 @@ h1 span {
 .chan-trang p {
     margin: 0;
 }
+
+/* ===== Màn hình nhỏ (điện thoại): 1 cột, danh sách 1 cột ===== */
+@media (max-width: 600px) {
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    .hop-phu ul {
+        columns: 1;
+    }
+}
+
+/* ===== Chế độ tối: chỉ đổi biến màu, bố cục giữ nguyên ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #1c1b19;
+        --chu: #ece8e1;
+        --chu-mo: #a8a29a;
+        --cam-dam: #ff8a3d;
+        --xanh-la: #66bb6a;
+        --xanh-nhat: #1f2b20;
+    }
+}
