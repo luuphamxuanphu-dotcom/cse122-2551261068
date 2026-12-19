@@ -1,0 +1,12 @@
+/* Bài 12 - Ứng dụng In lịch tờ theo Ngày – Tháng – Năm */
+
+:root {
+    --mau-do: #C62828;
+    --mau-xanh: #1565C0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
