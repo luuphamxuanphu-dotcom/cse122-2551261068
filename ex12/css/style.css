@@ -53,3 +53,47 @@ body {
     border-radius: 10px;
     box-shadow: var(--bong-khung);
 }
+
+/* Tờ lịch bloc */
+.to-lich {
+    padding: 18px 12px 20px;
+    background: var(--nen-to-lich);
+    border: 1px solid var(--vien-to-lich);
+    border-radius: 8px;
+    font-family: var(--font-lich);
+    text-align: center;
+    line-height: 1.2;
+}
+
+.nam {
+    color: var(--mau-do);
+    font-size: 14px;
+}
+
+.thang {
+    color: var(--mau-xanh);
+    font-size: 18px;
+}
+
+.ngay {
+    margin: 8px 0 2px;
+    color: var(--mau-do);
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.thu {
+    color: var(--mau-xanh);
+    font-size: 18px;
+}
+
+/* Dòng lời chào */
+.chao {
+    margin: 16px 0;
+    color: var(--mau-do);
+    font-family: var(--font-lich);
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+}
