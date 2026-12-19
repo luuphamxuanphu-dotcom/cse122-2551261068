@@ -86,5 +86,24 @@ form.addEventListener('submit', (event) => {
 
 veDanhSach();
 
+// Đánh dấu hoàn thành và xoá: một bộ lắng nghe trên <ul> (ủy quyền sự kiện)
+danhSach.addEventListener('change', (event) => {
+    if (!event.target.matches('.o-kiem')) return;
+    const li = event.target.closest('li');
+    const viec = congViec.find((v) => v.id === Number(li.dataset.id));
+    viec.xong = event.target.checked;
+    li.classList.toggle('done', viec.xong); // chỉ đổi lớp, không vẽ lại để giữ focus
+    capNhatDem();
+});
+
+danhSach.addEventListener('click', (event) => {
+    const nut = event.target.closest('.nut-xoa');
+    if (!nut) return;
+    const id = Number(nut.closest('li').dataset.id);
+    congViec = congViec.filter((v) => v.id !== id);
+    veDanhSach();
+    oNhap.focus(); // nút vừa bấm đã biến mất, đưa focus về ô nhập
+});
+
 // Năm hiện tại ở chân trang
 document.getElementById('current-year').textContent = new Date().getFullYear();
