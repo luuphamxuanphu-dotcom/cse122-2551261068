@@ -13,6 +13,7 @@
     --equals-bg: #16a34a;
     --key-text: #FFFFFF;
     --focus-ring: #FACC15;
+    --case-outline: transparent;
     --mono: "Consolas", "Courier New", monospace;
 }
 
@@ -54,6 +55,7 @@ body {
     background: var(--case-bg);
     border-radius: 16px;
     box-shadow: var(--case-shadow);
+    outline: 1px solid var(--case-outline);
 }
 
 /* Màn hình hiển thị 2 dòng */
@@ -169,10 +171,7 @@ body {
         --page-bg: #030712;
         --muted: #9CA3AF;
         --case-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
-    }
-
-    .may-tinh {
-        outline: 1px solid #1F2937;
+        --case-outline: #1F2937;
     }
 }
 
