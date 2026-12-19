@@ -144,7 +144,7 @@ body {
 }
 
 .nut-in {
-    width: 54px;
+    width: 50px;
     padding: 4px 6px;
     background: var(--mau-nut);
     color: #FFFFFF;
@@ -166,7 +166,6 @@ body {
 }
 
 .thong-bao {
-    min-height: 1em;
     margin: 8px 0 0;
     color: var(--mau-do);
     font-size: 13px;
