@@ -5,3 +5,53 @@
 *::after {
     box-sizing: border-box;
 }
+
+:root {
+    --nen-tren: #eef2ff;
+    --nen-duoi: #f8fafc;
+    --the: #ffffff;
+    --vien: #e2e8f0;
+    --cham: #4f46e5;
+    --chu-dam: #1e293b;
+    --chu-ten: #334155;
+    --chu-than: #475569;
+    --chu-phu: #64748b;
+    --nhan-nen: #eef2ff;
+    --nhan-chu: #4338ca;
+    --nut-nen: #f1f5f9;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, var(--nen-tren), var(--nen-duoi));
+    color: var(--chu-than);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.trang {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ===== Đầu trang ===== */
+.dau-trang {
+    padding-top: 30px;
+    margin-bottom: 26px;
+    text-align: center;
+}
+
+.dau-trang h1 {
+    margin: 0 0 4px;
+    color: var(--chu-dam);
+    font-size: 26px;
+    line-height: 1.25;
+}
+
+.mo-ta {
+    margin: 0;
+    color: var(--chu-phu);
+    font-size: 13px;
+}
