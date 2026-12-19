@@ -1,0 +1,7 @@
+/* Bài 23 - Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
