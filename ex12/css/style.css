@@ -144,8 +144,8 @@ body {
 }
 
 .nut-in {
-    width: 50px;
-    padding: 4px 6px;
+    width: 46px;
+    padding: 4px 8px;
     background: var(--mau-nut);
     color: #FFFFFF;
     border: 0;
