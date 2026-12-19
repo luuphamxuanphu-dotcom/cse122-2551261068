@@ -118,3 +118,16 @@ body {
     opacity: 0;
     pointer-events: none;
 }
+
+/* Nút đang chọn sáng màu xanh #0d6efd */
+.nut:has(input:checked) {
+    border-color: var(--xanh-chon);
+    background-color: var(--xanh-chon);
+    color: #ffffff;
+}
+
+/* Viền focus rõ khi dùng bàn phím (radio ẩn nên vẽ lên nhãn) */
+.nut:has(input:focus-visible) {
+    outline: 3px solid var(--chu);
+    outline-offset: 2px;
+}
