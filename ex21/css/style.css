@@ -107,3 +107,42 @@ body {
     outline: 2px solid #ffffff;
     outline-offset: -2px;
 }
+
+/* ===== Vùng 3: nội dung chính ===== */
+.noi-dung {
+    padding: 22px;
+}
+
+.noi-dung h1 {
+    margin: 0 0 16px;
+    color: var(--do);
+    font-size: 1.5em;
+    line-height: 1.2;
+}
+
+/* Dải chủ đề: 3 mục trên một hàng, giữ dấu chấm tròn */
+.chu-de {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin: 0 0 16px;
+    padding: 12px 20px;
+    border-radius: 6px;
+    background-color: var(--vang-nhat);
+    list-style: disc inside;
+}
+
+/* Khung đề bài mẫu */
+.khung-bai {
+    padding: 0 18px;
+    border: 1px solid var(--vien-nhat);
+    border-radius: 6px;
+}
+
+.khung-bai p {
+    margin: 16px 0;
+}
+
+.giua {
+    text-align: center;
+}
