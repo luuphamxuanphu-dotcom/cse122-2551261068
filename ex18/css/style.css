@@ -9,6 +9,7 @@
     --khung-toi-da: 900px;   /* bề rộng tối đa của khung nội dung */
     --khoang-cot: 24px;      /* khoảng cách 2 cột bài báo (đề) */
     --bo-goc-anh: 8px;       /* bo góc ảnh (đề) */
+    --chu-mo: #6b6b6b;       /* chữ chân trang */
 }
 
 *,
@@ -109,4 +110,17 @@ h1 span {
 .hop-phu li {
     margin-bottom: 3px;
     break-inside: avoid;
+}
+
+/* ===== Chân trang ===== */
+.chan-trang {
+    max-width: var(--khung-toi-da);
+    margin: 24px auto 0;
+    color: var(--chu-mo);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.chan-trang p {
+    margin: 0;
 }
