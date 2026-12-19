@@ -21,6 +21,7 @@ Repository bài tập HTML5/CSS3 của học phần CSE122.
 | 13 | Đồng hồ số điện tử thời gian thực (setInterval) | [ex13](ex13/) |
 | 14 | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” (kết xuất từ mảng JS) | [ex14](ex14/) |
 | 15 | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | [ex15](ex15/) |
+| 16 | Ứng dụng Quản lý danh sách việc cần làm (To-do List) | [ex16](ex16/) |
 | 25 | Trang du lịch với Navbar & Grid (Bootstrap 6) | [ex25](ex25/) |
 | 26 | Form đăng ký CLB Lập trình Web với Bootstrap | [ex26](ex26/) |
 | 27 | Trang sản phẩm du lịch với Card, Modal & Accordion | [ex27](ex27/) |
