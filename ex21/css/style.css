@@ -1,0 +1,17 @@
+/* Bài 21 - Bố cục cổng thông tin 4 vùng với CSS Grid Areas */
+
+:root {
+    --do: #C62828;           /* banner và đầu dải chuyển sắc menu (đề) */
+    --do-dam: #8E0000;       /* cuối dải chuyển sắc menu (đề) */
+    --vang-nhat: #FFE082;    /* dải chủ đề bài tập (đo từ ảnh mục tiêu) */
+    --vien-nhat: #e5e7eb;    /* viền khung nội dung, ảnh quảng cáo */
+    --chu: #111111;
+    --cot-menu: 200px;       /* bề rộng vùng menu (đề) */
+    --cot-qc: 160px;         /* bề rộng vùng quảng cáo (đo từ ảnh mục tiêu) */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
