@@ -133,3 +133,113 @@ body {
 .form-message:not(:empty) {
     padding: 8px 24px 0;
 }
+
+/* Danh sách công việc */
+.todo-list {
+    margin: 0;
+    padding: 8px 24px;
+    list-style: none;
+}
+
+.todo-list li {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px dashed var(--line);
+}
+
+.todo-item {
+    display: flex;
+    flex: 1;
+    gap: 12px;
+    align-items: center;
+    min-width: 0;
+    cursor: pointer;
+}
+
+/* Ô đánh dấu vuông bo góc: checkbox thật, vẽ lại giao diện */
+.o-kiem {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    appearance: none;
+    background: var(--app-bg);
+    border: 1.5px solid var(--checkbox-border);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.o-kiem:focus-visible {
+    outline: 2px solid var(--purple);
+    outline-offset: 2px;
+}
+
+.ten-viec {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+li.done .o-kiem {
+    background: var(--purple);
+    border-color: var(--purple);
+}
+
+li.done .ten-viec {
+    color: var(--done-text);
+    text-decoration: line-through;
+}
+
+/* Nút Xoá */
+.nut-xoa {
+    flex: none;
+    padding: 5px 12px;
+    background: var(--delete-bg);
+    color: var(--delete-text);
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.nut-xoa:hover {
+    filter: brightness(0.96);
+}
+
+.nut-xoa:focus-visible {
+    outline: 2px solid var(--delete-text);
+    outline-offset: 2px;
+}
+
+.empty-message {
+    justify-content: center;
+    color: var(--muted);
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* Chân danh sách */
+.chan-trang {
+    padding: 14px 24px 18px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.chan-trang p {
+    margin: 0;
+}
+
+/* Chân trang web */
+.site-footer {
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
