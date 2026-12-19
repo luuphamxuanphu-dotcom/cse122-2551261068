@@ -7,6 +7,7 @@
     --vien-nhat: #e5e7eb;    /* viền khung nội dung, ảnh quảng cáo */
     --chu: #111111;
     --nen: #ffffff;          /* nền vùng nội dung và quảng cáo */
+    --chu-mo: #6b6b6b;       /* chữ chân trang */
     --cot-menu: 200px;       /* bề rộng vùng menu (đề) */
     --cot-qc: 160px;         /* bề rộng vùng quảng cáo (đo từ ảnh mục tiêu) */
 }
@@ -166,11 +167,56 @@ body {
 /* ===== Chân trang (cuối vùng nội dung) ===== */
 .chan-trang {
     margin-top: 32px;
-    color: #6b6b6b;
+    color: var(--chu-mo);
     font-size: 13px;
     text-align: center;
 }
 
 .chan-trang p {
     margin: 0;
+}
+
+/* ===== Thiết bị di động: gộp về 1 cột ===== */
+@media (max-width: 768px) {
+    .cong-thong-tin {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .menu {
+        padding-top: 0;
+    }
+
+    .qc {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .qc img {
+        width: 160px;
+    }
+}
+
+/* ===== Chế độ tối: chỉ đổi biến màu, banner và menu giữ màu đỏ của đề ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen: #16181b;
+        --chu: #e6e6e6;
+        --chu-mo: #a0a0a0;
+        --vien-nhat: #3a3f45;
+    }
+
+    .noi-dung h1 {
+        color: #ef6b6b;
+    }
+
+    .chu-de {
+        color: #1a1a1a;
+    }
 }
