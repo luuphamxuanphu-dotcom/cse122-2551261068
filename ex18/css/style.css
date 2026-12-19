@@ -24,7 +24,8 @@ body {
     padding: 16px;
     background-color: var(--nen-trang);
     color: var(--chu);
-    font-family: Georgia, "Times New Roman", serif;
+    /* Georgia trên Windows thiếu chữ tiếng Việt dựng sẵn (ầ, ồ, ố...) nên đặt sau cùng */
+    font-family: "Noto Serif", Cambria, "Times New Roman", Georgia, serif;
     font-size: 16px;
     line-height: 1.7;
 }
