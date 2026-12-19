@@ -1,0 +1,7 @@
+/* Bài 22 - Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
