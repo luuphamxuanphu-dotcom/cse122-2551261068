@@ -86,3 +86,146 @@ function tinhBieuThuc(chuoi) {
     // Làm tròn 12 chữ số có nghĩa để 0.1 + 0.2 hiện 0.3
     return Number.parseFloat(ketQua.toPrecision(12));
 }
+
+/* ------------------------------------------------------------------
+ * 2. Trạng thái và hiển thị
+ * ------------------------------------------------------------------ */
+
+const oPhepTinh = document.getElementById('expression');
+const oKetQua = document.getElementById('result');
+const banPhim = document.getElementById('keypad');
+
+let bieuThuc = '';   // dạng nội bộ, dùng * và /
+let daTinh = false;  // vừa bấm "=" xong
+let ketQuaCuoi = 0;
+
+const PHEP = '+-*/';
+const laSo = (kt) => /[0-9.]/.test(kt);
+const kyTuCuoi = () => bieuThuc.slice(-1);
+
+// Đổi dạng nội bộ sang dạng hiển thị: 12+8*3 → 12 + 8 × 3
+function dangHienThi(chuoi) {
+    return chuoi
+        .replace(/([+*/])/g, ' $1 ')
+        .replace(/(\d|\)|%)-/g, '$1 - ')
+        .replace(/\*/g, '×')
+        .replace(/\//g, '÷')
+        .replace(/-/g, '−')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
+
+function dinhDangSo(n) {
+    return String(n).replace('.', ',') === String(n) ? String(n) : String(n);
+}
+
+function capNhatManHinh(ketQuaHien) {
+    oPhepTinh.textContent = dangHienThi(bieuThuc) + (daTinh ? ' =' : '');
+    oKetQua.textContent = ketQuaHien;
+}
+
+// Xem trước kết quả khi đang nhập (nếu biểu thức đã hợp lệ)
+function xemTruoc() {
+    if (bieuThuc === '') return '0';
+    try {
+        return String(tinhBieuThuc(bieuThuc));
+    } catch {
+        return oKetQua.textContent;
+    }
+}
+
+/* ------------------------------------------------------------------
+ * 3. Xử lý từng loại phím
+ * ------------------------------------------------------------------ */
+
+function nhapSo(kt) {
+    if (daTinh) { bieuThuc = ''; daTinh = false; }
+    const soHienTai = bieuThuc.match(/[0-9.]*$/)[0];
+    if (kt === '.' && soHienTai.includes('.')) return;          // mỗi số một dấu thập phân
+    if (kt === '.' && soHienTai === '') kt = '0.';               // ".5" → "0.5"
+    if (/[)%]$/.test(bieuThuc)) bieuThuc += '*';                 // "(2)3" → "(2)*3"
+    if (soHienTai === '0' && kt !== '.' && kt !== '0.') bieuThuc = bieuThuc.slice(0, -1); // bỏ số 0 đứng đầu
+    bieuThuc += kt;
+}
+
+function nhapPhep(phep) {
+    if (daTinh) { bieuThuc = String(ketQuaCuoi); daTinh = false; }
+    const cuoi = kyTuCuoi();
+    if (bieuThuc === '' || cuoi === '(') {
+        if (phep === '-') bieuThuc += '-';                        // cho phép số âm ở đầu
+        return;
+    }
+    if (PHEP.includes(cuoi)) {
+        bieuThuc = bieuThuc.slice(0, -1);                         // đổi phép vừa bấm
+        if (bieuThuc === '' || kyTuCuoi() === '(') {
+            if (phep === '-') bieuThuc += '-';
+            return;
+        }
+    }
+    bieuThuc += phep;
+}
+
+function nhapPhanTram() {
+    if (daTinh) { bieuThuc = String(ketQuaCuoi); daTinh = false; }
+    if (laSo(kyTuCuoi()) || /[)%]$/.test(bieuThuc)) bieuThuc += '%';
+}
+
+// Nút ( ): mở ngoặc khi chưa có gì để đóng, ngược lại đóng ngoặc
+function nhapNgoac() {
+    if (daTinh) { bieuThuc = ''; daTinh = false; }
+    const mo = (bieuThuc.match(/\(/g) || []).length;
+    const dong = (bieuThuc.match(/\)/g) || []).length;
+    const cuoi = kyTuCuoi();
+    const coTheDong = mo > dong && (laSo(cuoi) || cuoi === ')' || cuoi === '%');
+    if (coTheDong) {
+        bieuThuc += ')';
+    } else {
+        if (laSo(cuoi) || cuoi === ')' || cuoi === '%') bieuThuc += '*'; // "2(" → "2*("
+        bieuThuc += '(';
+    }
+}
+
+function xoaHet() {
+    bieuThuc = '';
+    daTinh = false;
+    ketQuaCuoi = 0;
+}
+
+function xoaLui() {
+    if (daTinh) { xoaHet(); return; }
+    bieuThuc = bieuThuc.slice(0, -1);
+}
+
+function tinh() {
+    if (bieuThuc === '' || daTinh) return;
+    // Tự đóng các ngoặc còn mở
+    const thieu = (bieuThuc.match(/\(/g) || []).length - (bieuThuc.match(/\)/g) || []).length;
+    if (thieu > 0) bieuThuc += ')'.repeat(thieu);
+    try {
+        ketQuaCuoi = tinhBieuThuc(bieuThuc);
+        daTinh = true;
+        capNhatManHinh(String(ketQuaCuoi));
+    } catch (loi) {
+        daTinh = false;
+        oPhepTinh.textContent = dangHienThi(bieuThuc);
+        oKetQua.textContent = loi.message === 'Không chia được cho 0' ? 'Không chia được cho 0' : 'Lỗi';
+    }
+}
+
+function xuLyPhim(phim) {
+    if (/^[0-9.]$/.test(phim)) nhapSo(phim);
+    else if (PHEP.includes(phim)) nhapPhep(phim);
+    else if (phim === '%') nhapPhanTram();
+    else if (phim === '()') nhapNgoac();
+    else if (phim === 'C') xoaHet();
+    else if (phim === 'Backspace') xoaLui();
+    else if (phim === '=') { tinh(); return; }
+    else return;
+    capNhatManHinh(xemTruoc());
+}
+
+// Một bộ lắng nghe duy nhất cho cả bàn phím (ủy quyền sự kiện)
+banPhim.addEventListener('click', (event) => {
+    const nut = event.target.closest('.key');
+    if (nut) xuLyPhim(nut.dataset.key);
+});
