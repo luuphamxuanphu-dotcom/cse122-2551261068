@@ -1,0 +1,15 @@
+/* Bài 19 - Trang địa danh "Mũi Né – Huyền bí và quyến rũ" */
+
+:root {
+    --vang-dong: #C9A227;    /* màu tiêu đề (đề) */
+    --cam: #E07B00;          /* viền nét đứt khung nội dung (đề) */
+    --do-dia-danh: #C62828;  /* tô nổi bật từ khóa địa danh (đo từ ảnh mục tiêu) */
+    --nen: #ffffff;          /* nền trang */
+    --chu: #222222;          /* màu chữ nội dung */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
