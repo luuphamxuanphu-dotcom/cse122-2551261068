@@ -8,6 +8,8 @@
     --chu: #222222;          /* màu chữ nội dung */
     --chu-mo: #6b6b6b;       /* chữ chân trang */
     --khung-toi-da: 900px;   /* bề rộng tối đa của trang */
+    --cot-anh: 300px;        /* bề rộng cột ảnh trái (đề) */
+    --bo-goc: 8px;           /* bo góc ảnh và khung nội dung (đề) */
 }
 
 *,
@@ -31,4 +33,21 @@ body {
 .trang {
     max-width: var(--khung-toi-da);
     margin: 0 auto;
+}
+
+/* ===== Bố cục 2 cột: ảnh trái 300px | chữ phải 1fr ===== */
+.dia-danh {
+    display: grid;
+    grid-template-columns: var(--cot-anh) 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* Cột trái: ảnh đồi cát bo góc 8px, đổ bóng nhẹ */
+.anh-dia-danh {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--bo-goc);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
 }
