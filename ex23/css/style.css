@@ -90,3 +90,37 @@ body {
 .o-anh:hover img {
     transform: scale(1.12);
 }
+
+/* ===== Chân trang ===== */
+.chan-trang {
+    padding: 24px 16px;
+    color: var(--chu-phu);
+    font-size: 12px;
+    text-align: center;
+}
+
+.chan-trang p {
+    margin: 0;
+}
+
+/* ===== Máy tính bảng: 2 cột ===== */
+@media (max-width: 768px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== Điện thoại: 1 cột, chữ tiêu đề nhỏ lại ===== */
+@media (max-width: 480px) {
+    .dau-trang {
+        padding-top: 24px;
+    }
+
+    .dau-trang h1 {
+        font-size: 22px;
+    }
+
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+}
