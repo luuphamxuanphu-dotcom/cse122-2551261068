@@ -146,3 +146,31 @@ body {
 .giua {
     text-align: center;
 }
+
+/* ===== Vùng 4: quảng cáo ===== */
+.qc {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 16px 10px;
+}
+
+.qc img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--vien-nhat);
+    border-radius: 4px;
+}
+
+/* ===== Chân trang (cuối vùng nội dung) ===== */
+.chan-trang {
+    margin-top: 32px;
+    color: #6b6b6b;
+    font-size: 13px;
+    text-align: center;
+}
+
+.chan-trang p {
+    margin: 0;
+}
