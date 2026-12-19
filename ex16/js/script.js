@@ -7,12 +7,33 @@ const thongBao = document.getElementById('form-message');
 const danhSach = document.getElementById('todo-list');
 const oDem = document.getElementById('todo-count');
 
-// Dữ liệu: mảng đối tượng { id, ten, xong }
-let congViec = [
+// Dữ liệu: mảng đối tượng { id, ten, xong }; lưu lại trong localStorage
+const KHOA_LUU = 'cse122-ex16-todos';
+const MAU_BAN_DAU = [
     { id: 1, ten: 'Đọc chương HTML5 cơ bản', xong: true },
     { id: 2, ten: 'Làm bài tập CSS Grid', xong: false },
     { id: 3, ten: 'Quay video OBS nộp bài', xong: false },
 ];
+
+function docDuLieu() {
+    try {
+        const luu = JSON.parse(localStorage.getItem(KHOA_LUU));
+        if (Array.isArray(luu)) return luu;
+    } catch {
+        // dữ liệu hỏng hoặc trình duyệt chặn localStorage: dùng mẫu ban đầu
+    }
+    return MAU_BAN_DAU.map((v) => ({ ...v }));
+}
+
+function luuDuLieu() {
+    try {
+        localStorage.setItem(KHOA_LUU, JSON.stringify(congViec));
+    } catch {
+        // chế độ riêng tư có thể chặn ghi; ứng dụng vẫn chạy bình thường
+    }
+}
+
+let congViec = docDuLieu();
 
 // Tạo một dòng <li> cho một công việc
 function taoDong(viec) {
@@ -61,6 +82,7 @@ function veDanhSach() {
         danhSach.replaceChildren(...congViec.map(taoDong));
     }
     capNhatDem();
+    luuDuLieu();
 }
 
 // Thêm việc mới khi gửi form (bấm nút Thêm hoặc nhấn Enter)
@@ -94,6 +116,7 @@ danhSach.addEventListener('change', (event) => {
     viec.xong = event.target.checked;
     li.classList.toggle('done', viec.xong); // chỉ đổi lớp, không vẽ lại để giữ focus
     capNhatDem();
+    luuDuLieu();
 });
 
 danhSach.addEventListener('click', (event) => {
