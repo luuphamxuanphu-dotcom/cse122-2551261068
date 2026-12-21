@@ -5,6 +5,7 @@
     --blue: #1565C0;
     --button-bg: #546E7A;
     --button-hover-bg: #37474F;
+    --button-text: #FFFFFF;
     --text-color: #222222;
     --muted-color: #666666;
     --frame-bg: rgba(255, 255, 255, 0.94);
@@ -147,7 +148,7 @@ body {
     width: 46px;
     padding: 4px 8px;
     background: var(--button-bg);
-    color: #FFFFFF;
+    color: var(--button-text);
     border: 0;
     border-radius: 4px;
     font: inherit;
