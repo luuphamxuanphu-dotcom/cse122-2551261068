@@ -13,6 +13,7 @@
     --nen-o: #e2e8f0;
     --bong: 0 6px 16px rgba(15, 23, 42, 0.18);
     --chu-phu-anh: #ffffff;  /* tên địa danh trên lớp phủ tối của ảnh */
+    --vien-focus: #2563eb;   /* viền khi dùng phím Tab tới ô ảnh */
 }
 
 body {
@@ -98,7 +99,7 @@ body {
 }
 
 .o-anh:focus-visible {
-    outline: 3px solid #2563eb;
+    outline: 3px solid var(--vien-focus);
     outline-offset: 3px;
 }
 
@@ -156,5 +157,6 @@ body {
         --chu-phu: #94a3b8;
         --nen-o: #1e293b;
         --bong: 0 6px 16px rgba(0, 0, 0, 0.5);
+        --vien-focus: #60a5fa;
     }
 }
