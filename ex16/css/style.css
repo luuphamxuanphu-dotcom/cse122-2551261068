@@ -214,6 +214,15 @@ li.done .ten-viec {
     outline-offset: 2px;
 }
 
+.no-js {
+    margin: 0;
+    padding: 12px 24px;
+    color: var(--muted);
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+}
+
 .empty-message {
     justify-content: center;
     color: var(--muted);
