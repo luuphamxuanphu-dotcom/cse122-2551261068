@@ -8,6 +8,8 @@
     --chu: #111111;
     --nen: #ffffff;          /* nền vùng nội dung và quảng cáo */
     --chu-mo: #6b6b6b;       /* chữ chân trang */
+    --tieu-de: var(--do);    /* tiêu đề nội dung màu đỏ như banner */
+    --chu-tren-vang: #111111; /* chữ trên dải chủ đề vàng, luôn tối */
     --cot-menu: 200px;       /* bề rộng vùng menu (đề) */
     --cot-qc: 160px;         /* bề rộng vùng quảng cáo (đo từ ảnh mục tiêu) */
 }
@@ -116,7 +118,7 @@ body {
 
 .noi-dung h1 {
     margin: 0 0 16px;
-    color: var(--do);
+    color: var(--tieu-de);
     font-size: 1.5em;
     line-height: 1.2;
 }
@@ -130,6 +132,7 @@ body {
     padding: 12px 20px;
     border-radius: 6px;
     background-color: var(--vang-nhat);
+    color: var(--chu-tren-vang);
     list-style: disc inside;
 }
 
@@ -212,13 +215,7 @@ body {
         --chu: #e6e6e6;
         --chu-mo: #a0a0a0;
         --vien-nhat: #3a3f45;
-    }
-
-    .noi-dung h1 {
-        color: #ef6b6b;
-    }
-
-    .chu-de {
-        color: #1a1a1a;
+        --tieu-de: #ef6b6b;
+        --chu-tren-vang: #1a1a1a;
     }
 }
