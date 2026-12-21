@@ -15,6 +15,15 @@ function tenAnh(chuSo) {
     return 'images/0' + chuSo + '.gif';
 }
 
+// Tải trước 10 ảnh 00.gif … 09.gif: lần đầu một chữ số xuất hiện (vd giây
+// đổi từ 0 sang 1) ảnh đã có sẵn trong bộ nhớ đệm nên không bị chớp trắng
+const anhTaiTruoc = [];
+for (let chuSo = 0; chuSo <= 9; chuSo++) {
+    const anh = new Image();
+    anh.src = tenAnh(chuSo);
+    anhTaiTruoc.push(anh); // giữ tham chiếu để ảnh không bị thu gom trước khi tải xong
+}
+
 // Gán ảnh cho một chữ số; chỉ đổi src khi chữ số thật sự thay đổi
 function datChuSo(img, chuSo) {
     if (img.dataset.so === String(chuSo)) return;
