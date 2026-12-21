@@ -61,7 +61,13 @@ function capNhat() {
 }
 
 capNhat();
-setInterval(capNhat, 1000);
+
+// Chờ tới đúng đầu giây kế tiếp rồi mới bắt đầu setInterval 1 giây, để số
+// giây trên trang đổi cùng lúc với đồng hồ hệ thống thay vì trễ tới gần 1 giây
+setTimeout(() => {
+    capNhat();
+    setInterval(capNhat, 1000);
+}, 1000 - new Date().getMilliseconds());
 
 // Lời chào theo giờ hệ thống: trước 12h sáng, 12h–17h chiều, từ 18h tối
 const loiChao = document.getElementById('greeting');
