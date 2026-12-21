@@ -142,6 +142,15 @@ body {
 }
 
 /* Chân trang */
+.no-js {
+    width: 320px;
+    max-width: 100%;
+    margin: 16px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+}
+
 .site-footer {
     margin-top: 20px;
     color: var(--muted);
