@@ -13,6 +13,7 @@
     --the: #f1f5f9;
     --vien: #e2e8f0;
     --nhan: #2563eb;
+    --cham: #ffffff;    /* chấm tròn của nút gạt, trắng ở cả 2 chế độ */
 }
 
 /* ===== Chế độ Tối: body.toi ghi đè đúng 5 biến ===== */
@@ -79,7 +80,7 @@ code {
     width: 24px;
     height: 24px;
     border-radius: 50%;
-    background-color: #ffffff;
+    background-color: var(--cham);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
     transition: transform 0.4s ease;
 }
