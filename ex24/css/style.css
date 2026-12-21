@@ -19,6 +19,7 @@
     --nhan-nen: #eef2ff;
     --nhan-chu: #4338ca;
     --nut-nen: #f1f5f9;
+    --chu-tren-cham: #ffffff; /* chữ nút gói Pro trên nền chàm */
 }
 
 body {
@@ -166,7 +167,7 @@ body {
 
 .plan.hot .nut {
     background-color: var(--cham);
-    color: #ffffff;
+    color: var(--chu-tren-cham);
 }
 
 .plan.hot .nut:hover {
