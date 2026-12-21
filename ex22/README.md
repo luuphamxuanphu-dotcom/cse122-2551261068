@@ -1,3 +1,4 @@
+| `--cham` | `#ffffff` | `#ffffff` (giữ nguyên) | Chấm tròn trượt trong nút gạt |
 # Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
 
 ## Giới thiệu
