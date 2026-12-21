@@ -11,6 +11,10 @@
     --vang-dam: #d4af37;     /* 3 điểm màu của chữ ánh kim (đo từ ảnh mục tiêu) */
     --vang-sang: #f7e7a1;
     --vang-toi: #b8860b;
+    --chu-nut-chon: #ffffff;  /* chữ trắng trên nút đang chọn */
+    --sang-trong: #ffd54f;    /* 2 lớp quầng sáng của hiệu ứng Phát sáng */
+    --sang-ngoai: #ffb300;
+    --bong-dam: #000000;      /* bóng đen đặc của hiệu ứng Bóng đậm */
 }
 
 *,
@@ -126,7 +130,7 @@ body {
 .nut:has(input:checked) {
     border-color: var(--xanh-chon);
     background-color: var(--xanh-chon);
-    color: #ffffff;
+    color: var(--chu-nut-chon);
 }
 
 /* Viền focus rõ khi dùng bàn phím (radio ẩn nên vẽ lên nhãn) */
@@ -164,7 +168,7 @@ body {
 
 /* Nhóm phát sáng và đổ bóng (drop-shadow bám theo đường viền ảnh) */
 .phong-thi-nghiem:has(#hu-glow:checked) .anh {
-    filter: drop-shadow(0 0 6px #ffd54f) drop-shadow(0 0 14px #ffb300);
+    filter: drop-shadow(0 0 6px var(--sang-trong)) drop-shadow(0 0 14px var(--sang-ngoai));
 }
 
 .phong-thi-nghiem:has(#hu-shadow:checked) .anh {
@@ -172,7 +176,7 @@ body {
 }
 
 .phong-thi-nghiem:has(#hu-bold-shadow:checked) .anh {
-    filter: drop-shadow(6px 6px 0 #000000);
+    filter: drop-shadow(6px 6px 0 var(--bong-dam));
 }
 
 .phong-thi-nghiem:has(#hu-drop-shadow:checked) .anh {
