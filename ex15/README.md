@@ -40,7 +40,8 @@ ex15/
 
 ## Kiến thức sử dụng
 
-- Thẻ ngữ nghĩa: `main`, `section.may-tinh` có `aria-label`, `output` cho màn hình (kèm `aria-live="polite"`), `button type="button"` cho từng phím, `footer`.
+- Thẻ ngữ nghĩa: `header` (`h1` ẩn), `main`, `section.may-tinh` có `aria-label`, `output` cho màn hình (kèm `aria-live="polite"`), `button type="button"` cho từng phím, `footer`.
+- `<noscript>`: khi trình duyệt tắt JavaScript, hiện dòng báo các phím không hoạt động thay vì để người dùng bấm mà không thấy phản hồi.
 - CSS Grid:
   - `.keypad { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 56px; gap: 10px; }`;
   - `.key-zero { grid-column: span 2; }`.
