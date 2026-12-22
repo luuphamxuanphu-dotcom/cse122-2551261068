@@ -40,6 +40,7 @@ ex16/
 ## Kiến thức sử dụng
 
 - Thẻ ngữ nghĩa: `main`, `article.ung-dung`, `header` (h1), `form`, `ul`/`li`, `footer.chan-trang` bên trong article, `footer` của trang.
+- `<noscript>` dưới danh sách: khi trình duyệt tắt JavaScript, hiện dòng giải thích vì sao danh sách trống.
 - Dữ liệu là mảng đối tượng `{ id, ten, xong }`; mọi thao tác sửa mảng rồi vẽ lại:
   - `push()` để thêm, `filter()` để xoá và đếm, `find()` để đổi trạng thái, `reduce()` để tìm id lớn nhất;
   - `map()` + `replaceChildren()` để vẽ lại.
