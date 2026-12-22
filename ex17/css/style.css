@@ -11,6 +11,8 @@
     --card-shadow: 0 10px 30px rgba(194, 65, 12, 0.08);
     --accent: #c2410c;
     --accent-dark: #9a3412;
+    --submit-bg: #c2410c;
+    --submit-hover-bg: #9a3412;
     --text: #1F2937;
     --label: #374151;
     --muted: #6B7280;
@@ -117,7 +119,7 @@ input.ok {
     width: 100%;
     margin-top: 6px;
     padding: 12px;
-    background: var(--accent);
+    background: var(--submit-bg);
     color: var(--white);
     border: 0;
     border-radius: 8px;
@@ -127,7 +129,7 @@ input.ok {
 }
 
 .submit-button:hover {
-    background: var(--accent-dark);
+    background: var(--submit-hover-bg);
 }
 
 .submit-button:focus-visible {
