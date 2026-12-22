@@ -210,8 +210,8 @@ body {
     :root {
         --red: #EF5350;
         --blue: #64B5F6;
-        --button-bg: #607D8B;
-        --button-hover-bg: #78909C;
+        --button-bg: #546E7A;
+        --button-hover-bg: #455A64;
         --text-color: #E8EAED;
         --muted-color: #A0A4AA;
         --frame-bg: rgba(32, 34, 38, 0.94);
