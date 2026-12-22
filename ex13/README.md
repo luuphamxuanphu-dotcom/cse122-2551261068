@@ -41,7 +41,8 @@ ex13/
   - Hàng chục: `Math.floor(n / 10)`.
   - Hàng đơn vị: `n % 10`.
   - Chữ số `d` ứng với ảnh `images/0d.gif`.
-- `setInterval(capNhat, 1000)`: gọi hàm cập nhật mỗi giây. `capNhat()` cũng được gọi ngay khi mở trang để không phải chờ 1 giây đầu.
+- `setInterval(capNhat, 1000)`: gọi hàm cập nhật mỗi giây. `capNhat()` cũng được gọi ngay khi mở trang để không phải chờ 1 giây đầu. Nhịp được căn vào đầu giây: `setTimeout` chờ `1000 - getMilliseconds()` ms rồi mới bắt đầu `setInterval`, nên số giây đổi cùng lúc với đồng hồ hệ thống.
+- Tải trước 10 ảnh `00.gif` … `09.gif` bằng `new Image()` khi mở trang, nên lần đầu mỗi chữ số xuất hiện ảnh không bị chớp.
 - Chỉ đổi `src` của ảnh khi chữ số thật sự thay đổi (so với `data-so`), tránh tải lại ảnh không cần thiết.
 - Dấu hai chấm nhấp nháy: JS bật/tắt lớp `.is-off` theo giây chẵn/lẻ; CSS `.clock-face.is-off .colon { visibility: hidden; }` (giữ chỗ nên các số không bị xô lệch).
 - Flexbox căn hàng chữ số: `display: flex; gap; align-items: center; justify-content: center`.
