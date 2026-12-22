@@ -10,7 +10,6 @@
     --card-border: #fed7aa;
     --card-shadow: 0 10px 30px rgba(194, 65, 12, 0.08);
     --accent: #c2410c;
-    --accent-dark: #9a3412;
     --submit-bg: #c2410c;
     --submit-hover-bg: #9a3412;
     --text: #1F2937;
@@ -194,7 +193,6 @@ input.ok {
         --card-border: #5A3A24;
         --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
         --accent: #EA580C;
-        --accent-dark: #C2410C;
         --text: #F3EDE8;
         --label: #E2D6CC;
         --muted: #B5A89E;
