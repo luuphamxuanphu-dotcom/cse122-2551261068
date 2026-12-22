@@ -9,6 +9,7 @@
     --app-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
     --text: #1F2937;
     --muted: #6B7280;
+    --footer-text: #5B6170;
     --done-text: #9ca3af;
     --line: #ede9fe;
     --input-border: #DDD6FE;
@@ -244,7 +245,7 @@ li.done .ten-viec {
 /* Chân trang web */
 .site-footer {
     margin-top: 16px;
-    color: var(--muted);
+    color: var(--footer-text);
     font-size: 12px;
     text-align: center;
 }
@@ -283,6 +284,7 @@ li.done .ten-viec {
         --app-shadow: 0 14px 34px rgba(0, 0, 0, 0.6);
         --text: #ECEAF4;
         --muted: #A7A3B8;
+        --footer-text: #A7A3B8;
         --done-text: #85819A;
         --line: #2E2840;
         --input-border: #43395F;
