@@ -11,8 +11,9 @@ const o = {
     confirm: document.getElementById('confirm'),
 };
 
-// Email chuẩn: phần tên, một @, tên miền có ít nhất một dấu chấm (vd an.nv@tlu.edu.vn)
-const MAU_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+// Email chuẩn: phần tên, một @, tên miền gồm ít nhất 2 phần cách nhau bằng
+// đúng một dấu chấm (vd an.nv@tlu.edu.vn; không nhận tlu..vn, .tlu.vn, tlu.vn.)
+const MAU_EMAIL = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/;
 
 // Mỗi luật trả về chuỗi lỗi, hoặc '' nếu hợp lệ
 const luat = {
