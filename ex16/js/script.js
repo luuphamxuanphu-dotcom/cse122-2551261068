@@ -95,6 +95,16 @@ function veDanhSach() {
     luuDuLieu();
 }
 
+function xoaBaoLoi() {
+    thongBao.textContent = '';
+    oNhap.removeAttribute('aria-invalid');
+}
+
+// Bắt đầu gõ tên việc thì bỏ dòng nhắc và viền đỏ của lần gửi trống trước đó
+oNhap.addEventListener('input', () => {
+    if (oNhap.value.trim() !== '') xoaBaoLoi();
+});
+
 // Thêm việc mới khi gửi form (bấm nút Thêm hoặc nhấn Enter)
 form.addEventListener('submit', (event) => {
     event.preventDefault();
@@ -105,8 +115,7 @@ form.addEventListener('submit', (event) => {
         oNhap.focus();
         return;
     }
-    thongBao.textContent = '';
-    oNhap.removeAttribute('aria-invalid');
+    xoaBaoLoi();
 
     const idMoi = congViec.reduce((lon, v) => Math.max(lon, v.id), 0) + 1;
     congViec.push({ id: idMoi, ten, xong: false });
