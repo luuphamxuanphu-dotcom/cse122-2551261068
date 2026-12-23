@@ -11,16 +11,6 @@ Trang `index.html` hiển thị **Thư viện ảnh — Hiệu ứng Hover**: 6 
 
 Bài làm hoàn toàn bằng HTML và CSS, đúng cấu trúc nộp bài của đề (không có `js/`).
 
-## Ảnh giao diện
-
-Máy tính (bề rộng nội dung 1040px, cùng tỉ lệ với ảnh giao diện mục tiêu):
-
-![Giao diện bài 23 trên máy tính](images/screenshot.jpg)
-
-Điện thoại (375px):
-
-![Giao diện bài 23 trên điện thoại](images/screenshot-mobile.jpg)
-
 ## Cấu trúc thư mục
 
 ```
@@ -35,9 +25,7 @@ ex23/
     ├── 3-thac-ban-gioc.jpg
     ├── 4-fansipan.jpg
     ├── 5-dong-bang-song-cuu-long.jpg
-    ├── 6-phong-nha.jpg
-    ├── screenshot.jpg
-    └── screenshot-mobile.jpg
+    └── 6-phong-nha.jpg
 ```
 
 **Về 6 ảnh danh thắng:**
@@ -99,7 +87,6 @@ ex23/
 **Ghi chú:**
 
 - **PDF đề bị cắt** giữa mục 2 ("nền chuyển sắc từ trong suốt sang …"). Màu đích của gradient lấy theo ảnh mục tiêu: đáy ô gần như đen.
-- **Chân trang** "© 2026 Phạm Xuân Phú - 2551261068 - CSE122" được thêm ngoài đề.
 
 ## Cài đặt và cách chạy
 
