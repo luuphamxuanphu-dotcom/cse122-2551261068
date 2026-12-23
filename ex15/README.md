@@ -51,6 +51,7 @@ ex15/
   - `tinhBieuThuc()` phân tích đệ quy theo thứ tự ưu tiên: ngoặc → phần trăm → dấu âm → nhân/chia → cộng/trừ.
   - Chia cho 0 và sai cú pháp được bắt bằng `try…catch`.
   - Kết quả làm tròn `toPrecision(12)` nên `0.1 + 0.2` ra `0.3`.
+  - Kết quả rất lớn hoặc rất nhỏ được JavaScript viết kèm phần mũ (`1e-7`, `9.9e+23`); `tachToken()` đọc được dạng này nên vẫn tính tiếp được.
 - Ủy quyền sự kiện: một `addEventListener('click')` trên `#keypad`, dùng `event.target.closest('.key')` và `data-key` để biết phím nào được bấm.
 - Bàn phím thật: `keydown` trên `document` (số, `+ - * x /`, `%`, `( )`, `.` hoặc `,`, Enter hoặc `=`, Backspace, Esc hoặc Delete).
 - Biến CSS trong `:root`, `box-sizing: border-box`, `@media (max-width: 360px)`, `@media (prefers-color-scheme: dark)`, `@media (prefers-reduced-motion: reduce)`; viền focus rõ bằng `:focus-visible`.
@@ -86,6 +87,7 @@ ex15/
 - `C`: xóa sạch.
 - Bàn phím thật:
   - Enter hoặc `=` để tính;
+  - `(` luôn mở ngoặc, `)` chỉ đóng ngoặc đang mở (khác nút `( )` trên màn hình, nút đó tự chọn mở hay đóng);
   - Backspace xóa ký tự cuối;
   - Esc xóa hết;
   - `x` hoặc `*` để nhân.
