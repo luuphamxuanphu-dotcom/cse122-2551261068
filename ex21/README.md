@@ -15,16 +15,6 @@ Trang `index.html` là cổng thông tin **"Hệ thống bài tập Lập trình
 - **Quảng cáo** (`grid-area: qc`): 2 ảnh `Qcao01.gif`, `Qcao02.gif`.
 - **Trên thiết bị di động**: `@media` gộp 4 vùng về 1 cột.
 
-## Ảnh giao diện
-
-Máy tính (viewport 1083px, cùng bề rộng với ảnh giao diện mục tiêu):
-
-![Giao diện bài 21 trên máy tính](images/screenshot.jpg)
-
-Điện thoại (375px):
-
-![Giao diện bài 21 trên điện thoại](images/screenshot-mobile.jpg)
-
 ## Cấu trúc thư mục
 
 ```
@@ -33,9 +23,7 @@ ex21/
 ├── README.md
 ├── css/
 │   └── style.css
-└── images/
-    ├── screenshot.jpg
-    └── screenshot-mobile.jpg
+└── images/          (chưa có tệp ảnh của đề, xem Ghi chú)
 ```
 
 Đề không có thư mục `js/` nên bài không thêm JavaScript.
@@ -53,7 +41,7 @@ ex21/
   - Banner: logo và tiêu đề cùng hàng.
   - Dải chủ đề: 3 mục trên một hàng, giữ dấu chấm tròn bằng `list-style: disc inside`.
   - Cột quảng cáo: 2 ảnh xếp dọc.
-- **Thẻ ngữ nghĩa**: `header`, `nav` (`aria-label`), `main`, `article`, `aside`, `footer`. Chỉ có một `h1`.
+- **Thẻ ngữ nghĩa**: `header`, `nav` (`aria-label`), `main`, `article`, `aside`. Chỉ có một `h1`.
 - **Biến CSS** cho màu và bề rộng cột. **Chế độ tối** bằng `prefers-color-scheme: dark`, giữ nguyên màu đỏ của banner và menu.
 
 ## Đối chiếu yêu cầu đề bài
@@ -89,7 +77,6 @@ Ghi chú:
 - **Ảnh**: đề không kèm các tệp `LogoTT.gif`, `Nen_banner.jpg`, `Qcao01.gif`, `Qcao02.gif`. Ảnh giao diện mục tiêu cũng hiện ảnh lỗi kèm chữ thay thế "Logo", "Quảng cáo 1", "Quảng cáo 2". Bài làm giữ đúng đường dẫn và tên tệp đề ghi, giống bài 18–20. Khi có ảnh, chỉ cần chép vào `images/`.
 - **Đề trên PDF bị cắt sau mục 2**: phần nội dung chính (tiêu đề, 3 chủ đề, khung đề bài) và vùng quảng cáo được chép từ ảnh giao diện mục tiêu. Cũng vì vậy mà màu vàng `#FFE082` và bề rộng cột quảng cáo 160px được đo từ ảnh mục tiêu.
 - **Liên kết menu** trỏ tới tài liệu MDN của từng chủ đề, thay cho `href="#"`, để không có liên kết chết.
-- **Chân trang** "© 2026 Phạm Xuân Phú - 2551261068 - CSE122" nằm cuối vùng nội dung, để giữ đúng 4 vùng lưới. Ảnh mục tiêu không có phần này.
 - Bản đề cũ ghi `bai21.html`, `Anh/Bai21/` và CSS trong `<style>`. Bài nộp theo bản đề mới.
 
 ## Cài đặt và cách chạy
