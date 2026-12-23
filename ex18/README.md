@@ -10,16 +10,6 @@ Trang `index.html` trình bày bài viết ẩm thực **"Bông điên điển �
   - Cột phải: ảnh `images/Diendien.jpg` bo góc 8px.
 - **Hộp phụ "Hương vị miền Nam"** (`<aside>`): viền xanh lá 2px, nền xanh nhạt, tiêu đề in nghiêng, 7 đặc sản chia thành 2 cột bằng `columns: 2`.
 
-## Ảnh giao diện
-
-Máy tính (viewport 867px, cùng bề rộng với ảnh giao diện mục tiêu):
-
-![Giao diện bài 18 trên máy tính](images/screenshot.jpg)
-
-Điện thoại (375px):
-
-![Giao diện bài 18 trên điện thoại](images/screenshot-mobile.jpg)
-
 ## Cấu trúc thư mục
 
 ```
@@ -28,16 +18,14 @@ ex18/
 ├── README.md
 ├── css/
 │   └── style.css
-└── images/
-    ├── screenshot.jpg
-    └── screenshot-mobile.jpg
+└── images/          (chưa có Diendien.jpg, xem Ghi chú)
 ```
 
 Đề không có thư mục `js/` nên bài không thêm JavaScript.
 
 ## Kiến thức sử dụng
 
-- **Thẻ ngữ nghĩa**: `main`, `article`, `header`, `aside`, `footer`. Bậc tiêu đề liền nhau `h1` → `h2`.
+- **Thẻ ngữ nghĩa**: `main`, `article`, `header`, `aside`. Bậc tiêu đề liền nhau `h1` → `h2`.
 - **Tiêu đề 2 dòng**: `<h1>… <span>…</span></h1>`, với `h1 span { display: block; font-size: 0.6em; font-weight: 400; }`.
 - **CSS Grid**: `.cot-bai { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; align-items: start; }`.
 - **Chữ cái đầu rơi**: `.cot-bai p:first-of-type::first-letter`. Hai đoạn văn cùng một thẻ cha, nên `:first-of-type` chỉ khớp đoạn đầu.
@@ -75,7 +63,6 @@ ex18/
 Ghi chú:
 
 - **Ảnh `Diendien.jpg`**: đề không kèm tệp ảnh này, và ảnh giao diện mục tiêu cũng hiện ảnh lỗi kèm chữ thay thế "Bông điên điển". Bài làm giữ đúng như ảnh mục tiêu: thẻ `<img src="images/Diendien.jpg" alt="Bông điên điển">` trỏ đúng tên tệp đề ghi nhưng chưa có tệp. Vì không biết kích thước thật của ảnh nên thẻ không ghi `width` / `height`. Khi có ảnh, chỉ cần chép tệp vào `images/Diendien.jpg` là hiện, không phải sửa mã.
-- Chân trang "© 2026 Phạm Xuân Phú - 2551261068 - CSE122" được thêm ngoài đề để trang có đủ `header` / `main` / `footer`. Ảnh mục tiêu không có phần này.
 - Bản đề cũ ghi `bai18.html`, `Anh/Bai18/` và CSS trong `<style>`. Bài nộp theo bản đề mới.
 
 ## Cài đặt và cách chạy
