@@ -13,20 +13,6 @@ Trang `index.html` minh họa kỹ thuật **Dark / Light Theme**:
 
 Trang mở ra ở chế độ **Tối**, giống ảnh giao diện mục tiêu.
 
-## Ảnh giao diện
-
-Chế độ Tối (mặc định), viewport 929px, cùng bề rộng với ảnh giao diện mục tiêu:
-
-![Giao diện bài 22 ở chế độ Tối](screenshot-toi.jpg)
-
-Chế độ Sáng (sau khi gạt nút):
-
-![Giao diện bài 22 ở chế độ Sáng](screenshot-sang.jpg)
-
-Điện thoại (375px):
-
-![Giao diện bài 22 trên điện thoại](screenshot-mobile.jpg)
-
 ## Cấu trúc thư mục
 
 ```
@@ -35,14 +21,11 @@ ex22/
 ├── README.md
 ├── css/
 │   └── style.css
-├── js/
-│   └── script.js
-├── screenshot-toi.jpg
-├── screenshot-sang.jpg
-└── screenshot-mobile.jpg
+└── js/
+    └── script.js
 ```
 
-Cấu trúc bắt buộc của đề chỉ gồm `index.html`, `css/style.css` và `js/script.js`; đề cũng ghi "Không sử dụng ảnh ngoài". Vì vậy bài không tạo thư mục `images/`. Ba ảnh chụp chỉ dùng cho README nên để ngay trong `ex22/`.
+Cấu trúc bắt buộc của đề chỉ gồm `index.html`, `css/style.css` và `js/script.js`; đề cũng ghi "Không sử dụng ảnh ngoài". Vì vậy bài không tạo thư mục `images/`.
 
 ## Bảng biến màu
 
@@ -106,7 +89,6 @@ So với ảnh mục tiêu ở viewport 929px (quy về tọa độ ảnh, tỉ 
 Ghi chú:
 
 - **Đề trên PDF bị cắt** sau mục 2. Nội dung 3 thẻ và dòng ghi chú được chép từ ảnh giao diện mục tiêu.
-- **Chân trang** "© 2026 Phạm Xuân Phú - 2551261068 - CSE122" được thêm ngoài đề. Màu của nó theo biến nên cũng đổi theo chế độ.
 - **Không có `@media (prefers-color-scheme: dark)`**: chế độ Tối ở đây do người dùng tự chọn bằng nút gạt, đúng yêu cầu của đề.
 
 ## Cài đặt và cách chạy
