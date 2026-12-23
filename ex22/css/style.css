@@ -121,22 +121,11 @@ body.toi .cham-tron {
     margin: 0;
 }
 
-/* ===== Ghi chú chế độ hiện tại và chân trang ===== */
+/* ===== Ghi chú chế độ hiện tại ===== */
 .ghi-chu {
     margin: 14px 0 0;
     font-size: 12px;
     opacity: 0.8;
-}
-
-.chan-trang {
-    margin-top: 24px;
-    font-size: 12px;
-    text-align: center;
-    opacity: 0.6;
-}
-
-.chan-trang p {
-    margin: 0;
 }
 
 /* Người dùng bật "giảm chuyển động": đổi màu và gạt nút tức thì */
