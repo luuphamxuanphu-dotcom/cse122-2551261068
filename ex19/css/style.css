@@ -7,7 +7,6 @@
     --do-dia-danh: #C62828;  /* chữ đậm Phan Thiết, Hòn Rơm (đề) */
     --nen: #ffffff;          /* nền trang */
     --chu: #222222;          /* màu chữ nội dung */
-    --chu-mo: #6b6b6b;       /* chữ chân trang */
     --khung-toi-da: 900px;   /* bề rộng tối đa của trang */
     --cot-anh: 300px;        /* bề rộng cột ảnh trái (đề) */
     --bo-goc: 8px;           /* bo góc ảnh và khung nội dung (đề) */
@@ -88,19 +87,6 @@ body {
     font-weight: 700;
 }
 
-/* ===== Chân trang ===== */
-.chan-trang {
-    max-width: var(--khung-toi-da);
-    margin: 24px auto 0;
-    color: var(--chu-mo);
-    font-size: 0.85rem;
-    text-align: center;
-}
-
-.chan-trang p {
-    margin: 0;
-}
-
 /* ===== Màn hình nhỏ: ảnh lên trên, chữ xuống dưới (1 cột) ===== */
 @media (max-width: 600px) {
     .dia-danh {
@@ -113,7 +99,6 @@ body {
     :root {
         --nen: #1a1a1a;
         --chu: #e8e6e3;
-        --chu-mo: #a8a29a;
         --vang-dong: #e0b93d;
         --vang-bong: #5a4508;
         --cam: #ff9a2e;
