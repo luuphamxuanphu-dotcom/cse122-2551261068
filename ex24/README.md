@@ -14,30 +14,17 @@ Trang `index.html` hiển thị **Bảng giá khoá học** gồm 3 gói dịch 
 
 Bài chỉ dùng CSS thuần (không nạp Bootstrap), không dùng ảnh ngoài.
 
-## Ảnh giao diện
-
-Máy tính (viewport 1000px, cùng tỉ lệ với ảnh giao diện mục tiêu):
-
-![Giao diện bài 24 trên máy tính](images/screenshot.jpg)
-
-Điện thoại (375px):
-
-![Giao diện bài 24 trên điện thoại](images/screenshot-mobile.jpg)
-
 ## Cấu trúc thư mục
 
 ```
 ex24/
 ├── index.html
 ├── README.md
-├── css/
-│   └── style.css
-└── images/
-    ├── screenshot.jpg
-    └── screenshot-mobile.jpg
+└── css/
+    └── style.css
 ```
 
-Cấu trúc bắt buộc của đề gồm `index.html` và `css/style.css`. Thư mục `images/` chỉ chứa 2 ảnh chụp cho README; trang không dùng ảnh nào.
+Cấu trúc bắt buộc của đề gồm `index.html` và `css/style.css`. Trang không dùng ảnh nào nên không có thư mục `images/`.
 
 ## Nội dung 3 gói
 
@@ -60,7 +47,7 @@ Gói Pro ghi "Bootstrap 6" theo đề đã cập nhật ngày 10/12/2026 (bản 
 - **Biến CSS**: mọi màu khai báo trong `:root`. `@media (prefers-color-scheme: dark)` đổi sang giao diện tối; mặc định vẫn sáng như ảnh mục tiêu.
 - **Responsive**: `@media (max-width: 768px)` đổi lưới về 1 cột và đặt `transform: none` cho gói Pro.
 - **Ngữ nghĩa và trợ năng**:
-  - `header` / `main` / `section` / `article` / `footer`.
+  - `header` / `main` / `section` / `article`.
   - Tên gói dùng `h2` sau `h1`.
   - Nút là `<button type="button">` thật (không phải liên kết chết `href="#"`), có vòng `:focus-visible` rõ ràng.
 
@@ -98,7 +85,6 @@ Gói Pro ghi "Bootstrap 6" theo đề đã cập nhật ngày 10/12/2026 (bản 
 **Ghi chú:**
 
 - **Phông chữ:** ảnh mục tiêu chụp bằng phông DejaVu Sans. Bài dùng `"Segoe UI", system-ui` vì có đủ dấu tiếng Việt trên Windows, nên chữ hơi hẹp hơn ảnh mục tiêu một chút.
-- **Chân trang** "© 2026 Phạm Xuân Phú - 2551261068 - CSE122" được thêm ngoài đề.
 
 ## Cài đặt và cách chạy
 
