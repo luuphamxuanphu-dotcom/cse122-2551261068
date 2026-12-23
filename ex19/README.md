@@ -28,6 +28,7 @@ ex19/
 ├── css/
 │   └── style.css
 └── images/
+    ├── muine.jpg
     ├── screenshot.jpg
     └── screenshot-mobile.jpg
 ```
@@ -53,13 +54,13 @@ ex19/
 | Yêu cầu | Cách làm | Đạt |
 | --- | --- | --- |
 | Bố cục 2 cột `300px 1fr` | `grid-template-columns: var(--cot-anh) 1fr`, với `--cot-anh: 300px` | ✅ |
-| Ảnh `images/muine.jpg` bo góc 8px | `img.anh-dia-danh`, `border-radius: 8px` | ✅ |
+| Ảnh `images/muine.jpg` bo góc 8px | `img.anh-dia-danh`, `border-radius: 8px` (đo được: ảnh tải đủ 1241px, hiển thị rộng 300px) | ✅ |
 | Ảnh có bóng đổ | `box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15)` | ✅ |
 | Tiêu đề đúng chữ, màu `#C9A227`, cỡ 28px | `h1`, dấu "–" chép đúng đề | ✅ |
 | Tiêu đề có bóng đổ kép | `text-shadow` 2 lớp | ✅ |
 | Khung `2px dashed #E07B00`, bo góc 8px | `.khung-noi-dung` | ✅ |
 | Khung gồm 2 đoạn văn | 2 thẻ `<p>`, chép đúng chữ của đề và ảnh mục tiêu | ✅ |
-| Tô nổi bật từ khóa địa danh | `strong.dia-diem`: "Phan Thiết", "Hòn Rơm" | ✅ |
+| Từ khóa địa danh in đậm, màu đỏ `#C62828` | `strong.dia-diem { color: var(--do-dia-danh); }`: "Phan Thiết", "Hòn Rơm" (đo được `rgb(198, 40, 40)`) | ✅ |
 | Cấu trúc nộp bài | `index.html`, `css/style.css`, `images/` | ✅ |
 | CSS nạp từ tệp riêng | `<link rel="stylesheet" href="css/style.css">` | ✅ |
 
@@ -75,20 +76,24 @@ Hai đoạn văn xuống dòng đúng như ảnh mục tiêu: dòng 1 hết ở 
 
 Ghi chú:
 
-- **Ảnh `muine.jpg`**: đề không kèm tệp ảnh này, và ảnh giao diện mục tiêu cũng hiện ảnh lỗi kèm chữ thay thế "Đồi cát Mũi Né". Bài làm giữ đúng như ảnh mục tiêu, giống cách đã làm ở bài 18: thẻ `<img src="images/muine.jpg" alt="Đồi cát Mũi Né">` trỏ đúng tên tệp đề ghi nhưng chưa có tệp. Vì không biết kích thước thật nên thẻ không ghi `width` / `height`. Khi có ảnh, chỉ cần chép tệp vào `images/muine.jpg`.
-- **Đề trên PDF bị cắt**: trang 1 dừng giữa câu của đoạn 1. Phần còn lại của 2 đoạn văn được chép từ ảnh giao diện mục tiêu. Màu đỏ của từ khóa (`#C62828`) cũng được đo từ ảnh mục tiêu, vì phần đề ghi màu này bị cắt mất.
+- **Ảnh `muine.jpg`**: đề không kèm tệp ảnh này nên ảnh giao diện mục tiêu hiện ảnh lỗi. Bài dùng ảnh đồi cát Mũi Né 1241x825, đặt đúng tên tệp đề ghi. Thẻ `<img>` có `width` / `height` bằng kích thước thật để chữ không bị đẩy khi ảnh tải xong.
+- **Đề trên PDF bị cắt**: trang 1 dừng giữa câu của đoạn 1. Phần còn lại của 2 đoạn văn được chép từ ảnh giao diện mục tiêu.
 - **Cột ảnh**: giữ đúng 300px như đề. Khoảng cách cột 16px được chọn để chữ trong khung xuống dòng giống ảnh mục tiêu.
 - **Chân trang** "© 2026 Phạm Xuân Phú - 2551261068 - CSE122" được thêm ngoài đề. Ảnh mục tiêu không có phần này.
 - Bản đề cũ ghi `bai19.html`, `Anh/Bai19/` và CSS trong `<style>`. Bài nộp theo bản đề mới.
 
-## Cài đặt và cách chạy
+## Cài đặt
 
 1. Tải hoặc clone repository: `git clone https://github.com/luuphamxuanphu-dotcom/cse122-2551261068.git`
-2. Mở tệp `ex19/index.html` bằng trình duyệt. Bài không cần Internet hay cài thêm gì.
-3. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
-4. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex19/`.
+2. Bài không cần Internet hay cài thêm thư viện nào.
 
-## Hướng dẫn sử dụng
+## Cách chạy
+
+1. Mở tệp `ex19/index.html` bằng trình duyệt.
+2. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
+3. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex19/`.
+
+## Sử dụng
 
 - Đọc bài giới thiệu: ảnh ở bên trái, tiêu đề và nội dung ở bên phải. Các tên địa danh được tô đỏ để dễ nhận ra.
 - Thu nhỏ cửa sổ dưới 600px hoặc mở trên điện thoại: ảnh lên trên, chữ xuống dưới.
