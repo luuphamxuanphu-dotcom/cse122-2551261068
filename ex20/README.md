@@ -18,7 +18,8 @@ ex20/
 ├── README.md
 ├── css/
 │   └── style.css
-└── images/          (chưa có tệp ảnh của đề, xem Ghi chú)
+└── images/
+    └── hoahong.gif
 ```
 
 ## Kiến thức sử dụng
@@ -81,7 +82,7 @@ ex20/
 - Bấm phím mũi tên phải khi đang ở Gray thì chuyển sang Xray, nhãn có viền focus.
 - Ở 375px không có thanh cuộn ngang.
 
-So với ảnh mục tiêu ở viewport 867px (quy về tọa độ ảnh, tỉ lệ 1.5):
+So với ảnh mục tiêu ở viewport 867px (đo lúc chưa có ảnh, giống ảnh mục tiêu; quy về tọa độ ảnh, tỉ lệ 1.5):
 
 | Khối | Ảnh mục tiêu | Bài làm |
 | --- | --- | --- |
@@ -92,7 +93,7 @@ So với ảnh mục tiêu ở viewport 867px (quy về tọa độ ảnh, tỉ 
 
 Ghi chú:
 
-- **Ảnh `hoahong.gif`**: đề không kèm tệp này, và ảnh giao diện mục tiêu cũng hiện ảnh lỗi kèm chữ "Hoa hồng". Bài làm giữ đúng như ảnh mục tiêu, giống bài 18 và 19. Khi có ảnh, chỉ cần chép tệp vào `images/hoahong.gif`. Các hiệu ứng vẫn áp lên phần ảnh lỗi nên vẫn quan sát được.
+- **Ảnh `hoahong.gif`** (310x388): đề không kèm tệp này nên ảnh giao diện mục tiêu hiện ảnh lỗi. Bài dùng ảnh hoa hồng từ repository [dong1729/cse122-2551261003](https://github.com/dong1729/cse122-2551261003), chuyển từ PNG sang GIF cho đúng tên tệp đề ghi.
 - **Không có JavaScript**: đề không liệt kê thư mục `js/`, nên phần bấm nút dùng radio + `:has()`. Cách này cần trình duyệt có hỗ trợ `:has()`: Chrome / Edge 105+, Safari 15.4+, Firefox 121+.
 - **Không có chế độ tối riêng**: trang vốn là giao diện tối theo ảnh mục tiêu, nên không thêm khối `prefers-color-scheme: dark`.
 - **Hai màu tự chọn**: nền trang `#0d1117` và màu nút chưa chọn được đo từ ảnh mục tiêu, vì đề không ghi hai màu này.
