@@ -22,6 +22,9 @@ function tachToken(chuoi) {
             let so = '';
             while (i < chuoi.length && /[0-9.]/.test(chuoi[i])) so += chuoi[i++];
             if ((so.match(/\./g) || []).length > 1 || so === '.') throw new Error('Số không hợp lệ');
+            // Phần mũ của số rất lớn hoặc rất nhỏ: 1e-7, 9.9e+23
+            const mu = chuoi.slice(i).match(/^e[+-]\d+/);
+            if (mu) { so += mu[0]; i += mu[0].length; }
             tokens.push(Number(so));
             continue;
         }
@@ -101,12 +104,13 @@ let ketQuaCuoi = 0;
 
 const PHEP = '+-*/';
 const laSo = (kt) => /[0-9.]/.test(kt);
+const SO_MU = /[0-9.]+e[+-]\d+$/; // biểu thức kết thúc bằng số có phần mũ
 const kyTuCuoi = () => bieuThuc.slice(-1);
 
 // Đổi dạng nội bộ sang dạng hiển thị: 12+8*3 → 12 + 8 × 3
 function dangHienThi(chuoi) {
     return chuoi
-        .replace(/([+*/])/g, ' $1 ')
+        .replace(/(?<!e)([+*/])/g, ' $1 ')   // giữ nguyên dấu + trong 9.9e+23
         .replace(/(\d|\)|%)-/g, '$1 - ')
         .replace(/\*/g, '×')
         .replace(/\//g, '÷')
@@ -117,7 +121,7 @@ function dangHienThi(chuoi) {
 
 function capNhatManHinh(ketQuaHien) {
     oPhepTinh.textContent = dangHienThi(bieuThuc) + (daTinh ? ' =' : '');
-    oKetQua.textContent = ketQuaHien.replace(/^-/, '−'); // dấu âm giống dòng trên
+    oKetQua.textContent = ketQuaHien.replace(/-/g, '−'); // dấu âm giống dòng trên
 }
 
 // Xem trước kết quả khi đang nhập (nếu biểu thức đã hợp lệ)
@@ -136,10 +140,11 @@ function xemTruoc() {
 
 function nhapSo(kt) {
     if (daTinh) { bieuThuc = ''; daTinh = false; }
+    // "(2)3" → "(2)*3"; số có phần mũ là kết quả trước nên không gõ nối vào
+    if (/[)%]$/.test(bieuThuc) || SO_MU.test(bieuThuc)) bieuThuc += '*';
     const soHienTai = bieuThuc.match(/[0-9.]*$/)[0];
     if (kt === '.' && soHienTai.includes('.')) return;          // mỗi số một dấu thập phân
     if (kt === '.' && soHienTai === '') kt = '0.';               // ".5" → "0.5"
-    if (/[)%]$/.test(bieuThuc)) bieuThuc += '*';                 // "(2)3" → "(2)*3"
     if (soHienTai === '0' && kt !== '.' && kt !== '0.') bieuThuc = bieuThuc.slice(0, -1); // bỏ số 0 đứng đầu
     bieuThuc += kt;
 }
@@ -189,7 +194,8 @@ function xoaHet() {
 
 function xoaLui() {
     if (daTinh) { xoaHet(); return; }
-    bieuThuc = bieuThuc.slice(0, -1);
+    // Số có phần mũ được xóa cả số, tránh để lại "1e-" không tính được
+    bieuThuc = SO_MU.test(bieuThuc) ? bieuThuc.replace(SO_MU, '') : bieuThuc.slice(0, -1);
 }
 
 function tinh() {
