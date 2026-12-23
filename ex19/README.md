@@ -67,7 +67,6 @@ Ghi chú:
 - **Ảnh `muine.jpg`**: đề không kèm tệp ảnh này nên ảnh giao diện mục tiêu hiện ảnh lỗi. Bài dùng ảnh đồi cát Mũi Né 1241x825, đặt đúng tên tệp đề ghi. Thẻ `<img>` có `width` / `height` bằng kích thước thật để chữ không bị đẩy khi ảnh tải xong.
 - **Đề trên PDF bị cắt**: trang 1 dừng giữa câu của đoạn 1. Phần còn lại của 2 đoạn văn được chép từ ảnh giao diện mục tiêu.
 - **Cột ảnh**: giữ đúng 300px như đề. Khoảng cách cột 16px được chọn để chữ trong khung xuống dòng giống ảnh mục tiêu.
-- **Chân trang** "© 2026 Phạm Xuân Phú - 2551261068 - CSE122" được thêm ngoài đề. Ảnh mục tiêu không có phần này.
 - Bản đề cũ ghi `bai19.html`, `Anh/Bai19/` và CSS trong `<style>`. Bài nộp theo bản đề mới.
 
 ## Cài đặt
