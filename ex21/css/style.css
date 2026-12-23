@@ -7,7 +7,6 @@
     --vien-nhat: #e5e7eb;    /* viền khung nội dung, ảnh quảng cáo */
     --chu: #111111;
     --nen: #ffffff;          /* nền vùng nội dung và quảng cáo */
-    --chu-mo: #6b6b6b;       /* chữ chân trang */
     --tieu-de: var(--do);    /* tiêu đề nội dung màu đỏ như banner */
     --chu-tren-vang: #111111; /* chữ trên dải chủ đề vàng, luôn tối */
     --chu-tren-do: #ffffff;  /* chữ trên banner và menu đỏ */
@@ -168,18 +167,6 @@ body {
     border-radius: 4px;
 }
 
-/* ===== Chân trang (cuối vùng nội dung) ===== */
-.chan-trang {
-    margin-top: 32px;
-    color: var(--chu-mo);
-    font-size: 13px;
-    text-align: center;
-}
-
-.chan-trang p {
-    margin: 0;
-}
-
 /* ===== Thiết bị di động: gộp về 1 cột ===== */
 @media (max-width: 768px) {
     .cong-thong-tin {
@@ -214,7 +201,6 @@ body {
     :root {
         --nen: #16181b;
         --chu: #e6e6e6;
-        --chu-mo: #a0a0a0;
         --vien-nhat: #3a3f45;
         --tieu-de: #ef6b6b;
         --chu-tren-vang: #1a1a1a;
