@@ -7,7 +7,6 @@
     --vien-nut: #353f46;     /* viền nút */
     --xanh-chon: #0d6efd;    /* nút đang chọn (đề) */
     --chu: #e6edf3;          /* chữ sáng trên nền tối */
-    --chu-mo: #8b949e;       /* chữ chân trang */
     --vang-dam: #d4af37;     /* 3 điểm màu của chữ ánh kim (đo từ ảnh mục tiêu) */
     --vang-sang: #f7e7a1;
     --vang-toi: #b8860b;
@@ -199,18 +198,6 @@ body {
 
 .phong-thi-nghiem:has(#hu-alpha:checked) .anh {
     filter: opacity(0.4);
-}
-
-/* ===== Chân trang ===== */
-.chan-trang {
-    margin-top: 32px;
-    color: var(--chu-mo);
-    font-size: 0.85rem;
-    text-align: center;
-}
-
-.chan-trang p {
-    margin: 0;
 }
 
 /* ===== Người dùng bật "giảm chuyển động": đổi hiệu ứng tức thì ===== */
