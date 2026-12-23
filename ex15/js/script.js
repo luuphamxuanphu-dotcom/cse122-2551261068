@@ -171,16 +171,18 @@ function nhapPhanTram() {
     if (laSo(kyTuCuoi()) || /[)%]$/.test(bieuThuc)) bieuThuc += '%';
 }
 
-// Nút ( ): mở ngoặc khi chưa có gì để đóng, ngược lại đóng ngoặc
-function nhapNgoac() {
+// Nút ( ): mở ngoặc khi chưa có gì để đóng, ngược lại đóng ngoặc.
+// Bàn phím thật có 2 phím riêng nên ( luôn mở, ) chỉ đóng.
+function nhapNgoac(loai) {
+    if (daTinh && loai === ')') return;
     if (daTinh) { bieuThuc = ''; daTinh = false; }
     const mo = (bieuThuc.match(/\(/g) || []).length;
     const dong = (bieuThuc.match(/\)/g) || []).length;
     const cuoi = kyTuCuoi();
     const coTheDong = mo > dong && (laSo(cuoi) || cuoi === ')' || cuoi === '%');
-    if (coTheDong) {
+    if (coTheDong && loai !== '(') {
         bieuThuc += ')';
-    } else {
+    } else if (loai !== ')') {
         if (laSo(cuoi) || cuoi === ')' || cuoi === '%') bieuThuc += '*'; // "2(" → "2*("
         bieuThuc += '(';
     }
@@ -218,7 +220,7 @@ function xuLyPhim(phim) {
     if (/^[0-9.]$/.test(phim)) nhapSo(phim);
     else if (PHEP.includes(phim)) nhapPhep(phim);
     else if (phim === '%') nhapPhanTram();
-    else if (phim === '()') nhapNgoac();
+    else if (phim === '()' || phim === '(' || phim === ')') nhapNgoac(phim);
     else if (phim === 'C') xoaHet();
     else if (phim === 'Backspace') xoaLui();
     else if (phim === '=') { tinh(); return; }
@@ -238,20 +240,21 @@ banPhim.addEventListener('click', (event) => {
 
 const PHIM_THAT = {
     Enter: '=', '=': '=', Escape: 'C', Delete: 'C', ',': '.',
-    '(': '()', ')': '()', x: '*', X: '*',
+    x: '*', X: '*',
 };
 
 document.addEventListener('keydown', (event) => {
     if (event.ctrlKey || event.metaKey || event.altKey) return;
     const phim = PHIM_THAT[event.key] || event.key;
-    if (!/^([0-9.+\-*/%=C]|\(\)|Backspace)$/.test(phim)) return;
+    if (!/^([0-9.+\-*/%=C()]|Backspace)$/.test(phim)) return;
     event.preventDefault(); // Enter không "bấm" lại nút đang có focus
 
     xuLyPhim(phim);
 
     // Hiệu ứng nút đang bấm cho người dùng bàn phím
-    const nut = banPhim.querySelector('[data-key="' + (phim === 'Backspace' ? 'C' : phim) + '"]');
-    if (nut && phim !== 'Backspace') {
+    const khoa = phim === '(' || phim === ')' ? '()' : phim;
+    const nut = banPhim.querySelector('[data-key="' + khoa + '"]');
+    if (nut) {
         nut.classList.add('is-pressed');
         setTimeout(() => nut.classList.remove('is-pressed'), 120);
     }
