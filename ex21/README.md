@@ -23,7 +23,11 @@ ex21/
 ├── README.md
 ├── css/
 │   └── style.css
-└── images/          (chưa có tệp ảnh của đề, xem Ghi chú)
+└── images/
+    ├── LogoTT.gif
+    ├── Nen_banner.jpg
+    ├── Qcao01.gif
+    └── Qcao02.gif
 ```
 
 Đề không có thư mục `js/` nên bài không thêm JavaScript.
@@ -35,7 +39,7 @@ ex21/
   - Mỗi vùng gán tên bằng `grid-area`.
   - `min-height: 100vh` giúp nền đỏ của menu chạy hết chiều cao màn hình.
 - **Responsive**: `@media (max-width: 768px)` đổi bản đồ thành `"banner" "menu" "main" "qc"` (1 cột), không phải sửa HTML.
-- **Nhiều lớp nền**: `background: #C62828 url("../images/Nen_banner.jpg") center / cover no-repeat`. Khi chưa có ảnh nền thì vẫn hiện màu đỏ.
+- **Nhiều lớp nền** cho banner: lớp trên là `linear-gradient` đỏ `#C62828` trong suốt dần, lớp dưới là ảnh `Nen_banner.jpg` với `center / cover`, dưới cùng là màu nền `#C62828`. Nhờ vậy banner vẫn đỏ như đề và chữ trắng dễ đọc trên ảnh.
 - **Dải chuyển sắc**: `linear-gradient(to bottom, #C62828, #8E0000)` cho menu.
 - **Flexbox**:
   - Banner: logo và tiêu đề cùng hàng.
@@ -59,7 +63,7 @@ ex21/
 | `@media` gộp về 1 cột trên di động | `max-width: 768px` dùng bản đồ 1 cột | ✅ |
 | Cấu trúc nộp bài | `index.html`, `css/style.css`, `images/` | ✅ |
 
-So với ảnh mục tiêu ở viewport 1083 × 602 (quy về tọa độ ảnh, tỉ lệ 1.2):
+So với ảnh mục tiêu ở viewport 1083 × 602 (đo lúc chưa có ảnh, giống ảnh mục tiêu; quy về tọa độ ảnh, tỉ lệ 1.2):
 
 | Khối | Ảnh mục tiêu | Bài làm |
 | --- | --- | --- |
@@ -74,7 +78,7 @@ So với ảnh mục tiêu ở viewport 1083 × 602 (quy về tọa độ ảnh,
 
 Ghi chú:
 
-- **Ảnh**: đề không kèm các tệp `LogoTT.gif`, `Nen_banner.jpg`, `Qcao01.gif`, `Qcao02.gif`. Ảnh giao diện mục tiêu cũng hiện ảnh lỗi kèm chữ thay thế "Logo", "Quảng cáo 1", "Quảng cáo 2". Bài làm giữ đúng đường dẫn và tên tệp đề ghi, giống bài 18–20. Khi có ảnh, chỉ cần chép vào `images/`.
+- **Ảnh**: đề không kèm 4 tệp này nên ảnh giao diện mục tiêu hiện ảnh lỗi. Bài dùng ảnh từ repository [dong1729/cse122-2551261003](https://github.com/dong1729/cse122-2551261003), đổi tên và chuyển sang GIF cho đúng tên tệp đề ghi.
 - **Đề trên PDF bị cắt sau mục 2**: phần nội dung chính (tiêu đề, 3 chủ đề, khung đề bài) và vùng quảng cáo được chép từ ảnh giao diện mục tiêu. Cũng vì vậy mà màu vàng `#FFE082` và bề rộng cột quảng cáo 160px được đo từ ảnh mục tiêu.
 - **Liên kết menu** trỏ tới tài liệu MDN của từng chủ đề, thay cho `href="#"`, để không có liên kết chết.
 - Bản đề cũ ghi `bai21.html`, `Anh/Bai21/` và CSS trong `<style>`. Bài nộp theo bản đề mới.
