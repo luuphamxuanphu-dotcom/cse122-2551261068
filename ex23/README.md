@@ -30,9 +30,9 @@ ex23/
 
 **Về 6 ảnh danh thắng:**
 
-- **Nguồn ảnh.** Đề chỉ ghi `images/1-vinh-ha-long.jpg ... 6-phong-nha.jpg` và không kèm tệp. Vì vậy 6 ảnh được cắt từ chính ảnh giao diện mục tiêu trong PDF đề.
-  - Lấy phần trên của mỗi ô, bỏ phần đáy đã có sẵn lớp phủ và chữ.
-  - Do đó ảnh có độ phân giải thấp (585 × 259 và 736 × 325px).
+- **Nguồn ảnh.** Đề chỉ ghi `images/1-vinh-ha-long.jpg ... 6-phong-nha.jpg` và không kèm tệp. 6 ảnh được lấy từ repository [dong1729/cse122-2551261003](https://github.com/dong1729/cse122-2551261003).
+  - Ảnh rộng 960–1280px nên nét ở cả màn hình lớn, thay cho bộ ảnh cũ cắt từ PDF đề (585 × 259 và 736 × 325px).
+  - Ảnh khác ảnh trong giao diện mục tiêu nhưng đúng 6 địa danh, đúng thứ tự.
 - **Tên tệp.** Tên tệp 1 và 6 đúng như đề. Tên 2–5 đặt theo cùng quy tắc (số thứ tự, tiếng Anh không dấu, chữ thường, gạch ngang) từ chú thích trong ảnh mục tiêu.
 
 ## Kiến thức sử dụng
