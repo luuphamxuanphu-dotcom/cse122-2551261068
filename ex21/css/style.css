@@ -64,7 +64,10 @@ body {
     gap: 22px;
     min-height: 74px;
     padding: 0 20px;
-    background: var(--do) url("../images/Nen_banner.jpg") center / cover no-repeat;
+    /* Lớp đỏ trong suốt dần phủ lên ảnh nền: giữ màu đỏ của đề, chữ trắng dễ đọc */
+    background:
+        linear-gradient(to right, rgba(198, 40, 40, 0.95) 45%, rgba(198, 40, 40, 0.45)),
+        var(--do) url("../images/Nen_banner.jpg") center / cover no-repeat;
     color: var(--chu-tren-do);
 }
 
