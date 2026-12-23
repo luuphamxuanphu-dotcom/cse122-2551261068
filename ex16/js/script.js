@@ -15,10 +15,20 @@ const MAU_BAN_DAU = [
     { id: 3, ten: 'Quay video OBS nộp bài', xong: false },
 ];
 
+// Mỗi việc đọc từ localStorage phải đủ 3 trường đúng kiểu
+function laViecHopLe(v) {
+    return v !== null && typeof v === 'object'
+        && Number.isInteger(v.id) && typeof v.ten === 'string' && typeof v.xong === 'boolean';
+}
+
 function docDuLieu() {
     try {
         const luu = JSON.parse(localStorage.getItem(KHOA_LUU));
-        if (Array.isArray(luu)) return luu;
+        if (Array.isArray(luu)) {
+            const hopLe = luu.filter(laViecHopLe);
+            // Danh sách rỗng là do người dùng đã xoá hết: giữ nguyên rỗng
+            if (luu.length === 0 || hopLe.length > 0) return hopLe;
+        }
     } catch {
         // dữ liệu hỏng hoặc trình duyệt chặn localStorage: dùng mẫu ban đầu
     }
