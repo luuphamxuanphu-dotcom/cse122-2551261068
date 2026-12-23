@@ -47,7 +47,7 @@ ex17/
 - Luật kiểm tra gom trong một đối tượng `luat = { fullname(), email(), password(), confirm() }`; mỗi hàm trả chuỗi lỗi, hoặc `''` nếu hợp lệ.
 - Email:
   - xét lần lượt: thiếu `@` → thiếu phần trước `@` → thiếu tên miền;
-  - cuối cùng so mẫu `/^[^\s@]+@[^\s@]+\.[^\s@]+$/`, nên lý do lỗi cụ thể như đề yêu cầu.
+  - cuối cùng so mẫu `/^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/` (tên miền gồm ít nhất 2 phần, cách nhau đúng một dấu chấm: `a@tlu..vn`, `a@tlu.vn.` bị báo lỗi), nên lý do lỗi cụ thể như đề yêu cầu.
 - `classList.toggle('loi' | 'ok', …)` đổi trạng thái cho cả `input` và `div.tb`; `aria-invalid` báo cho trình đọc màn hình; `aria-live="polite"` đọc thông báo mới.
 - Sự kiện `input`:
   - chỉ ô người dùng đã chạm mới bị kiểm tra (`Set daCham`), nên mở trang không bị đỏ cả loạt;
