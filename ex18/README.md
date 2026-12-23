@@ -18,7 +18,8 @@ ex18/
 ├── README.md
 ├── css/
 │   └── style.css
-└── images/          (chưa có Diendien.jpg, xem Ghi chú)
+└── images/
+    └── Diendien.jpg
 ```
 
 Đề không có thư mục `js/` nên bài không thêm JavaScript.
@@ -51,7 +52,7 @@ ex18/
 | Cấu trúc nộp bài | `index.html`, `css/style.css`, `images/` | ✅ |
 | CSS nạp từ tệp riêng | `<link rel="stylesheet" href="css/style.css">` | ✅ |
 
-Đã đo bằng `getBoundingClientRect` ở viewport 867px và so với ảnh mục tiêu (quy về px CSS). Các khối lệch nhau không quá 2px:
+Đã đo (lúc chưa có ảnh, giống ảnh mục tiêu) bằng `getBoundingClientRect` ở viewport 867px và so với ảnh mục tiêu (quy về px CSS). Các khối lệch nhau không quá 2px:
 
 | Khối | Ảnh mục tiêu | Bài làm |
 | --- | --- | --- |
@@ -62,7 +63,7 @@ ex18/
 
 Ghi chú:
 
-- **Ảnh `Diendien.jpg`**: đề không kèm tệp ảnh này, và ảnh giao diện mục tiêu cũng hiện ảnh lỗi kèm chữ thay thế "Bông điên điển". Bài làm giữ đúng như ảnh mục tiêu: thẻ `<img src="images/Diendien.jpg" alt="Bông điên điển">` trỏ đúng tên tệp đề ghi nhưng chưa có tệp. Vì không biết kích thước thật của ảnh nên thẻ không ghi `width` / `height`. Khi có ảnh, chỉ cần chép tệp vào `images/Diendien.jpg` là hiện, không phải sửa mã.
+- **Ảnh `Diendien.jpg`** (1200x900): đề không kèm tệp này nên ảnh giao diện mục tiêu hiện ảnh lỗi. Bài dùng ảnh [Sesbania sesban flowers](https://commons.wikimedia.org/wiki/File:Sesbania_sesban_flowers.jpg) của Dinesh Valke, giấy phép [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); đã thu nhỏ từ 2816x2112. Tệp lấy qua repository [dong1729/cse122-2551261003](https://github.com/dong1729/cse122-2551261003).
 - Bản đề cũ ghi `bai18.html`, `Anh/Bai18/` và CSS trong `<style>`. Bài nộp theo bản đề mới.
 
 ## Cài đặt và cách chạy
@@ -86,4 +87,4 @@ Ghi chú:
 
 ## Giấy phép
 
-Dùng cho mục đích học tập trong học phần CSE122.
+Dùng cho mục đích học tập trong học phần CSE122. Riêng `images/Diendien.jpg` theo giấy phép CC BY-SA 2.0 của tác giả ảnh (xem Ghi chú).
