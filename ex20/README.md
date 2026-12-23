@@ -10,16 +10,6 @@
 
 Đề không có thư mục `js/`, nên toàn bộ tương tác làm bằng **HTML + CSS thuần**, không có JavaScript.
 
-## Ảnh giao diện
-
-Máy tính (viewport 867px, cùng bề rộng với ảnh giao diện mục tiêu):
-
-![Giao diện bài 20 trên máy tính](images/screenshot.jpg)
-
-Điện thoại (375px):
-
-![Giao diện bài 20 trên điện thoại](images/screenshot-mobile.jpg)
-
 ## Cấu trúc thư mục
 
 ```
@@ -28,9 +18,7 @@ ex20/
 ├── README.md
 ├── css/
 │   └── style.css
-└── images/
-    ├── screenshot.jpg
-    └── screenshot-mobile.jpg
+└── images/          (chưa có tệp ảnh của đề, xem Ghi chú)
 ```
 
 ## Kiến thức sử dụng
@@ -108,7 +96,6 @@ Ghi chú:
 - **Không có JavaScript**: đề không liệt kê thư mục `js/`, nên phần bấm nút dùng radio + `:has()`. Cách này cần trình duyệt có hỗ trợ `:has()`: Chrome / Edge 105+, Safari 15.4+, Firefox 121+.
 - **Không có chế độ tối riêng**: trang vốn là giao diện tối theo ảnh mục tiêu, nên không thêm khối `prefers-color-scheme: dark`.
 - **Hai màu tự chọn**: nền trang `#0d1117` và màu nút chưa chọn được đo từ ảnh mục tiêu, vì đề không ghi hai màu này.
-- **Chân trang** "© 2026 Phạm Xuân Phú - 2551261068 - CSE122" được thêm ngoài đề.
 
 ## Cài đặt và cách chạy
 
