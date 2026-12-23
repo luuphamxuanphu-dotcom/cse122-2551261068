@@ -9,16 +9,6 @@ Trang `index.html` giới thiệu đồi cát Mũi Né, chỉ dùng HTML5 và CS
   - Tiêu đề "Mũi Né – Huyền bí và quyến rũ": màu vàng đồng `#C9A227`, cỡ 28px, bóng đổ kép (`text-shadow` 2 lớp).
   - Khung nội dung viền nét đứt `2px dashed #E07B00`, bo góc 8px, gồm 2 đoạn văn. Các từ khóa địa danh **Phan Thiết** và **Hòn Rơm** được tô đỏ, in đậm.
 
-## Ảnh giao diện
-
-Máy tính (viewport 867px, cùng bề rộng với ảnh giao diện mục tiêu):
-
-![Giao diện bài 19 trên máy tính](images/screenshot.jpg)
-
-Điện thoại (375px):
-
-![Giao diện bài 19 trên điện thoại](images/screenshot-mobile.jpg)
-
 ## Cấu trúc thư mục
 
 ```
@@ -28,9 +18,7 @@ ex19/
 ├── css/
 │   └── style.css
 └── images/
-    ├── muine.jpg
-    ├── screenshot.jpg
-    └── screenshot-mobile.jpg
+    └── muine.jpg
 ```
 
 Đề không có thư mục `js/` nên bài không thêm JavaScript.
