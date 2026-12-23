@@ -49,7 +49,7 @@ ex16/
 - Ủy quyền sự kiện: một bộ `change` (ô kiểm) và một bộ `click` (nút Xoá) gắn trên `<ul>`, dùng được cho cả dòng thêm sau.
 - `<label>` bao ô kiểm và tên việc: bấm vào chữ cũng đổi trạng thái.
 - Ô kiểm là `input type="checkbox"` thật, vẽ lại bằng `appearance: none` nên vẫn dùng được bằng bàn phím (Tab + Space).
-- `localStorage` + `JSON.stringify`/`JSON.parse` (bọc `try…catch`) để tải lại trang không mất danh sách.
+- `localStorage` + `JSON.stringify`/`JSON.parse` (bọc `try…catch`) để tải lại trang không mất danh sách. `laViecHopLe()` lọc bỏ phần tử hỏng trước khi vẽ; không còn việc nào đúng thì dùng lại 3 việc mẫu.
 - Flexbox: `.thanh-nhap { display: flex; gap; align-items: center; }`, ô nhập `flex: 1`; mỗi `li` là flex `justify-content: space-between`.
 - Biến CSS trong `:root`, `box-sizing: border-box`, `@media (max-width: 480px)`, `@media (prefers-color-scheme: dark)`; viền focus rõ bằng `:focus-visible`.
 
@@ -75,7 +75,7 @@ ex16/
 
 ## Hướng dẫn sử dụng
 
-- Gõ tên việc vào ô nhập rồi bấm **Thêm** hoặc nhấn **Enter**. Ô trống thì có dòng nhắc màu đỏ.
+- Gõ tên việc vào ô nhập rồi bấm **Thêm** hoặc nhấn **Enter**. Ô trống thì có dòng nhắc màu đỏ; bắt đầu gõ tên việc thì dòng nhắc tự mất.
 - Bấm ô vuông hoặc bấm vào tên việc để đánh dấu xong / bỏ đánh dấu. Bàn phím: Tab tới ô vuông rồi nhấn Space.
 - Bấm **Xoá** để bỏ việc khỏi danh sách.
 - Dòng cuối luôn cho biết còn bao nhiêu việc chưa hoàn thành. Danh sách được giữ lại khi tải lại trang.
