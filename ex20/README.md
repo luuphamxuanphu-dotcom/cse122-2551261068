@@ -28,10 +28,10 @@ ex20/
 - **`:has()`** để đọc trạng thái của radio:
   - `.nut:has(input:checked)`: tô xanh nút đang chọn.
   - `.phong-thi-nghiem:has(#hu-gray:checked) .anh { filter: grayscale(1); }`: gắn hiệu ứng cho ảnh.
-- **CSS Filter**: `grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`, và `url(#song)` để gọi bộ lọc SVG.
+- **CSS Filter**: `grayscale`, `invert`, `drop-shadow`, `blur`, `contrast`, `brightness`, `opacity`, và `url(#song)` để gọi bộ lọc SVG.
 - **Transform**: `scaleX(-1)` lật ngang, `scaleY(-1)` lật dọc.
 - **SVG Filter** `<filter id="song">`: `feTurbulence` tạo vân nhiễu, `feDisplacementMap` dùng vân đó uốn ảnh thành gợn sóng.
-- **Mask**: `mask-image: radial-gradient(...)` giữ phần giữa ảnh, viền ngoài mờ dần.
+- **Mask**: `contrast(1.8) brightness(0.85)` tăng tương phản và giảm nhẹ độ sáng.
 - **Chữ ánh kim**: `linear-gradient` 3 điểm màu, kết hợp `background-clip: text` và `-webkit-text-fill-color: transparent`.
 - **Chuyển động mượt**: `transition: filter 0.4s, transform 0.4s`. Khi hệ điều hành bật giảm chuyển động (`prefers-reduced-motion: reduce`) thì bỏ transition.
 - **Flexbox**: `.thanh-nut { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }`.
@@ -46,17 +46,17 @@ ex20/
 | Nút | Thuộc tính CSS |
 | --- | --- |
 | Gray | `filter: grayscale(1)` |
-| Xray | `filter: grayscale(1) invert(1)` |
+| Xray | `filter: invert(1) grayscale(1)` |
 | Invert | `filter: invert(1)` |
 | FlipH | `transform: scaleX(-1)` |
 | FlipV | `transform: scaleY(-1)` |
-| Glow | `filter: drop-shadow(0 0 6px #ffd54f) drop-shadow(0 0 14px #ffb300)` |
+| Glow | `filter: drop-shadow(0 0 14px #ffd700)` |
 | Shadow | `filter: drop-shadow(4px 4px 4px rgba(0, 0, 0, 0.7))` |
 | Bold Shadow | `filter: drop-shadow(6px 6px 0 #000000)` |
 | DropShadow | `filter: drop-shadow(12px 12px 6px rgba(0, 0, 0, 0.85))` |
 | Blur | `filter: blur(3px)` |
-| Wave | `filter: url(#song)` (SVG `feTurbulence` + `feDisplacementMap`) |
-| Mask | `mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%)` |
+| Wave | `filter: url(#song)` và `transform: skewX(6deg)` (SVG `feTurbulence` + `feDisplacementMap`) |
+| Mask | `filter: contrast(1.8) brightness(0.85)` |
 | Alpha | `filter: opacity(0.4)` |
 
 ## Đối chiếu yêu cầu đề bài
@@ -73,12 +73,12 @@ ex20/
 | Ảnh đổi hiệu ứng với `transition` | `transition: filter 0.4s, transform 0.4s` | ✅ |
 | Filter: grayscale, invert, drop-shadow, blur, opacity | Xem bảng hiệu ứng ở trên | ✅ |
 | Transform `scaleX(-1)`, `scaleY(-1)` | Nút FlipH, FlipV | ✅ |
-| `<svg><filter id="song">` cho nút Wave | `filter: url(#song)` | ✅ |
+| `<svg><filter id="song">` cho nút Wave | `filter: url(#song)` kèm `skewX(6deg)` | ✅ |
 | Cấu trúc nộp bài | `index.html`, `css/style.css`, `images/` | ✅ |
 
 Đã kiểm tra trên trình duyệt:
 
-- Bấm lần lượt cả 13 nút. Mỗi nút cho đúng giá trị `filter` / `transform` / `mask-image` như bảng trên, và mỗi lần chỉ một nút sáng xanh.
+- Bấm lần lượt cả 13 nút. Mỗi nút cho đúng giá trị `filter` / `transform` như bảng trên, và mỗi lần chỉ một nút sáng xanh.
 - Bấm phím mũi tên phải khi đang ở Gray thì chuyển sang Xray, nhãn có viền focus.
 - Ở 375px không có thanh cuộn ngang.
 
@@ -98,14 +98,18 @@ Ghi chú:
 - **Không có chế độ tối riêng**: trang vốn là giao diện tối theo ảnh mục tiêu, nên không thêm khối `prefers-color-scheme: dark`.
 - **Hai màu tự chọn**: nền trang `#0d1117` và màu nút chưa chọn được đo từ ảnh mục tiêu, vì đề không ghi hai màu này.
 
-## Cài đặt và cách chạy
+## Cài đặt
 
 1. Tải hoặc clone repository: `git clone https://github.com/luuphamxuanphu-dotcom/cse122-2551261068.git`
-2. Mở tệp `ex20/index.html` bằng trình duyệt (Chrome, Edge, Firefox bản mới). Bài không cần Internet hay cài thêm gì.
-3. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
-4. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex20/`.
+2. Bài không cần Internet hay cài thêm gì.
 
-## Hướng dẫn sử dụng
+## Cách chạy
+
+1. Mở tệp `ex20/index.html` bằng trình duyệt (Chrome, Edge, Firefox bản mới).
+2. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
+3. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex20/`.
+
+## Sử dụng
 
 - Bấm một nút trong thanh điều khiển để áp hiệu ứng đó lên ảnh. Nút đang dùng sáng màu xanh.
 - Dùng bàn phím: nhấn Tab để vào nhóm nút, rồi dùng phím mũi tên trái / phải để đổi hiệu ứng.
