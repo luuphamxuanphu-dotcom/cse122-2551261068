@@ -11,8 +11,7 @@
     --vang-sang: #f7e7a1;
     --vang-toi: #b8860b;
     --chu-nut-chon: #ffffff;  /* chữ trắng trên nút đang chọn */
-    --sang-trong: #ffd54f;    /* 2 lớp quầng sáng của hiệu ứng Phát sáng */
-    --sang-ngoai: #ffb300;
+    --vang-glow: #ffd700;     /* quầng sáng vàng của nút Glow (đề) */
     --bong-dam: #000000;      /* bóng đen đặc của hiệu ứng Bóng đậm */
 }
 
@@ -149,7 +148,7 @@ body {
 }
 
 .phong-thi-nghiem:has(#hu-xray:checked) .anh {
-    filter: grayscale(1) invert(1);
+    filter: invert(1) grayscale(1);
 }
 
 .phong-thi-nghiem:has(#hu-invert:checked) .anh {
@@ -167,7 +166,7 @@ body {
 
 /* Nhóm phát sáng và đổ bóng (drop-shadow bám theo đường viền ảnh) */
 .phong-thi-nghiem:has(#hu-glow:checked) .anh {
-    filter: drop-shadow(0 0 6px var(--sang-trong)) drop-shadow(0 0 14px var(--sang-ngoai));
+    filter: drop-shadow(0 0 14px var(--vang-glow));
 }
 
 .phong-thi-nghiem:has(#hu-shadow:checked) .anh {
@@ -182,18 +181,18 @@ body {
     filter: drop-shadow(12px 12px 6px rgba(0, 0, 0, 0.85));
 }
 
-/* Nhóm làm mờ, gợn sóng, mặt nạ, trong suốt */
+/* Nhóm làm mờ, gợn sóng, tăng tương phản, trong suốt */
 .phong-thi-nghiem:has(#hu-blur:checked) .anh {
     filter: blur(3px);
 }
 
 .phong-thi-nghiem:has(#hu-wave:checked) .anh {
     filter: url(#song);
+    transform: skewX(6deg);
 }
 
 .phong-thi-nghiem:has(#hu-mask:checked) .anh {
-    -webkit-mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%);
-    mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%);
+    filter: contrast(1.8) brightness(0.85);
 }
 
 .phong-thi-nghiem:has(#hu-alpha:checked) .anh {
