@@ -84,8 +84,8 @@ h1 span {
 
 /* ===== Hộp phụ "Hương vị miền Nam" ===== */
 .hop-phu {
-    margin-top: var(--khoang-cot);
-    padding: 12px 20px 14px;
+    margin-top: 20px;
+    padding: 16px 20px;
     border: 2px solid var(--xanh-la);
     border-radius: 8px;
     background-color: var(--xanh-nhat);
