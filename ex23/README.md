@@ -88,13 +88,17 @@ ex23/
 
 - **PDF đề bị cắt** giữa mục 2 ("nền chuyển sắc từ trong suốt sang …"). Màu đích của gradient lấy theo ảnh mục tiêu: đáy ô gần như đen.
 
-## Cài đặt và cách chạy
+## Cài đặt
 
 1. Tải hoặc clone repository: `git clone https://github.com/luuphamxuanphu-dotcom/cse122-2551261068.git`
-2. Mở tệp `ex23/index.html` bằng trình duyệt. Bài không cần Internet hay cài thêm gì.
-3. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
+2. Bài không cần Internet hay cài thêm gì.
 
-## Hướng dẫn sử dụng
+## Cách chạy
+
+1. Mở tệp `ex23/index.html` bằng trình duyệt.
+2. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
+
+## Sử dụng
 
 - Rê chuột lên một ảnh để thấy ảnh phóng to mượt; tên địa danh hiện ở đáy ô.
 - Dùng bàn phím: nhấn Tab để lần lượt chọn từng ô, ô đang chọn cũng phóng to.
