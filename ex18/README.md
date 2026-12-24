@@ -46,17 +46,17 @@ ex18/
 | Cột trái 2 đoạn văn | 2 thẻ `<p>` chép đúng chữ của đề | ✅ |
 | Drop cap chỉ ở đoạn 1 | `p:first-of-type::first-letter`: `3rem`, màu `#E65100` | ✅ |
 | Cột phải: ảnh bo góc 8px | `img.anh-bai`, `border-radius: 8px` | ✅ |
-| Hộp phụ `<aside>` | Viền `2px solid #2E7D32`, nền `#f4fbf4` | ✅ |
+| Hộp phụ `<aside class="hop-phu">` | Viền `2px solid #2E7D32`, nền `#f4fbf4`, `border-radius: 8px; padding: 16px 20px; margin-top: 20px` | ✅ |
 | Tiêu đề hộp phụ | `h2` màu xanh lá, in nghiêng | ✅ |
-| 7 đặc sản chia 2 cột | `ul { columns: 2; }`, đúng thứ tự của đề | ✅ |
+| 7 đặc sản chia 2 cột | `columns: 2; column-gap: 32px`, đúng thứ tự của đề; tự chia 4 mục trái, 3 mục phải | ✅ |
 | Cấu trúc nộp bài | `index.html`, `css/style.css`, `images/` | ✅ |
 | CSS nạp từ tệp riêng | `<link rel="stylesheet" href="css/style.css">` | ✅ |
 
-Đã đo (lúc chưa có ảnh, giống ảnh mục tiêu) bằng `getBoundingClientRect` ở viewport 867px và so với ảnh mục tiêu (quy về px CSS). Các khối lệch nhau không quá 2px:
+Đã đo bằng `getBoundingClientRect` ở viewport 867px và so với ảnh mục tiêu (quy về px CSS). Các khối lệch nhau không quá 3px:
 
 | Khối | Ảnh mục tiêu | Bài làm |
 | --- | --- | --- |
-| Hộp phụ (trên–dưới) | 345–527 | 346–525 |
+| Hộp phụ (trên–dưới) | 345–527 | 342–528 |
 | Tâm tiêu đề hộp phụ | 371 | 372 |
 | Tâm 3 dòng danh sách đầu | 405 / 435 / 465 | 405 / 436 / 466 |
 | Cột ảnh bắt đầu (x) | 580 | 581 |
@@ -66,14 +66,18 @@ Ghi chú:
 - **Ảnh `Diendien.jpg`** (1200x900): đề không kèm tệp này nên ảnh giao diện mục tiêu hiện ảnh lỗi. Bài dùng ảnh [Sesbania sesban flowers](https://commons.wikimedia.org/wiki/File:Sesbania_sesban_flowers.jpg) của Dinesh Valke, giấy phép [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); đã thu nhỏ từ 2816x2112. Tệp lấy qua repository [dong1729/cse122-2551261003](https://github.com/dong1729/cse122-2551261003).
 - Bản đề cũ ghi `bai18.html`, `Anh/Bai18/` và CSS trong `<style>`. Bài nộp theo bản đề mới.
 
-## Cài đặt và cách chạy
+## Cài đặt
 
 1. Tải hoặc clone repository: `git clone https://github.com/luuphamxuanphu-dotcom/cse122-2551261068.git`
-2. Mở tệp `ex18/index.html` bằng trình duyệt (Chrome, Edge, Firefox…). Bài không cần Internet hay cài thêm gì.
-3. Hoặc mở thư mục bằng VS Code, chuột phải vào `index.html` và chọn **Open with Live Server**.
-4. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex18/`.
+2. Bài không cần Internet hay cài thêm thư viện nào.
 
-## Hướng dẫn sử dụng
+## Cách chạy
+
+1. Mở tệp `ex18/index.html` bằng trình duyệt (Chrome, Edge, Firefox…).
+2. Hoặc mở thư mục bằng VS Code, chuột phải vào `index.html` và chọn **Open with Live Server**.
+3. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex18/`.
+
+## Sử dụng
 
 - Đọc bài viết như một trang báo: chữ "M" lớn màu cam đánh dấu đầu bài, ảnh nằm ở cột phải.
 - Thu nhỏ cửa sổ dưới 600px (hoặc mở trên điện thoại): ảnh xuống dưới đoạn văn, danh sách đặc sản chuyển về 1 cột cho dễ đọc.
