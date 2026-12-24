@@ -86,13 +86,17 @@ Gói Pro ghi "Bootstrap 6" theo đề đã cập nhật ngày 10/12/2026 (bản 
 
 - **Phông chữ:** ảnh mục tiêu chụp bằng phông DejaVu Sans. Bài dùng `"Segoe UI", system-ui` vì có đủ dấu tiếng Việt trên Windows, nên chữ hơi hẹp hơn ảnh mục tiêu một chút.
 
-## Cài đặt và cách chạy
+## Cài đặt
 
 1. Tải hoặc clone repository: `git clone https://github.com/luuphamxuanphu-dotcom/cse122-2551261068.git`
-2. Mở tệp `ex24/index.html` bằng trình duyệt. Bài không cần Internet hay cài thêm gì.
-3. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
+2. Bài không cần Internet hay cài thêm gì.
 
-## Hướng dẫn sử dụng
+## Cách chạy
+
+1. Mở tệp `ex24/index.html` bằng trình duyệt.
+2. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
+
+## Sử dụng
 
 - Rê chuột lên từng thẻ để thấy thẻ nhấc lên nhẹ. Gói Pro luôn được làm nổi bật.
 - Thu hẹp cửa sổ dưới 768px để thấy bảng giá chuyển sang 1 cột.
