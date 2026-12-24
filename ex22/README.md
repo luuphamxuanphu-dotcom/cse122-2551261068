@@ -91,14 +91,18 @@ Ghi chú:
 - **Đề trên PDF bị cắt** sau mục 2. Nội dung 3 thẻ và dòng ghi chú được chép từ ảnh giao diện mục tiêu.
 - **Không có `@media (prefers-color-scheme: dark)`**: chế độ Tối ở đây do người dùng tự chọn bằng nút gạt, đúng yêu cầu của đề.
 
-## Cài đặt và cách chạy
+## Cài đặt
 
 1. Tải hoặc clone repository: `git clone https://github.com/luuphamxuanphu-dotcom/cse122-2551261068.git`
-2. Mở tệp `ex22/index.html` bằng trình duyệt. Bài không cần Internet hay cài thêm gì.
-3. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
-4. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex22/`.
+2. Bài không cần Internet hay cài thêm gì.
 
-## Hướng dẫn sử dụng
+## Cách chạy
+
+1. Mở tệp `ex22/index.html` bằng trình duyệt.
+2. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
+3. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex22/`.
+
+## Sử dụng
 
 - Bấm nút gạt ở góc phải để chuyển giữa chế độ Tối và Sáng. Màu nền, chữ và thẻ chuyển dần trong 0.4 giây.
 - Dùng bàn phím: nhấn Tab tới nút gạt, rồi nhấn Enter hoặc Space.
