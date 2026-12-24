@@ -83,14 +83,18 @@ Ghi chú:
 - **Liên kết menu** trỏ tới tài liệu MDN của từng chủ đề, thay cho `href="#"`, để không có liên kết chết.
 - Bản đề cũ ghi `bai21.html`, `Anh/Bai21/` và CSS trong `<style>`. Bài nộp theo bản đề mới.
 
-## Cài đặt và cách chạy
+## Cài đặt
 
 1. Tải hoặc clone repository: `git clone https://github.com/luuphamxuanphu-dotcom/cse122-2551261068.git`
-2. Mở tệp `ex21/index.html` bằng trình duyệt. Bài không cần cài thêm gì. Các liên kết menu cần Internet để mở trang MDN.
-3. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
-4. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex21/`.
+2. Bài không cần cài thêm gì. Các liên kết menu cần Internet để mở trang MDN.
 
-## Hướng dẫn sử dụng
+## Cách chạy
+
+1. Mở tệp `ex21/index.html` bằng trình duyệt.
+2. Hoặc dùng VS Code: chuột phải vào `index.html`, chọn **Open with Live Server**.
+3. Hoặc chạy `npx serve .` ở thư mục gốc repository rồi mở `http://localhost:3000/ex21/`.
+
+## Sử dụng
 
 - Bấm một mục trong menu đỏ bên trái để mở tài liệu MDN của chủ đề đó.
 - Thu nhỏ cửa sổ dưới 768px hoặc mở trên điện thoại: 4 vùng xếp chồng theo thứ tự banner, menu, nội dung, quảng cáo.
